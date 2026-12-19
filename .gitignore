@@ -8,3 +8,6 @@ runs/
 *.part
 .ipynb_checkpoints/
 .hf_cache/
+kaggle/build/
+kaggle/staging/
+kaggle/output/

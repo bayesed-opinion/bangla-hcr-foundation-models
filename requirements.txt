@@ -19,3 +19,6 @@ tqdm==4.70.2
 pyyaml==6.0.5
 gdown==7.0.0
 opencv-python-headless==4.12.0.88   # install with --no-deps
+
+# Kaggle CLI (drives GPU jobs; see scripts/kaggle_job.py)
+kaggle==2.2.5

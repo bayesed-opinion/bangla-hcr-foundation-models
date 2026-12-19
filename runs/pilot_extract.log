@@ -1,0 +1,22 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+done resnet50_in1k banglalekha inv0: 5000 imgs in 1.0 min (85 img/s) -> features\pilot_inv0\resnet50_in1k\banglalekha.npz
+done resnet50_in1k banglalekha inv1: 5000 imgs in 0.8 min (111 img/s) -> features\pilot_inv1\resnet50_in1k\banglalekha.npz
+done vitb16_in21k banglalekha inv0: 5000 imgs in 3.5 min (24 img/s) -> features\pilot_inv0\vitb16_in21k\banglalekha.npz
+done vitb16_in21k banglalekha inv1: 5000 imgs in 4.2 min (20 img/s) -> features\pilot_inv1\vitb16_in21k\banglalekha.npz
+Could not reach the Hub ([Errno 11001] getaddrinfo failed). Using cached commit hash for 'facebook/dinov2-small'.
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  84%|########4 | 188/223 [00:00<00:00, 1878.60it/s]Loading weights: 100%|##########| 223/223 [00:00<00:00, 2171.87it/s]
+done dinov2_s14 banglalekha inv0: 5000 imgs in 1.6 min (52 img/s) -> features\pilot_inv0\dinov2_s14\banglalekha.npz
+done dinov2_s14 banglalekha inv1: 5000 imgs in 1.2 min (69 img/s) -> features\pilot_inv1\dinov2_s14\banglalekha.npz
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  15%|#5        | 34/223 [00:00<00:00, 321.88it/s]Loading weights:  38%|###7      | 84/223 [00:00<00:00, 407.21it/s]Loading weights:  56%|#####6    | 125/223 [00:00<00:00, 399.96it/s]Loading weights:  74%|#######3  | 165/223 [00:00<00:00, 368.63it/s]Loading weights: 100%|##########| 223/223 [00:00<00:00, 473.13it/s]
+done dinov2_b14 banglalekha inv0: 5000 imgs in 5.3 min (16 img/s) -> features\pilot_inv0\dinov2_b14\banglalekha.npz
+done dinov2_b14 banglalekha inv1: 5000 imgs in 5.0 min (17 img/s) -> features\pilot_inv1\dinov2_b14\banglalekha.npz
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 9673.70it/s]
+done clip_b16 banglalekha inv0: 5000 imgs in 4.3 min (19 img/s) -> features\pilot_inv0\clip_b16\banglalekha.npz
+done clip_b16 banglalekha inv1: 5000 imgs in 4.3 min (19 img/s) -> features\pilot_inv1\clip_b16\banglalekha.npz
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:  13%|#3        | 28/208 [00:00<00:00, 274.85it/s]Loading weights:  40%|###9      | 83/208 [00:00<00:00, 399.87it/s]Loading weights:  59%|#####9    | 123/208 [00:00<00:00, 344.62it/s]Loading weights:  76%|#######5  | 158/208 [00:00<00:00, 336.74it/s]Loading weights: 100%|##########| 208/208 [00:00<00:00, 444.68it/s]
+done siglip_b16 banglalekha inv0: 5000 imgs in 3.7 min (23 img/s) -> features\pilot_inv0\siglip_b16\banglalekha.npz
+done siglip_b16 banglalekha inv1: 5000 imgs in 3.3 min (25 img/s) -> features\pilot_inv1\siglip_b16\banglalekha.npz
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:  22%|##1       | 43/198 [00:00<00:00, 326.63it/s]Loading weights:  47%|####7     | 94/198 [00:00<00:00, 420.88it/s]Loading weights:  70%|######9   | 138/198 [00:00<00:00, 360.43it/s]Loading weights: 100%|##########| 198/198 [00:00<00:00, 500.69it/s]
+done mae_b16 banglalekha inv0: 5000 imgs in 4.0 min (21 img/s) -> features\pilot_inv0\mae_b16\banglalekha.npz
+done mae_b16 banglalekha inv1: 5000 imgs in 2.3 min (36 img/s) -> features\pilot_inv1\mae_b16\banglalekha.npz
+exit=0

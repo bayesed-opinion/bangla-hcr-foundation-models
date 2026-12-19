@@ -28,8 +28,21 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.txt
 # if uv pulls in a CPU torch, remove it so the system CUDA build is used:
 uv pip uninstall --python .venv/Scripts/python.exe torch torchvision
 .venv/Scripts/python.exe scripts/download_data.py      # ~1.3 GB from Mendeley + Ekush from Drive
-.venv/Scripts/python.exe scripts/extract_data.py
+.venv/Scripts/python.exe scripts/build_arrays.py       # -> data/processed/*.npz, splits/*.csv.gz
+.venv/Scripts/python.exe scripts/verify_arrays.py
 ```
+
+## Experiments
+```bash
+# local pilot (GTX 1650: fp32 only)
+.venv/Scripts/python.exe scripts/extract_features.py --subset pilot --invert 0 1
+.venv/Scripts/python.exe scripts/pilot_probes.py
+# full runs on Kaggle (T4 x2, fp16), driven from here
+.venv/Scripts/python.exe scripts/kaggle_job.py dataset && .venv/Scripts/kaggle datasets create -p kaggle/staging/dataset
+.venv/Scripts/python.exe scripts/kaggle_job.py build extract && .venv/Scripts/kaggle kernels push -p kaggle/build/extract --accelerator NvidiaTeslaT4
+.venv/Scripts/python.exe scripts/kaggle_job.py build probes  && .venv/Scripts/kaggle kernels push -p kaggle/build/probes  --accelerator NvidiaTeslaT4
+```
+See `notes/experiment_log.md` for decisions and results.
 
 ## Layout
 ```
