@@ -7,3 +7,4 @@ checkpoints/
 runs/
 *.part
 .ipynb_checkpoints/
+.hf_cache/
