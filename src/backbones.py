@@ -22,6 +22,9 @@ import torch.nn.functional as F
 ROOT = Path(__file__).resolve().parents[1]
 # keep model weights off C: (little free space); D: project-local cache, gitignored
 os.environ.setdefault("HF_HOME", str(ROOT / ".hf_cache"))
+# transformers 5 defaults to swapping in "hub kernels" (layer code downloaded from the Hub)
+# when a model enters training mode. We never run downloaded code: keep it off.
+os.environ["USE_HUB_KERNELS"] = "NO"
 
 IMAGENET = ((0.485, 0.456, 0.406), (0.229, 0.224, 0.225))
 CLIP_STATS = ((0.48145466, 0.4578275, 0.40821073), (0.26862954, 0.26130258, 0.27577711))
@@ -65,32 +68,39 @@ class Backbone(torch.nn.Module):
             assert tuple(cfg["mean"]) == mean and tuple(cfg["std"]) == std, (cfg["mean"], cfg["std"])
         elif f == "dinov2":
             from transformers import AutoModel
-            self.net = AutoModel.from_pretrained(spec.hub_id)
+            self.net = AutoModel.from_pretrained(spec.hub_id, use_kernels=False)
         elif f == "clip":
             from transformers import CLIPVisionModel
-            self.net = CLIPVisionModel.from_pretrained(spec.hub_id)
+            self.net = CLIPVisionModel.from_pretrained(spec.hub_id, use_kernels=False)
         elif f == "siglip":
             from transformers import SiglipVisionModel
-            self.net = SiglipVisionModel.from_pretrained(spec.hub_id)
+            self.net = SiglipVisionModel.from_pretrained(spec.hub_id, use_kernels=False)
         elif f == "mae":
             from transformers import ViTMAEModel
             # mask_ratio 0: the encoder sees every patch (no masking at feature time)
-            self.net = ViTMAEModel.from_pretrained(spec.hub_id, mask_ratio=0.0)
+            self.net = ViTMAEModel.from_pretrained(spec.hub_id, mask_ratio=0.0, use_kernels=False)
         else:
             raise ValueError(f)
+        assert not getattr(self.net, "use_kernels", False), "hub kernels must stay disabled"
         self.net.eval().requires_grad_(False)
 
     def prepare(self, x_uint8: torch.Tensor, invert: bool) -> torch.Tensor:
         """(B,28,28) uint8 white-on-black -> (B,3,S,S) normalised float."""
-        x = x_uint8.float().div_(255.0).unsqueeze(1)
+        return self.prepare_float(x_uint8.float().div_(255.0).unsqueeze(1), invert)
+
+    def prepare_float(self, x: torch.Tensor, invert: bool = False) -> torch.Tensor:
+        """(B,1,28,28) float in [0,1] (e.g. after augmentation) -> (B,3,S,S) normalised."""
         if invert:
             x = 1.0 - x
-        x = F.interpolate(x, size=(self.size, self.size), mode="bicubic", align_corners=False).clamp_(0, 1)
+        x = F.interpolate(x, size=(self.size, self.size), mode="bicubic", align_corners=False).clamp(0, 1)
         return (x.expand(-1, 3, -1, -1) - self.mean) / self.std
 
     @torch.no_grad()
     def forward(self, x_uint8: torch.Tensor, invert: bool) -> dict[str, torch.Tensor]:
-        x = self.prepare(x_uint8, invert)
+        return self.features(self.prepare(x_uint8, invert))
+
+    def features(self, x: torch.Tensor) -> dict[str, torch.Tensor]:
+        """Pooled features of prepared input; differentiable (used for fine-tuning)."""
         f = self.spec.family
         if f == "timm":
             h = self.net.forward_features(x)

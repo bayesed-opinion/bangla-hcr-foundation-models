@@ -80,7 +80,7 @@ v1 crashed: the dataset lookup matched the extract kernel's feature files of the
 | CLIP ViT-B/16 | 91.23 | 94.46 | 83.69 |
 | SigLIP ViT-B/16 | 91.55 | 94.29 | 83.53 |
 | MAE ViT-B/16 | **92.34** [91.48, 93.21] | **95.11** [94.60, 95.62] | **85.18** [84.58, 85.78] |
-| *CNN from scratch, 28×28 (3 seeds)* | *96.10* | *97.74* | *92.0 (2 seeds so far)* |
+| *CNN from scratch, 28×28 (3 seeds, mean ± sd)* | *96.10 ± 0.02* | *97.74 ± 0.08* | *91.99 ± 0.07* |
 
 Macro-F1 ≈ accuracy everywhere (within 0.05 pt).
 
@@ -91,3 +91,17 @@ Macro-F1 ≈ accuracy everywhere (within 0.05 pt).
 4. RQ4 (full-data probes, mean over the 6 off-diagonal pairs): SigLIP keeps the most across datasets (82.3% cross vs 89.8% in-domain, 92% retained). MAE 80.7 (89%), ResNet 70.9 (84%). AIBangla (photographed) is the hardest target and source.
 5. **The CNN from scratch beats every frozen probe at every budget ≥ 5/class**, by a lot. BanglaLekha k=10: CNN 82.2 vs best probe 67.1. k=50: 92.1 vs 81.6. Full: 96.1 vs 92.3. Frozen FMs win only at k = 1–2 (SigLIP 30.4 vs CNN 27.1 at k=1). The CNN also transfers better (BanglaLekha→Ekush 96.4, →AIBangla 80.0).
    ⇒ Frozen features are not competitive for this task. The fair test of "do FMs help?" is fine-tuning (full and LoRA) with the same augmentation. Next on Kaggle.
+
+### CNN baseline complete (runs/cnn.csv, 432 rows; about 3 h on the GTX 1650)
+In-domain accuracy %, mean of 5 draws (full: 3 seeds):
+
+| k | 1 | 2 | 5 | 10 | 20 | 50 | 100 | 200 | 500 | full |
+|---|---|---|---|---|---|---|---|---|---|---|
+| BanglaLekha | 27.1 | 43.7 | 69.4 | 82.2 | 88.6 | 92.1 | 93.4 | 94.3 | 95.3 | 96.1 |
+| Ekush | 31.0 | 46.2 | 74.2 | 85.7 | 91.9 | 94.6 | 95.6 | 96.4 | 97.1 | 97.7 |
+| AIBangla | 15.6 | 26.5 | 47.7 | 63.0 | 74.1 | 81.1 | 85.0 | 87.2 | 90.3 | 92.0 |
+
+Cross-dataset, full data (rows = train, cols = test): AIBangla→BanglaLekha 92.5 / →Ekush 94.3; BanglaLekha→AIBangla 80.0 / →Ekush 96.3; Ekush→AIBangla 79.6 / →BanglaLekha 94.4.
+Mean cross 89.5 vs in-domain 95.3 (94% retained, the best of all methods).
+**Asymmetry:** training on the varied, photographed AIBangla transfers well to the clean scans. Scans → photos loses about 16 pt. This is a candidate discussion point (training-data diversity > quantity).
+Figure: notes/figures/label_efficiency.png now includes the CNN (black).

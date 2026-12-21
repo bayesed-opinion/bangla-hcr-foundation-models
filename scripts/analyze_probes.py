@@ -37,7 +37,9 @@ MODELS = {
     "clip_b16": "CLIP ViT-B/16",
     "siglip_b16": "SigLIP ViT-B/16",
     "mae_b16": "MAE ViT-B/16",
+    "cnn_scratch": "Small CNN, from scratch",
 }
+TRAINED = {"cnn_scratch"}   # trained end-to-end (RUNS/cnn.csv); several seeds at full data
 # baselines recede in gray; foundation models take validated categorical slots 1-5 in order
 STYLE = {
     "resnet50_in1k": dict(color="#8c8c8c", marker="s", ls="--"),
@@ -47,6 +49,7 @@ STYLE = {
     "clip_b16": dict(color="#00b894", marker="v", ls="-"),
     "siglip_b16": dict(color="#f2a600", marker="P", ls="-"),
     "mae_b16": dict(color="#ee7fac", marker="X", ls="-"),
+    "cnn_scratch": dict(color="#191919", marker="h", ls="-"),
 }
 B = 2000
 
@@ -70,6 +73,8 @@ def boot_acc(correct: np.ndarray, cl: np.ndarray, rng) -> np.ndarray:
 
 def main() -> None:
     df = pd.read_csv(RUNS / "probes.csv", dtype={"k": str})
+    if (RUNS / "cnn.csv").exists():
+        df = pd.concat([df, pd.read_csv(RUNS / "cnn.csv", dtype={"k": str})], ignore_index=True)
     models = [m for m in MODELS if m in set(df.model)]
     tabs = RUNS / "tables"
     tabs.mkdir(exist_ok=True)
@@ -83,13 +88,17 @@ def main() -> None:
         te = np.flatnonzero(split[ds] == 2)
         y = labels[ds][te]
         cl = clusters(ds, te)
-        corr = np.stack([np.load(RUNS / "preds" / f"{m}__{ds}.npz")[f"pred_{ds}"] == y for m in models]).astype(float)
+        # trained models: seed-0 predictions for CIs and paired tests; mean over seeds reported too
+        corr = np.stack([np.load(RUNS / "preds" / (f"{m}__{ds}__s0.npz" if m in TRAINED else f"{m}__{ds}.npz"))
+                         [f"pred_{ds}"] == y for m in models]).astype(float)
         bs = boot_acc(corr, cl, rng)
-        full = df[(df.k == "full") & (df.train_ds == ds) & (df.eval_ds == ds)].set_index("model")
+        full = df[(df.k == "full") & (df.train_ds == ds) & (df.eval_ds == ds)].groupby("model")
         for i, m in enumerate(models):
             lo, hi = np.percentile(bs[:, i], [2.5, 97.5])
-            rows.append({"dataset": ds, "model": m, "acc": corr[i].mean(), "ci_lo": lo, "ci_hi": hi,
-                         "macro_f1": full.loc[m, "macro_f1"], "wd": full.loc[m, "wd"]})
+            g = full.get_group(m)
+            rows.append({"dataset": ds, "model": m, "acc": g.acc.mean(), "acc_sd": g.acc.std(ddof=1),
+                         "n_seeds": len(g), "acc_seed0": corr[i].mean(), "ci_lo": lo, "ci_hi": hi,
+                         "macro_f1": g.macro_f1.mean()})
         for i, j in itertools.combinations(range(len(models)), 2):
             d = bs[:, j] - bs[:, i]
             lo, hi = np.percentile(d, [2.5, 97.5])
@@ -106,10 +115,14 @@ def main() -> None:
         cells = []
         for ds in DATASETS:
             r = ind[(ind.dataset == ds) & (ind.model == m)].iloc[0]
-            cells.append(f"{100 * r.acc:.2f} [{100 * r.ci_lo:.2f}, {100 * r.ci_hi:.2f}] · F1 {100 * r.macro_f1:.2f}")
+            if m in TRAINED:
+                cells.append(f"{100 * r.acc:.2f} ± {100 * r.acc_sd:.2f} (n={r.n_seeds}) · F1 {100 * r.macro_f1:.2f}")
+            else:
+                cells.append(f"{100 * r.acc:.2f} [{100 * r.ci_lo:.2f}, {100 * r.ci_hi:.2f}] · F1 {100 * r.macro_f1:.2f}")
         lines.append(f"| {MODELS[m]} | " + " | ".join(cells) + " |")
     (tabs / "indomain.md").write_text(
-        "Full-data linear probe, in-domain test accuracy % [95% CI] · macro-F1 %\n\n" + "\n".join(lines) + "\n",
+        "Full data, in-domain test accuracy % · macro-F1 %. Linear probes: [95% CI, writer-clustered "
+        "bootstrap]. Trained models: mean ± sd over seeds.\n\n" + "\n".join(lines) + "\n",
         encoding="utf-8")
 
     # ---------- cross-dataset (full-data probes) ----------
@@ -126,7 +139,7 @@ def main() -> None:
             np.mean([cr.loc[(m, t), t] for t in DATASETS])) for m in models]
     summ = ["| Backbone | mean in-domain | mean cross-dataset | retained |", "|---|---|---|---|"]
     summ += [f"| {MODELS[m]} | {100 * i:.1f} | {100 * o:.1f} | {100 * o / i:.0f}% |" for m, o, i in off]
-    (tabs / "cross.md").write_text("Cross-dataset accuracy % (full-data probes)\n\n" + "\n".join(summ)
+    (tabs / "cross.md").write_text("Cross-dataset accuracy % (full training data; trained models averaged over seeds)\n\n" + "\n".join(summ)
                                    + "\n" + "\n".join(out) + "\n", encoding="utf-8")
 
     # ---------- label budgets ----------
@@ -167,11 +180,12 @@ def main() -> None:
     axes[0].set_ylabel("test accuracy (%)", fontsize=9, color="#666666")
     axes[0].set_ylim(0, 100)
     h, lab = axes[0].get_legend_handles_labels()
-    fig.legend(h, lab, loc="lower center", ncol=len(models), frameon=False, fontsize=8.5,
+    fig.legend(h, lab, loc="lower center", ncol=(len(models) + 1) // 2, frameon=False, fontsize=8.5,
                bbox_to_anchor=(0.5, -0.02))
-    fig.suptitle("Linear probe on frozen features: accuracy vs label budget (mean of 5 draws; band = min-max)",
+    fig.suptitle("Frozen-feature linear probes vs a small CNN trained from scratch "
+                 "(mean of 5 label draws; band = min-max)",
                  fontsize=10.5, color="#191919", y=0.99)
-    fig.tight_layout(rect=(0, 0.07, 1, 0.96))
+    fig.tight_layout(rect=(0, 0.11, 1, 0.96))
     figp = ROOT / "notes" / "figures" / "label_efficiency.png"
     fig.savefig(figp, dpi=200, bbox_inches="tight", facecolor="white")
     print("wrote", figp)
