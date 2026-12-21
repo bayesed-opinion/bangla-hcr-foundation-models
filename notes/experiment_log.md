@@ -48,3 +48,19 @@ Full table: `runs/pilot_probes.csv`.
 - Weight decay is chosen on the full validation split even at small k (same for every method). State this in the paper.
 - Every probe is scored on the test split of all three datasets → in-domain and cross-dataset from one run.
 - Full-probe test predictions are saved, for bootstrap CIs (writer-clustered where writers exist) and error analysis.
+
+## 2026-12-21 — Kaggle runs and CNN baseline
+
+### Kaggle
+- Private dataset `antareepghosh/bhcr-processed` (3 npz, 71 MB). Kernel `bhcr-extract` (T4×2, fp16, 4 h cap) pushed.
+- Kaggle environment: torch 2.11.0+cu130, transformers 5.20.2, timm 1.0.30 (local: transformers 5.27.1, timm 1.0.32). fp16 check passes: min cosine 0.99998 (DINOv2-B), 0.99999 (CLIP).
+- Windows quirk: Kaggle CLI 2.2.5 fails on `-p some/relative/path` (it builds a temp file name from the path). Run it from inside the folder with `-p .`.
+- The token lives in `D:\SELF_PROJECTS\research\kaggle_token.txt` (outside the project). Commands read it into `KAGGLE_API_TOKEN`.
+
+### CNN from scratch (src/cnn.py, scripts/run_cnn.py) — local GTX 1650
+- VGG-style, 3 stages (32/64/128), GAP, dropout 0.3: 293k params. Native 28×28 input.
+- Training: AdamW lr 2e-3, wd 5e-4, one-cycle schedule, batch 128, label smoothing 0.1, GPU random affine (rot ±10°, scale 0.9–1.1, shear ±5°, shift ±2 px). Length max(2000 steps, 30 epochs). Best-val checkpoint, evaluated every 250 steps.
+- Same budget draws as the probes. Full data: seeds 0–2.
+- Smoke test, BanglaLekha k=10 seed 0: val 80.5%, test 82.7% (→Ekush 80.5%, →AIBangla 53.7%). 62 s.
+  **Already above the frozen-FM probes at 60/class in the pilot (~78%).** If this holds, the fair FM comparison is fine-tuning with the same augmentation, not only linear probes. Planned for Kaggle.
+- Caveat for every method: model selection uses the full validation split even at small k. State it in the paper. Possibly add a "small-val" variant later.
