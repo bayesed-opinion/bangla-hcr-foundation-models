@@ -64,3 +64,30 @@ Full table: `runs/pilot_probes.csv`.
 - Smoke test, BanglaLekha k=10 seed 0: val 80.5%, test 82.7% (→Ekush 80.5%, →AIBangla 53.7%). 62 s.
   **Already above the frozen-FM probes at 60/class in the pilot (~78%).** If this holds, the fair FM comparison is fine-tuning with the same augmentation, not only linear probes. Planned for Kaggle.
 - Caveat for every method: model selection uses the full validation split even at small k. State it in the paper. Possibly add a "small-val" variant later.
+
+## 2026-12-21 — Linear-probe results (Kaggle `bhcr-probes` v2; tables in runs/tables/)
+v1 crashed: the dataset lookup matched the extract kernel's feature files of the same name. Fixed by requiring the parent folder `bhcr-processed`.
+2,898 rows = 7 models × 3 datasets × 46 probes × 3 eval sets. Extraction took 56 min on T4×2; probes about 1.5 h.
+
+**Full data, in-domain test accuracy % [writer-clustered 95% CI]**
+
+| Backbone | BanglaLekha | Ekush | AIBangla |
+|---|---|---|---|
+| ResNet-50 (IN-1k) | 86.81 [85.55, 87.92] | 91.03 [90.25, 91.81] | 75.88 [75.13, 76.66] |
+| ViT-B/16 (IN-21k) | 89.96 [88.92, 91.02] | 93.78 [93.16, 94.39] | 82.48 [81.84, 83.17] |
+| DINOv2-S/14 | 89.93 | 93.53 | 81.65 |
+| DINOv2-B/14 | 90.55 | 94.12 | 82.74 |
+| CLIP ViT-B/16 | 91.23 | 94.46 | 83.69 |
+| SigLIP ViT-B/16 | 91.55 | 94.29 | 83.53 |
+| MAE ViT-B/16 | **92.34** [91.48, 93.21] | **95.11** [94.60, 95.62] | **85.18** [84.58, 85.78] |
+| *CNN from scratch, 28×28 (3 seeds)* | *96.10* | *97.74* | *92.0 (2 seeds so far)* |
+
+Macro-F1 ≈ accuracy everywhere (within 0.05 pt).
+
+**Findings so far**
+1. RQ1: every ViT beats the ImageNet ResNet-50 by 3–9 pt. But the *supervised* ViT-B (IN-21k) is as good as DINOv2-S/B (differences −0.8 to +0.6 pt). The architecture and pretraining scale matter more than "foundation model" per se. CLIP/SigLIP/MAE add a further +0.5 to +2.7 pt (significant).
+2. RQ2: **MAE is the best frozen backbone with full data on all three datasets, significantly** (paired cluster bootstrap): +0.8–1.7 pt over SigLIP/CLIP, +1.0–2.4 over DINOv2-B. This supports Garrido-Muñoz & Calvo-Zaragoza (2026). Notable because MAE is usually *weak* under linear probing on natural images.
+3. RQ3: at small budgets the ranking flips. **SigLIP is best for k ≤ 20–50** (e.g. BanglaLekha k=1: 30.4 vs MAE 23.4), and MAE overtakes from about k=100. Draw-to-draw variation is tiny (narrow min–max bands).
+4. RQ4 (full-data probes, mean over the 6 off-diagonal pairs): SigLIP keeps the most across datasets (82.3% cross vs 89.8% in-domain, 92% retained). MAE 80.7 (89%), ResNet 70.9 (84%). AIBangla (photographed) is the hardest target and source.
+5. **The CNN from scratch beats every frozen probe at every budget ≥ 5/class**, by a lot. BanglaLekha k=10: CNN 82.2 vs best probe 67.1. k=50: 92.1 vs 81.6. Full: 96.1 vs 92.3. Frozen FMs win only at k = 1–2 (SigLIP 30.4 vs CNN 27.1 at k=1). The CNN also transfers better (BanglaLekha→Ekush 96.4, →AIBangla 80.0).
+   ⇒ Frozen features are not competitive for this task. The fair test of "do FMs help?" is fine-tuning (full and LoRA) with the same augmentation. Next on Kaggle.
