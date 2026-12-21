@@ -1,0 +1,220 @@
+[{"stream_name":"stdout","time":2.628691918,"data":"data: /kaggle/input/datasets/antareepghosh/bhcr-processed\n"}
+,{"stream_name":"stdout","time":2.6624118450000003,"data":"Mon Dec 21 04:35:05 2026       \n"}
+,{"stream_name":"stdout","time":2.662438588,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2.662443994,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":2.6624559249999997,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2.662463744,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":2.662479027,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":2.662483385,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":2.662487612,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":2.763456938,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":2.76348201,"data":"| N/A   48C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":2.76348547,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":2.763488041,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2.763490502,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":2.763492947,"data":"| N/A   44C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":2.763495495,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":2.763497875,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2.7640765910000002,"data":"\n"}
+,{"stream_name":"stdout","time":2.764087709,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2.764092332,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":2.764095934,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":2.76409945,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":2.764102994,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":2.765665516,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":2.765676292,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":57.42571771,"data":"torch 2.11.0+cu130 cuda 13.0 gpus 2\n"}
+,{"stream_name":"stdout","time":57.42601129,"data":"transformers 5.20.2 timm 1.0.30 numpy 2.1.3 sklearn 1.6.1\n"}
+,{"stream_name":"stdout","time":123.417487885,"data":"[  1.0 min] extract_gpu0:   amp check dinov2_b14/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":123.417542665,"data":"[  1.0 min] extract_gpu1:   amp check clip_b16/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":183.417896579,"data":"[  2.0 min] extract_gpu0:   amp check dinov2_b14/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":183.418195898,"data":"[  2.0 min] extract_gpu1:   amp check clip_b16/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":243.418408723,"data":"[  3.0 min] extract_gpu0:   amp check dinov2_b14/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":243.418454791,"data":"[  3.0 min] extract_gpu1:   amp check clip_b16/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":303.41907986,"data":"[  4.0 min] extract_gpu0:   dinov2_b14 banglalekha inv0: 51200/98950  260 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":303.419115905,"data":"[  4.0 min] extract_gpu1:   clip_b16 banglalekha inv0: 51200/98950  339 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":363.419474243,"data":"[  5.0 min] extract_gpu0:   dinov2_b14 banglalekha inv0: 51200/98950  260 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":363.419518318,"data":"[  5.0 min] extract_gpu1:   clip_b16 banglalekha inv0: 51200/98950  339 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":423.41994158,"data":"[  6.0 min] extract_gpu0:   dinov2_b14 banglalekha inv0: 51200/98950  260 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":423.41998994,"data":"[  6.0 min] extract_gpu1: done clip_b16 banglalekha inv0: 98950 imgs in 4.9 min (334 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":483.420568628,"data":"[  7.0 min] extract_gpu0:   dinov2_b14 banglalekha inv0: 51200/98950  260 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":483.420612808,"data":"[  7.0 min] extract_gpu1: done clip_b16 banglalekha inv0: 98950 imgs in 4.9 min (334 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":543.421064398,"data":"[  8.0 min] extract_gpu0: done dinov2_b14 banglalekha inv0: 98950 imgs in 6.4 min (256 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":543.421103034,"data":"[  8.0 min] extract_gpu1: done clip_b16 banglalekha inv0: 98950 imgs in 4.9 min (334 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":603.421544283,"data":"[  9.0 min] extract_gpu0: done dinov2_b14 banglalekha inv0: 98950 imgs in 6.4 min (256 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":603.421680242,"data":"[  9.0 min] extract_gpu1:   clip_b16 ekush inv0: 51200/154824  325 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":663.422050059,"data":"[ 10.0 min] extract_gpu0: done dinov2_b14 banglalekha inv0: 98950 imgs in 6.4 min (256 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":663.422155939,"data":"[ 10.0 min] extract_gpu1:   clip_b16 ekush inv0: 51200/154824  325 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":723.422698104,"data":"[ 11.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 51200/154824  251 img/s  eta 7 min\n"}
+,{"stream_name":"stdout","time":723.422906702,"data":"[ 11.0 min] extract_gpu1:   clip_b16 ekush inv0: 102400/154824  327 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":783.423449464,"data":"[ 12.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 51200/154824  251 img/s  eta 7 min\n"}
+,{"stream_name":"stdout","time":783.42349202,"data":"[ 12.0 min] extract_gpu1:   clip_b16 ekush inv0: 102400/154824  327 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":843.424104401,"data":"[ 13.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 51200/154824  251 img/s  eta 7 min\n"}
+,{"stream_name":"stdout","time":843.42418327,"data":"[ 13.0 min] extract_gpu1:   clip_b16 ekush inv0: 102400/154824  327 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":903.424578415,"data":"[ 14.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 102400/154824  252 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":903.424615023,"data":"[ 14.0 min] extract_gpu1: done clip_b16 ekush inv0: 154824 imgs in 7.9 min (326 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":963.42520891,"data":"[ 15.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 102400/154824  252 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":963.4252644,"data":"[ 15.0 min] extract_gpu1: done clip_b16 ekush inv0: 154824 imgs in 7.9 min (326 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":1023.425719261,"data":"[ 16.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 102400/154824  252 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1023.425774479,"data":"[ 16.0 min] extract_gpu1: done clip_b16 ekush inv0: 154824 imgs in 7.9 min (326 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":1083.42613744,"data":"[ 17.0 min] extract_gpu0:   dinov2_b14 ekush inv0: 102400/154824  252 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1083.426180289,"data":"[ 17.0 min] extract_gpu1:   clip_b16 aibangla inv0: 51200/80403  326 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":1143.426654976,"data":"[ 18.0 min] extract_gpu0: done dinov2_b14 ekush inv0: 154824 imgs in 10.2 min (252 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/ekush.npz\n"}
+,{"stream_name":"stdout","time":1143.426773025,"data":"[ 18.0 min] extract_gpu1:   amp check siglip_b16/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":1203.427229621,"data":"[ 19.0 min] extract_gpu0: done dinov2_b14 ekush inv0: 154824 imgs in 10.2 min (252 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/ekush.npz\n"}
+,{"stream_name":"stdout","time":1203.427271632,"data":"[ 19.0 min] extract_gpu1:   amp check siglip_b16/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":1263.427740135,"data":"[ 20.0 min] extract_gpu0: done dinov2_b14 ekush inv0: 154824 imgs in 10.2 min (252 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/ekush.npz\n"}
+,{"stream_name":"stdout","time":1263.427781912,"data":"[ 20.0 min] extract_gpu1:   amp check siglip_b16/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":1323.428294343,"data":"[ 21.0 min] extract_gpu0:   dinov2_b14 aibangla inv0: 51200/80403  252 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":1323.428392023,"data":"[ 21.0 min] extract_gpu1:   siglip_b16 banglalekha inv0: 51200/98950  297 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1383.4291058,"data":"[ 22.0 min] extract_gpu0:   dinov2_b14 aibangla inv0: 51200/80403  252 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":1383.429150304,"data":"[ 22.0 min] extract_gpu1:   siglip_b16 banglalekha inv0: 51200/98950  297 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1443.429886793,"data":"[ 23.0 min] extract_gpu0:   amp check vitb16_in21k/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":1443.429935556,"data":"[ 23.0 min] extract_gpu1:   siglip_b16 banglalekha inv0: 51200/98950  297 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1503.430449396,"data":"[ 24.0 min] extract_gpu0:   amp check vitb16_in21k/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":1503.430493462,"data":"[ 24.0 min] extract_gpu1: done siglip_b16 banglalekha inv0: 98950 imgs in 5.6 min (297 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":1563.430874949,"data":"[ 25.0 min] extract_gpu0:   amp check vitb16_in21k/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":1563.430919353,"data":"[ 25.0 min] extract_gpu1: done siglip_b16 banglalekha inv0: 98950 imgs in 5.6 min (297 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":1623.431302365,"data":"[ 26.0 min] extract_gpu0:   vitb16_in21k banglalekha inv0: 51200/98950  354 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":1623.431369044,"data":"[ 26.0 min] extract_gpu1: done siglip_b16 banglalekha inv0: 98950 imgs in 5.6 min (297 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":1683.431852735,"data":"[ 27.0 min] extract_gpu0:   vitb16_in21k banglalekha inv0: 51200/98950  354 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":1683.431892215,"data":"[ 27.0 min] extract_gpu1:   siglip_b16 ekush inv0: 51200/154824  295 img/s  eta 6 min\n"}
+,{"stream_name":"stdout","time":1743.432340659,"data":"[ 28.0 min] extract_gpu0: done vitb16_in21k banglalekha inv0: 98950 imgs in 4.7 min (353 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":1743.432453439,"data":"[ 28.0 min] extract_gpu1:   siglip_b16 ekush inv0: 51200/154824  295 img/s  eta 6 min\n"}
+,{"stream_name":"stdout","time":1803.432811094,"data":"[ 29.0 min] extract_gpu0: done vitb16_in21k banglalekha inv0: 98950 imgs in 4.7 min (353 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":1803.432936335,"data":"[ 29.0 min] extract_gpu1:   siglip_b16 ekush inv0: 51200/154824  295 img/s  eta 6 min\n"}
+,{"stream_name":"stdout","time":1863.433453587,"data":"[ 30.0 min] extract_gpu0:   vitb16_in21k ekush inv0: 51200/154824  351 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":1863.433517024,"data":"[ 30.0 min] extract_gpu1:   siglip_b16 ekush inv0: 102400/154824  296 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1923.433907504,"data":"[ 31.0 min] extract_gpu0:   vitb16_in21k ekush inv0: 51200/154824  351 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":1923.43402725,"data":"[ 31.0 min] extract_gpu1:   siglip_b16 ekush inv0: 102400/154824  296 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":1983.434374717,"data":"[ 32.0 min] extract_gpu0:   vitb16_in21k ekush inv0: 51200/154824  351 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":1983.434452362,"data":"[ 32.0 min] extract_gpu1:   siglip_b16 ekush inv0: 153600/154824  296 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":2043.435106052,"data":"[ 33.0 min] extract_gpu0:   vitb16_in21k ekush inv0: 102400/154824  352 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":2043.43514638,"data":"[ 33.0 min] extract_gpu1: done siglip_b16 ekush inv0: 154824 imgs in 8.7 min (296 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":2103.435463904,"data":"[ 34.0 min] extract_gpu0:   vitb16_in21k ekush inv0: 102400/154824  352 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":2103.435519414,"data":"[ 34.0 min] extract_gpu1: done siglip_b16 ekush inv0: 154824 imgs in 8.7 min (296 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":2163.436488178,"data":"[ 35.0 min] extract_gpu0: done vitb16_in21k ekush inv0: 154824 imgs in 7.3 min (351 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/ekush.npz\n"}
+,{"stream_name":"stdout","time":2163.436522814,"data":"[ 35.0 min] extract_gpu1:   siglip_b16 aibangla inv0: 51200/80403  297 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":2223.436541587,"data":"[ 36.0 min] extract_gpu0: done vitb16_in21k ekush inv0: 154824 imgs in 7.3 min (351 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/ekush.npz\n"}
+,{"stream_name":"stdout","time":2223.436610569,"data":"[ 36.0 min] extract_gpu1:   siglip_b16 aibangla inv0: 51200/80403  297 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":2283.437059444,"data":"[ 37.0 min] extract_gpu0: done vitb16_in21k ekush inv0: 154824 imgs in 7.3 min (351 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/ekush.npz\n"}
+,{"stream_name":"stdout","time":2283.437095356,"data":"[ 37.0 min] extract_gpu1:   amp check mae_b16/mean: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":2343.437506136,"data":"[ 38.0 min] extract_gpu0:   vitb16_in21k aibangla inv0: 51200/80403  353 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":2343.437651892,"data":"[ 38.0 min] extract_gpu1:   amp check mae_b16/mean: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":2403.438126979,"data":"[ 39.0 min] extract_gpu0:   amp check dinov2_s14/mean: min cos 0.99997\n"}
+,{"stream_name":"stdout","time":2403.438254157,"data":"[ 39.0 min] extract_gpu1:   amp check mae_b16/mean: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":2463.438664183,"data":"[ 40.0 min] extract_gpu0:   dinov2_s14 banglalekha inv0: 51200/98950  692 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":2463.438774187,"data":"[ 40.0 min] extract_gpu1:   mae_b16 banglalekha inv0: 51200/98950  349 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":2523.43929064,"data":"[ 41.0 min] extract_gpu0:   dinov2_s14 banglalekha inv0: 51200/98950  692 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":2523.439349717,"data":"[ 41.0 min] extract_gpu1:   mae_b16 banglalekha inv0: 51200/98950  349 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":2583.439645523,"data":"[ 42.0 min] extract_gpu0: done dinov2_s14 banglalekha inv0: 98950 imgs in 2.4 min (692 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":2583.439772215,"data":"[ 42.0 min] extract_gpu1: done mae_b16 banglalekha inv0: 98950 imgs in 4.7 min (349 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":2643.440208413,"data":"[ 43.0 min] extract_gpu0:   dinov2_s14 ekush inv0: 51200/154824  689 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":2643.440257816,"data":"[ 43.0 min] extract_gpu1: done mae_b16 banglalekha inv0: 98950 imgs in 4.7 min (349 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":2703.440694093,"data":"[ 44.0 min] extract_gpu0:   dinov2_s14 ekush inv0: 102400/154824  690 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":2703.440830102,"data":"[ 44.0 min] extract_gpu1:   mae_b16 ekush inv0: 51200/154824  346 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":2763.441411981,"data":"[ 45.0 min] extract_gpu0: done dinov2_s14 ekush inv0: 154824 imgs in 3.7 min (689 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/ekush.npz\n"}
+,{"stream_name":"stdout","time":2763.441521517,"data":"[ 45.0 min] extract_gpu1:   mae_b16 ekush inv0: 51200/154824  346 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":2823.441942424,"data":"[ 46.0 min] extract_gpu0: done dinov2_s14 ekush inv0: 154824 imgs in 3.7 min (689 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/ekush.npz\n"}
+,{"stream_name":"stdout","time":2823.441986226,"data":"[ 46.0 min] extract_gpu1:   mae_b16 ekush inv0: 51200/154824  346 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":2883.442509567,"data":"[ 47.0 min] extract_gpu0: done dinov2_s14 aibangla inv0: 80403 imgs in 1.9 min (691 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/aibangla.npz\n"}
+,{"stream_name":"stdout","time":2883.442544624,"data":"[ 47.0 min] extract_gpu1:   mae_b16 ekush inv0: 102400/154824  346 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":2943.442994072,"data":"[ 48.0 min] extract_gpu0:   amp check resnet50_in1k/gap: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":2943.443070634,"data":"[ 48.0 min] extract_gpu1:   mae_b16 ekush inv0: 102400/154824  346 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3003.443696036,"data":"[ 49.0 min] extract_gpu0:   resnet50_in1k banglalekha inv0: 51200/98950  770 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3003.44374937,"data":"[ 49.0 min] extract_gpu1: done mae_b16 ekush inv0: 154824 imgs in 7.5 min (346 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":3063.444304639,"data":"[ 50.0 min] extract_gpu0: done resnet50_in1k banglalekha inv0: 98950 imgs in 2.2 min (758 img/s) -\u003e /kaggle/working/features/full_inv0/resnet50_in1k/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3063.444342076,"data":"[ 50.0 min] extract_gpu1: done mae_b16 ekush inv0: 154824 imgs in 7.5 min (346 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":3123.44492141,"data":"[ 51.0 min] extract_gpu0:   resnet50_in1k ekush inv0: 51200/154824  768 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3123.444960137,"data":"[ 51.0 min] extract_gpu1: done mae_b16 ekush inv0: 154824 imgs in 7.5 min (346 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":3183.445339566,"data":"[ 52.0 min] extract_gpu0:   resnet50_in1k ekush inv0: 102400/154824  770 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3183.445478554,"data":"[ 52.0 min] extract_gpu1:   mae_b16 aibangla inv0: 51200/80403  348 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3243.445966558,"data":"[ 53.0 min] extract_gpu0: done resnet50_in1k ekush inv0: 154824 imgs in 3.4 min (757 img/s) -\u003e /kaggle/working/features/full_inv0/resnet50_in1k/ekush.npz\n"}
+,{"stream_name":"stdout","time":3243.446013552,"data":"[ 53.0 min] extract_gpu1: done mae_b16 aibangla inv0: 80403 imgs in 3.9 min (348 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3303.446603051,"data":"[ 54.0 min] extract_gpu0:   resnet50_in1k aibangla inv0: 51200/80403  767 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3303.446682006,"data":"[ 54.0 min] extract_gpu1: done mae_b16 aibangla inv0: 80403 imgs in 3.9 min (348 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447116226,"data":"[ 55.0 min] extract_gpu0: done resnet50_in1k aibangla inv0: 80403 imgs in 1.8 min (763 img/s) -\u003e /kaggle/working/features/full_inv0/resnet50_in1k/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447155667,"data":"[ 55.0 min] extract_gpu1: done mae_b16 aibangla inv0: 80403 imgs in 3.9 min (348 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.44738766,"data":"===== extract_gpu0 (exit 0) =====\n"}
+,{"stream_name":"stdout","time":3363.447401697,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3363.447406995,"data":"  amp check dinov2_b14/cls: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":3363.447411632,"data":"  amp check dinov2_b14/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":3363.447416014,"data":"  dinov2_b14 banglalekha inv0: 51200/98950  260 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.447420746,"data":"done dinov2_b14 banglalekha inv0: 98950 imgs in 6.4 min (256 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.447442825,"data":"  dinov2_b14 ekush inv0: 51200/154824  251 img/s  eta 7 min\n"}
+,{"stream_name":"stdout","time":3363.447447369,"data":"  dinov2_b14 ekush inv0: 102400/154824  252 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.447450797,"data":"  dinov2_b14 ekush inv0: 153600/154824  252 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.447454173,"data":"done dinov2_b14 ekush inv0: 154824 imgs in 10.2 min (252 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.447458897,"data":"  dinov2_b14 aibangla inv0: 51200/80403  252 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.447462228,"data":"done dinov2_b14 aibangla inv0: 80403 imgs in 5.3 min (252 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_b14/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447465839,"data":"  amp check vitb16_in21k/cls: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":3363.447469551,"data":"  amp check vitb16_in21k/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":3363.44747297,"data":"  vitb16_in21k banglalekha inv0: 51200/98950  354 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.447476782,"data":"done vitb16_in21k banglalekha inv0: 98950 imgs in 4.7 min (353 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.447481213,"data":"  vitb16_in21k ekush inv0: 51200/154824  351 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":3363.447484957,"data":"  vitb16_in21k ekush inv0: 102400/154824  352 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.447488638,"data":"  vitb16_in21k ekush inv0: 153600/154824  352 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.44749221,"data":"done vitb16_in21k ekush inv0: 154824 imgs in 7.3 min (351 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.447495928,"data":"  vitb16_in21k aibangla inv0: 51200/80403  353 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447499407,"data":"done vitb16_in21k aibangla inv0: 80403 imgs in 3.8 min (353 img/s) -\u003e /kaggle/working/features/full_inv0/vitb16_in21k/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447503002,"data":"  amp check dinov2_s14/cls: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":3363.447507133,"data":"  amp check dinov2_s14/mean: min cos 0.99997\n"}
+,{"stream_name":"stdout","time":3363.447510702,"data":"  dinov2_s14 banglalekha inv0: 51200/98950  692 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447514481,"data":"done dinov2_s14 banglalekha inv0: 98950 imgs in 2.4 min (692 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.447519168,"data":"  dinov2_s14 ekush inv0: 51200/154824  689 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.44752297,"data":"  dinov2_s14 ekush inv0: 102400/154824  690 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.44752645,"data":"  dinov2_s14 ekush inv0: 153600/154824  691 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.447529971,"data":"done dinov2_s14 ekush inv0: 154824 imgs in 3.7 min (689 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.44753394,"data":"  dinov2_s14 aibangla inv0: 51200/80403  690 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447537302,"data":"done dinov2_s14 aibangla inv0: 80403 imgs in 1.9 min (691 img/s) -\u003e /kaggle/working/features/full_inv0/dinov2_s14/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447541975,"data":"  amp check resnet50_in1k/gap: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":3363.447545365,"data":"  resnet50_in1k banglalekha inv0: 51200/98950  770 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447553628,"data":"done resnet50_in1k banglalekha inv0: 98950 imgs in 2.2 min (758 img/s) -\u003e /kaggle/working/features/full_inv0/resnet50_in1k/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.44755763,"data":"  resnet50_in1k ekush inv0: 51200/154824  768 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.447561387,"data":"  resnet50_in1k ekush inv0: 102400/154824  770 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447565146,"data":"  resnet50_in1k ekush inv0: 153600/154824  770 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.447569268,"data":"done resnet50_in1k ekush inv0: 154824 imgs in 3.4 min (757 img/s) -\u003e /kaggle/working/features/full_inv0/resnet50_in1k/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.44757349,"data":"  resnet50_in1k aibangla inv0: 51200/80403  767 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.44757694,"data":"done resnet50_in1k aibangla inv0: 80403 imgs in 1.8 min (763 img/s) -\u003e /kaggle/working/features/full_inv0/resnet50_in1k/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447580923,"data":"\n"}
+,{"stream_name":"stdout","time":3363.447584542,"data":"===== extract_gpu1 (exit 0) =====\n"}
+,{"stream_name":"stdout","time":3363.447595273,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3363.447599918,"data":"  amp check clip_b16/cls: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":3363.447603291,"data":"  amp check clip_b16/mean: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":3363.44760692,"data":"  clip_b16 banglalekha inv0: 51200/98950  339 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.447610503,"data":"done clip_b16 banglalekha inv0: 98950 imgs in 4.9 min (334 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.447614491,"data":"  clip_b16 ekush inv0: 51200/154824  325 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":3363.447618257,"data":"  clip_b16 ekush inv0: 102400/154824  327 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.447622082,"data":"  clip_b16 ekush inv0: 153600/154824  327 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.447647076,"data":"done clip_b16 ekush inv0: 154824 imgs in 7.9 min (326 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.447654426,"data":"  clip_b16 aibangla inv0: 51200/80403  326 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447657973,"data":"done clip_b16 aibangla inv0: 80403 imgs in 4.1 min (327 img/s) -\u003e /kaggle/working/features/full_inv0/clip_b16/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447661848,"data":"  amp check siglip_b16/cls: min cos 0.99999\n"}
+,{"stream_name":"stdout","time":3363.447665407,"data":"  amp check siglip_b16/mean: min cos 0.99998\n"}
+,{"stream_name":"stdout","time":3363.447669201,"data":"  siglip_b16 banglalekha inv0: 51200/98950  297 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.447673047,"data":"done siglip_b16 banglalekha inv0: 98950 imgs in 5.6 min (297 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.447676966,"data":"  siglip_b16 ekush inv0: 51200/154824  295 img/s  eta 6 min\n"}
+,{"stream_name":"stdout","time":3363.447680433,"data":"  siglip_b16 ekush inv0: 102400/154824  296 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.447683861,"data":"  siglip_b16 ekush inv0: 153600/154824  296 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.44768741,"data":"done siglip_b16 ekush inv0: 154824 imgs in 8.7 min (296 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.447695807,"data":"  siglip_b16 aibangla inv0: 51200/80403  297 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.447699598,"data":"done siglip_b16 aibangla inv0: 80403 imgs in 4.5 min (298 img/s) -\u003e /kaggle/working/features/full_inv0/siglip_b16/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447703313,"data":"  amp check mae_b16/cls: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":3363.447706848,"data":"  amp check mae_b16/mean: min cos 1.00000\n"}
+,{"stream_name":"stdout","time":3363.447710393,"data":"  mae_b16 banglalekha inv0: 51200/98950  349 img/s  eta 2 min\n"}
+,{"stream_name":"stdout","time":3363.44771394,"data":"done mae_b16 banglalekha inv0: 98950 imgs in 4.7 min (349 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/banglalekha.npz\n"}
+,{"stream_name":"stdout","time":3363.44771795,"data":"  mae_b16 ekush inv0: 51200/154824  346 img/s  eta 5 min\n"}
+,{"stream_name":"stdout","time":3363.447722429,"data":"  mae_b16 ekush inv0: 102400/154824  346 img/s  eta 3 min\n"}
+,{"stream_name":"stdout","time":3363.447726368,"data":"  mae_b16 ekush inv0: 153600/154824  347 img/s  eta 0 min\n"}
+,{"stream_name":"stdout","time":3363.447729603,"data":"done mae_b16 ekush inv0: 154824 imgs in 7.5 min (346 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/ekush.npz\n"}
+,{"stream_name":"stdout","time":3363.4477335,"data":"  mae_b16 aibangla inv0: 51200/80403  348 img/s  eta 1 min\n"}
+,{"stream_name":"stdout","time":3363.447737025,"data":"done mae_b16 aibangla inv0: 80403 imgs in 3.9 min (348 img/s) -\u003e /kaggle/working/features/full_inv0/mae_b16/aibangla.npz\n"}
+,{"stream_name":"stdout","time":3363.447740852,"data":"\n"}
+,{"stream_name":"stdout","time":3363.447744263,"data":"DONE extract\n"}
+,{"stream_name":"stderr","time":3365.894472315,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3365.894498551,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3366.256872492,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3366.256901233,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3367.18678166,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3368.590908593,"data":"[NbConvertApp] Writing 313990 bytes to __results__.html\n"}
+]
