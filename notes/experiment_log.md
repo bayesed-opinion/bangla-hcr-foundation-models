@@ -105,3 +105,22 @@ Cross-dataset, full data (rows = train, cols = test): AIBangla→BanglaLekha 92.
 Mean cross 89.5 vs in-domain 95.3 (94% retained, the best of all methods).
 **Asymmetry:** training on the varied, photographed AIBangla transfers well to the clean scans. Scans → photos loses about 16 pt. This is a candidate discussion point (training-data diversity > quantity).
 Figure: notes/figures/label_efficiency.png now includes the CNN (black).
+
+## 2026-12-21 — Fine-tuning setup (src/finetune.py, scripts/run_finetune.py)
+- Head: [CLS ; mean-patch] → LayerNorm → Linear(50). Same input pipeline as the CNN: 28×28 random affine → bicubic to 224 → model normalisation. fp16 autocast + GradScaler, grad-clip 1.0, AdamW (wd 0.05 on backbone weights for FT; 0 for LoRA), head LR 1e-3, 10% warmup + cosine, batch 64, label smoothing 0.1.
+- LoRA: own implementation, rank 16, α=16, dropout 0.1, on all attention projections of the 12 blocks (q, k, v, out; timm fused qkv + proj). The count of targeted layers is asserted per family (24 timm, 48 HF).
+- Checkpoint selection: best of 5 evaluations on a fixed val subset (40/class = 2,000 images).
+- Steps: max(400, min(5 epochs, cap)). Cap 2,000 in the main runs.
+- **transformers 5 "hub kernels"**: on by default; they download and run layer code from the Hub when a model enters training mode (blocked locally by its trust check). Disabled via `USE_HUB_KERNELS=NO`, `use_kernels=False` at load time, and an assertion. Pilot features re-extracted with kernels off are identical to the stored ones.
+
+### LR pilot v1 (BanglaLekha, k=50, 400 steps, val accuracy on the 2,000-image subset)
+
+| model | FT 1e-5 | 3e-5 | 1e-4 | LoRA 2e-4 | 6e-4 | 2e-3 | FT img/s | FT peak GB |
+|---|---|---|---|---|---|---|---|---|
+| DINOv2-B | 90.5 | 92.2 | 92.9 | 88.1 | 90.0 | 92.5 | 72 | 8.7 |
+| MAE | 84.2 | 88.1 | 91.8 | 84.1 | 87.9 | 90.5 | 96 | 6.8 |
+| SigLIP | 89.9 | 91.6 | 92.3 | 88.2 | 90.2 | 91.3 | 87 | 6.8 |
+| ViT-B IN-21k | 88.9 | 90.7 | 92.6 | 86.8 | 88.7 | 90.7 | 99 | 6.2 |
+
+Every best LR was at the top of the grid → extended the grid (FT 3e-4, 1e-3; LoRA 6e-3, 2e-2) before the main runs.
+Already at k=50 every fine-tuned model (90–93% val) is far above its frozen probe (76–82% test) and close to the CNN (92.1% test).

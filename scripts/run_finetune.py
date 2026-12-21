@@ -66,6 +66,7 @@ def main() -> None:
     ap.add_argument("--epochs", type=int, default=5)
     ap.add_argument("--max-steps", type=int, default=2500)
     ap.add_argument("--pilot-steps", type=int, default=400)
+    ap.add_argument("--pilot-grid", default=None, help='override, e.g. {"ft": [3e-4], "lora": [6e-3]}')
     ap.add_argument("--val-per-class", type=int, default=40)
     ap.add_argument("--test-limit", type=int, default=0, help="debug: score only the first N test images")
     args = ap.parse_args()
@@ -95,7 +96,8 @@ def main() -> None:
         for method in args.methods:
             name = f"{mk}+{method}"
             if args.mode == "pilot":
-                plan = [("banglalekha", 50, 0, lr) for lr in PILOT_LRS[method]]
+                grid = json.loads(args.pilot_grid) if args.pilot_grid else PILOT_LRS
+                plan = [("banglalekha", 50, 0, lr) for lr in grid[method]]
             else:
                 plan = [(ds, k, s, lrs[name]) for ds in args.datasets for k, s in parse_jobs(args.jobs)]
             for tds, k, seed, lr in plan:

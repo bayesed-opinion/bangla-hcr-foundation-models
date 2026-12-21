@@ -11,8 +11,6 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
-from run_finetune import PILOT_LRS  # noqa: E402
 
 files = sorted(Path(sys.argv[1]).rglob("ft_pilot.csv"))
 assert files, "no ft_pilot.csv found"
@@ -24,7 +22,7 @@ print(df.groupby("model")[["img_s", "peak_gb"]].mean().round(1).to_string())
 choice = {}
 for m, g in df.groupby("model"):
     best = g.loc[g.val_acc.idxmax()]
-    grid = PILOT_LRS[best.method]
+    grid = sorted(g.lr.unique())   # every value tried for this model+method
     edge = best.lr in (min(grid), max(grid))
     choice[m] = float(best.lr)
     print(f"{m:22s} lr={best.lr:g} val={best.val_acc:.4f}" + ("   <-- at grid edge" if edge else ""))
