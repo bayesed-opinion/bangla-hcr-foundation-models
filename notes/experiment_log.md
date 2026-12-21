@@ -123,4 +123,14 @@ Figure: notes/figures/label_efficiency.png now includes the CNN (black).
 | ViT-B IN-21k | 88.9 | 90.7 | 92.6 | 86.8 | 88.7 | 90.7 | 99 | 6.2 |
 
 Every best LR was at the top of the grid → extended the grid (FT 3e-4, 1e-3; LoRA 6e-3, 2e-2) before the main runs.
+A trimmed main-run budget (fewer seeds, 2,000-step cap) was briefly configured and reverted: the user rules out shrinking the plan.
 Already at k=50 every fine-tuned model (90–93% val) is far above its frozen probe (76–82% test) and close to the CNN (92.1% test).
+
+### LR pilot v2 (grid extended upward)
+- Diverged (loss → non-finite, val ≈ chance): DINOv2-B FT 3e-4 and 1e-3; LoRA 6e-3 for DINOv2-B, MAE and ViT-B; ViT-B LoRA 2e-2.
+- MAE FT peaks at **3e-4** (92.6) > 1e-4 (91.8) > 1e-3 (90.4). ViT-B FT: 1e-4 (92.6) > 3e-4 (91.2) > 1e-3 (88.1).
+- Bracketed optimum: FT 1e-4 (DINOv2-B, ViT-B), 3e-4 (MAE). LoRA 2e-3 (DINOv2-B, MAE, ViT-B).
+- **Bug:** a diverged run raised an exception and killed that GPU's process, so SigLIP's higher LRs never ran. Fixed: train() now records `diverged=True` and the job continues (unit-checked). SigLIP FT 3e-4 / LoRA 6e-3 rerun as ftpilot v3.
+- ftpilot v3 (SigLIP only): FT 3e-4 → 92.2 (vs 1e-4 92.3, a tie within noise); LoRA 6e-3 diverged (2.95%). The divergence fix worked: the job completed and exited 0.
+- **Chosen LRs** (runs/ft_lrs.json, all now bracketed): FT 1e-4 (DINOv2-B, SigLIP, ViT-B), 3e-4 (MAE); LoRA 2e-3 (all four).
+- Still to tune if the full grid runs: DINOv2-S, CLIP, ResNet-50 (FT). If the main runs move to an A100 in bf16, spot-check the chosen LRs there (they were chosen under fp16).

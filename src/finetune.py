@@ -104,7 +104,9 @@ def predict(model: FineTuner, X: torch.Tensor, bs: int = 256) -> torch.Tensor:
 
 def train(model: FineTuner, Xtr, ytr, Xva, yva, *, steps: int, lr: float, head_lr: float = 1e-3,
           wd: float = 0.05, batch: int = 64, n_evals: int = 5, seed: int = 0, log=print):
-    """Warmup 10% + cosine; best-val checkpoint among n_evals evaluations. Returns (val_acc, img/s)."""
+    """Warmup 10% + cosine; best-val checkpoint among n_evals evaluations.
+    Returns (val_acc, img/s, diverged). A non-finite loss (checked every 25 steps) ends the run
+    and marks it diverged instead of raising, so the remaining runs of a job still happen."""
     dev = Xtr.device
     torch.manual_seed(seed)
     gen = torch.Generator(device=dev).manual_seed(seed)
@@ -118,7 +120,8 @@ def train(model: FineTuner, Xtr, ytr, Xva, yva, *, steps: int, lr: float, head_l
     model.train()
     n, step = len(Xtr), 0
     t0 = None
-    while step < steps:
+    diverged = False
+    while step < steps and not diverged:
         perm = torch.randperm(n, device=dev, generator=gen)
         for i in range(0, n, batch):
             idx = perm[i:i + batch]
@@ -135,19 +138,23 @@ def train(model: FineTuner, Xtr, ytr, Xva, yva, *, steps: int, lr: float, head_l
             scaler.update()
             sched.step()
             step += 1
+            if step % 25 == 0 and not math.isfinite(loss.item()):
+                diverged = True
+                log(f"    step {step}/{steps}: non-finite loss, run marked diverged")
+                break
             if step == 20:
                 torch.cuda.synchronize()
                 t0 = __import__("time").time()
             if step in eval_at:
                 acc = (predict(model, Xva) == yva).float().mean().item()
                 log(f"    step {step}/{steps} loss {loss.item():.3f} val {acc:.4f}")
-                if not math.isfinite(loss.item()):
-                    raise FloatingPointError("non-finite loss")
                 if acc > best:
                     best, best_state = acc, model.trainable_state()
             if step >= steps:
                 break
     torch.cuda.synchronize()
-    ips = (steps - 20) * batch / (__import__("time").time() - t0) if t0 else float("nan")
+    ips = (step - 20) * batch / (__import__("time").time() - t0) if t0 and step > 20 else float("nan")
+    if best_state is None:          # diverged before the first evaluation
+        return 0.0, ips, True
     model.load_state_dict(best_state, strict=False)
-    return best, ips
+    return best, ips, diverged
