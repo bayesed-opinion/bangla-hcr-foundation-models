@@ -11,3 +11,7 @@ runs/
 kaggle/build/
 kaggle/staging/
 kaggle/output/
+.venv/
+.tmp/
+bhcr_chat/
+runs/a100_smoke/

@@ -1,4 +1,4 @@
-"""Fine-tuning experiments (full fine-tuning and LoRA) on Kaggle GPUs.
+"""Fine-tuning experiments (full fine-tuning and LoRA) on Kaggle GPUs or a shared A100 (scripts/a100_grid.py).
 
   pilot: BanglaLekha, k=50 (seed-0 draw), fixed short schedule, learning-rate grid per method;
          -> RUNS/ft_pilot.csv (val accuracy, throughput, memory). Chooses the LR per model+method.
@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -72,6 +73,11 @@ def main() -> None:
     args = ap.parse_args()
     dev = "cuda"
     torch.backends.cuda.matmul.allow_tf32 = True
+    cap_gb = float(os.environ.get("BHCR_GPU_MEM_GB", "0"))   # hard per-process cap on a shared GPU
+    if cap_gb:
+        total = torch.cuda.get_device_properties(0).total_memory
+        torch.cuda.set_per_process_memory_fraction(min(1.0, cap_gb * 1e9 / total))
+        print(f"GPU memory capped at {cap_gb:g} GB of {total / 1e9:.0f} GB", flush=True)
 
     RUNS.mkdir(parents=True, exist_ok=True)
     (RUNS / "preds").mkdir(exist_ok=True)

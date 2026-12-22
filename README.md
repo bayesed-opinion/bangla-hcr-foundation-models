@@ -51,3 +51,11 @@ src/       models, feature extraction, training, evaluation
 notes/     literature review, experiment log, paper drafts
 data/      raw + processed data (git-ignored)
 ```
+
+### Fine-tuning grid on a single shared GPU (A100)
+```
+bash scripts/setup_server.sh             # venv + packages + GPU check
+python scripts/a100_grid.py --smoke      # two tiny runs
+python scripts/a100_grid.py              # full grid, memory-capped (run in tmux)
+python scripts/a100_grid.py --merge      # -> runs/finetune.csv, runs/preds/
+```

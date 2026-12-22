@@ -148,3 +148,9 @@ Code change: FineTuner head now concatenates all pooled features (ViTs [cls;mean
 ### LR pilot v5 (2026-12-22): lower edge for DINOv2-S and CLIP FT
 - DINOv2-S FT 1e-5: 89.15 (< 91.45 at 3e-5); CLIP FT 1e-5: 90.45 (< 91.70 at 3e-5). Both 3e-5 choices now bracketed.
 - runs/ft_lrs.json is FINAL for all 13 model+method pairs (6 ViTs x {ft, lora} + ResNet-50 ft).
+
+## Move to a shared A100 80 GB (2026-12-22)
+- The fine-tuning grid runs on a single shared A100: `scripts/a100_grid.py` (scheduler), `scripts/setup_server.sh`, handoff in `CLAUDE.md`.
+- Grid, nothing trimmed: 13 model+method pairs x 3 datasets x budgets {1,2,5,10,20,50,100,200,500,full} x seeds {0,1,2} = 1170 runs. Budget runs are tested in-domain; full-data runs on all 3 test sets.
+- Memory: the sum of hard per-process caps (BHCR_GPU_MEM_GB -> set_per_process_memory_fraction; 1.15 x pilot peak + 1 GB) stays <= 17.5 GB, with at most 3 processes, nice 19, and a free-memory check before each start. Cap verified on the laptop (OOM at exactly the set limit).
+- Precision unchanged (fp16 autocast + GradScaler, as in the LR pilots), so the LRs carry over.
