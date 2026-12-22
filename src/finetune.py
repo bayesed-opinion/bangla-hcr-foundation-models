@@ -53,7 +53,7 @@ def add_lora(net: nn.Module, family: str, r: int = 16, alpha: float = 16, dropou
 
 
 class FineTuner(nn.Module):
-    def __init__(self, spec: Spec, method: str, n_classes: int = 50):
+    def __init__(self, spec: Spec, method: str, n_classes: int = 50, grad_ckpt: bool = False):
         super().__init__()
         assert method in ("ft", "lora")
         self.backbone = Backbone(spec)
@@ -64,6 +64,12 @@ class FineTuner(nn.Module):
         else:
             net.requires_grad_(False)
             self.n_lora = add_lora(net, spec.family)
+        if grad_ckpt:   # recompute activations in the backward pass: same maths, less memory, ~30% slower
+            if spec.family == "timm":
+                net.set_grad_checkpointing(True)
+            else:
+                net.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+        self.grad_ckpt = grad_ckpt
         with torch.no_grad():
             dim = sum(v.shape[1] for v in self.backbone(torch.zeros(2, 28, 28, dtype=torch.uint8), False).values())
         self.head = nn.Sequential(nn.LayerNorm(dim), nn.Linear(dim, n_classes))

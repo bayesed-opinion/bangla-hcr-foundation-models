@@ -5,10 +5,14 @@ x 3 training datasets x budgets {1,2,5,10,20,50,100,200,500} and the full train 
 Budget runs are tested in-domain; full-data runs on all three test sets (cross-dataset).
 
 One task = one (model+method, training dataset) = one run_finetune.py process doing its 30 runs.
-Tasks are packed onto the GPU so that the SUM of the per-process memory caps stays within --budget-gb
-(default 17.5 GB, under the 15-20 GB share). Each process gets a hard cap via BHCR_GPU_MEM_GB
-(torch.cuda.set_per_process_memory_fraction) = 1.15 x its pilot peak + 1 GB. A task only starts if
-nvidia-smi also shows enough free memory, so other users of the GPU are never squeezed.
+The project's GPU budget is the number in runs/a100/BUDGET_GB (re-read every 30 s; --budget-gb if the
+file is missing). It is for THIS PROJECT ONLY: the user's whole container must stay <= 20 GB, and
+nvidia-smi inside the container can't see per-process memory, so the user sets the budget to whatever
+their other work leaves free. Each process gets a hard cap via BHCR_GPU_MEM_GB
+(torch.cuda.set_per_process_memory_fraction) = 1.15 x its pilot peak + 1 GB, and counts against the
+budget as cap + CTX_GB (CUDA context and libraries, measured ~0.5 GB here). Lowering the budget
+below what is running stops the newest tasks at once; they resume later from their last finished run.
+A task only starts if nvidia-smi also shows enough free memory, so other users are never squeezed.
 Processes run under `nice -n 19`.
 
 Restartable: each task writes to runs/a100/<model+method>__<ds>/ and skips finished runs on restart.
@@ -37,6 +41,7 @@ RUNS = ROOT / "runs"
 OUT = RUNS / "a100"
 JOBS = " ".join(f"{k}:0,1,2" for k in [1, 2, 5, 10, 20, 50, 100, 200, 500, "full"])
 DATASETS = ["banglalekha", "ekush", "aibangla"]
+CTX_GB = 1.0                     # per-process memory outside the cap
 ROWS_PER_TASK = 9 * 3 + 3 * 3   # 9 budgets x 3 seeds (in-domain) + full x 3 seeds x 3 test sets
 
 
@@ -63,31 +68,44 @@ def task_cmd(name: str, ds: str, jobs: str, extra: list[str]) -> list[str]:
     return (["nice", "-n", "19"] if shutil.which("nice") else []) + cmd
 
 
-def task_env(runs_dir: Path, cap: float, gpu: str) -> dict:
+def task_env(runs_dir: Path, cap: float, gpu: str, ckpt: bool = False) -> dict:
     env = dict(os.environ)
+    env["BHCR_GRAD_CKPT"] = "1" if ckpt else "0"
     env.update(BHCR_RUNS=str(runs_dir), BHCR_GPU_MEM_GB=f"{cap:.1f}", CUDA_VISIBLE_DEVICES=gpu,
                CUDA_DEVICE_ORDER="PCI_BUS_ID",   # same GPU numbering as nvidia-smi
-               USE_HUB_KERNELS="NO", PYTHONUNBUFFERED="1")
+               USE_HUB_KERNELS="NO", PYTHONUNBUFFERED="1",
+               # a busy 256-core shared node: 256 default threads per process waste CPU and slow us down
+               OMP_NUM_THREADS="8", MKL_NUM_THREADS="8")
     return env
+
+
+def read_budget(default: float) -> float:
+    try:
+        return float((OUT / "BUDGET_GB").read_text().strip())
+    except (OSError, ValueError):
+        return default
 
 
 def run_grid(args) -> None:
     lrs = json.loads((RUNS / "ft_lrs.json").read_text())
     stats = pilot_stats()
+    f = RUNS / "a100_ckpt_peaks.json"
+    ckpt_peaks = json.loads(f.read_text()) if f.exists() else {}
     tasks = []
     for name in lrs:
         if args.only and name not in args.only:
             continue
         peak, ips = stats[name]
         for ds in DATASETS:
-            tasks.append({"name": name, "ds": ds, "cap": round(1.15 * peak + 1.0, 1), "cost": 1.0 / ips})
+            t = {"name": name, "ds": ds, "cap": round(1.15 * peak + 1.0, 1), "cost": 1.0 / ips}
+            if name in ckpt_peaks:   # measured peak with gradient checkpointing (same maths, less memory)
+                t["ckpt_cap"] = round(1.15 * ckpt_peaks[name] + 1.0, 1)
+            tasks.append(t)
     tasks.sort(key=lambda t: -t["cost"])          # longest first: better packing at the end
-    for t in tasks:
-        if t["cap"] > args.budget_gb:
-            sys.exit(f"{t['name']} needs a {t['cap']} GB cap > budget {args.budget_gb} GB")
     if args.dry_run:
         for t in tasks:
-            print(f"{t['name']:<20} {t['ds']:<12} cap {t['cap']:>5.1f} GB  rel. cost {t['cost'] * 100:.2f}")
+            print(f"{t['name']:<20} {t['ds']:<12} cap {t['cap']:>5.1f} GB  footprint {t['cap'] + CTX_GB:>5.1f} GB"
+                  f"  rel. cost {t['cost'] * 100:.2f}")
         print(f"{len(tasks)} tasks, budget {args.budget_gb} GB, max {args.max_procs} processes, jobs: {JOBS}")
         return
 
@@ -96,25 +114,47 @@ def run_grid(args) -> None:
     t0 = time.time()
     solo = False
     while pending or running:
+        budget = read_budget(args.budget_gb)
+        # budget lowered below what is running: stop the newest tasks now (they resume later)
+        while running and sum(r["task"]["cap"] + CTX_GB for r in running) > budget:
+            r = running.pop()
+            r["proc"].terminate()
+            try:
+                r["proc"].wait(timeout=60)
+            except subprocess.TimeoutExpired:
+                r["proc"].kill()
+                r["proc"].wait()
+            r["log"].close()
+            pending.insert(0, r["orig"])
+            print(f"[{(time.time() - t0) / 3600:5.2f} h] budget {budget:g} GB: stopped {r['task']['name']} "
+                  f"{r['task']['ds']} (requeued)", flush=True)
         for r in running[:]:
             rc = r["proc"].poll()
             if rc is None:
                 continue
             running.remove(r)
             r["log"].close()
-            (done if rc == 0 else failed).append(r["task"])
+            (done if rc == 0 else failed).append(r["orig"])
             print(f"[{(time.time() - t0) / 3600:5.2f} h] {'done' if rc == 0 else f'FAILED rc={rc}'}: "
                   f"{r['task']['name']} {r['task']['ds']}  ({len(done)}/{len(tasks)} done)", flush=True)
         if not pending and not running and failed and not solo:
             # one retry of failed tasks, one at a time with the whole budget (e.g. after an OOM)
             print(f"retrying {len(failed)} failed task(s) one at a time", flush=True)
-            pending, failed, solo = [dict(t, cap=args.budget_gb) for t in failed], [], True
+            pending, failed, solo = [dict(t, cap=round(t["cap"] * 1.3, 1),
+                                          **({"ckpt_cap": round(t["ckpt_cap"] * 1.3, 1)} if "ckpt_cap" in t else {}))
+                                     for t in failed], [], True
         stop = (OUT / "STOP").exists()
-        used = sum(r["task"]["cap"] for r in running)
-        for t in pending[:]:
+        used = sum(r["task"]["cap"] + CTX_GB for r in running)
+        for orig in pending[:]:
             if stop or len(running) >= (1 if solo else args.max_procs):
                 break
-            if used + t["cap"] > args.budget_gb:
+            if orig["cap"] + CTX_GB <= budget:
+                t = dict(orig, ckpt=False)
+            elif orig.get("ckpt_cap") and orig["ckpt_cap"] + CTX_GB <= budget:
+                t = dict(orig, cap=orig["ckpt_cap"], ckpt=True)
+            else:
+                continue
+            if used + t["cap"] + CTX_GB > budget:
                 continue
             try:
                 free = gpu_free_gb(args.gpu)
@@ -126,17 +166,22 @@ def run_grid(args) -> None:
             runs_dir = OUT / f"{t['name']}__{t['ds']}"
             log = open(OUT / "logs" / f"{t['name']}__{t['ds']}.log", "a")
             proc = subprocess.Popen(task_cmd(t["name"], t["ds"], JOBS, []), cwd=ROOT, stdout=log,
-                                    stderr=subprocess.STDOUT, env=task_env(runs_dir, t["cap"], args.gpu))
-            running.append({"task": t, "proc": proc, "log": log})
-            pending.remove(t)
-            used += t["cap"]
-            print(f"[{(time.time() - t0) / 3600:5.2f} h] start {t['name']} {t['ds']} cap {t['cap']} GB "
-                  f"(in use {used:.1f}/{args.budget_gb} GB, GPU free {free:.0f} GB)", flush=True)
+                                    stderr=subprocess.STDOUT, env=task_env(runs_dir, t["cap"], args.gpu, t["ckpt"]))
+            running.append({"task": t, "orig": orig, "proc": proc, "log": log})
+            pending.remove(orig)
+            used += t["cap"] + CTX_GB
+            print(f"[{(time.time() - t0) / 3600:5.2f} h] start {t['name']} {t['ds']} cap {t['cap']} GB"
+                  f"{' (grad. checkpointing)' if t['ckpt'] else ''} "
+                  f"(project in use {used:.1f}/{budget:g} GB, GPU free {free:.0f} GB)", flush=True)
+        need = [min(t["cap"], t.get("ckpt_cap", t["cap"])) + CTX_GB for t in pending]
+        if pending and not running and not stop and min(need) > budget:
+            print(f"budget {budget:g} GB is below the smallest pending task ({min(need):.1f} GB): waiting", flush=True)
         if stop and not running:
             print("STOP file present and nothing running: exiting (rerun to resume)", flush=True)
             break
         (OUT / "status.json").write_text(json.dumps(
             {"hours": round((time.time() - t0) / 3600, 2), "done": len(done), "total": len(tasks),
+             "budget_gb": budget, "in_use_gb": round(sum(r["task"]["cap"] + CTX_GB for r in running), 1),
              "running": [f"{r['task']['name']} {r['task']['ds']}" for r in running],
              "failed": [f"{t['name']} {t['ds']}" for t in failed], "stop": stop}, indent=1))
         time.sleep(30)
@@ -192,7 +237,8 @@ def merge(_args) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--budget-gb", type=float, default=17.5, help="sum of per-process caps (CUDA contexts add ~0.5 GB each)")
+    ap.add_argument("--budget-gb", type=float, default=0.0,
+                    help="project GPU budget if runs/a100/BUDGET_GB is missing (0 = start nothing)")
     ap.add_argument("--max-procs", type=int, default=3)
     ap.add_argument("--gpu", default=os.environ.get("BHCR_GPU", "0"), help="GPU index as nvidia-smi shows it")
     ap.add_argument("--only", nargs="*", help="restrict to these model+method names")

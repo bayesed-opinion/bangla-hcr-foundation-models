@@ -32,7 +32,7 @@ from src.finetune import FineTuner, predict, train  # noqa: E402
 from src.paths import DATA, DATASETS, RUNS  # noqa: E402
 
 PILOT_LRS = {"ft": [1e-5, 3e-5, 1e-4], "lora": [2e-4, 6e-4, 2e-3]}
-EXTRA = ["method", "lr", "steps", "img_s", "peak_gb", "diverged"]
+EXTRA = ["method", "lr", "steps", "img_s", "peak_gb", "diverged", "grad_ckpt"]
 
 
 def val_subset(labels, val_rows, ds_i, per_class=40):
@@ -69,6 +69,8 @@ def main() -> None:
     ap.add_argument("--pilot-steps", type=int, default=400)
     ap.add_argument("--pilot-grid", default=None, help='override, e.g. {"ft": [3e-4], "lora": [6e-3]}')
     ap.add_argument("--val-per-class", type=int, default=40)
+    ap.add_argument("--grad-ckpt", action="store_true", default=os.environ.get("BHCR_GRAD_CKPT") == "1",
+                    help="gradient checkpointing (same results, less memory, slower)")
     ap.add_argument("--test-limit", type=int, default=0, help="debug: score only the first N test images")
     args = ap.parse_args()
     dev = "cuda"
@@ -120,7 +122,7 @@ def main() -> None:
                          else n_steps(len(tr), args.batch, args.min_steps, args.epochs, args.max_steps))
                 t = time.time()
                 torch.cuda.reset_peak_memory_stats()
-                model = FineTuner(SPECS[mk], method).to(dev)
+                model = FineTuner(SPECS[mk], method, grad_ckpt=args.grad_ckpt).to(dev)
                 print(f"== {name} {tds} k={k} seed={seed} lr={lr:g} n={len(tr)} steps={steps}", flush=True)
                 trt, vat = torch.from_numpy(tr).to(dev), torch.from_numpy(va).to(dev)
                 val_acc, ips, diverged = train(model, X[tds][trt], Y[tds][trt], X[tds][vat], Y[tds][vat],
@@ -132,7 +134,7 @@ def main() -> None:
                 base = {"model": name, "pool": "cat", "train_ds": tds, "k": k, "seed": seed,
                         "n_train": len(tr), "wd": 0.05, "val_acc": round(val_acc, 5), "method": method,
                         "lr": lr, "steps": steps, "img_s": round(ips, 1), "peak_gb": round(peak, 2),
-                        "diverged": diverged}
+                        "diverged": diverged, "grad_ckpt": args.grad_ckpt}
                 if not evals:
                     w.writerow({**base, "eval_ds": "", "acc": "", "macro_f1": "",
                                 "secs": round(time.time() - t, 1)})
