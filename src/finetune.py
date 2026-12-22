@@ -71,7 +71,7 @@ class FineTuner(nn.Module):
     def forward(self, x01: torch.Tensor) -> torch.Tensor:
         """x01: (B,1,28,28) float in [0,1]."""
         f = self.backbone.features(self.backbone.prepare_float(x01))
-        return self.head(torch.cat([f["cls"], f["mean"]], dim=1))
+        return self.head(torch.cat(list(f.values()), dim=1))   # ViTs: [cls; mean], ResNet: gap
 
     def param_groups(self, lr: float, head_lr: float, wd: float):
         bb = [p for p in self.backbone.parameters() if p.requires_grad]

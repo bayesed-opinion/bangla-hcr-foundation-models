@@ -95,6 +95,8 @@ def main() -> None:
     for mk in args.models:
         for method in args.methods:
             name = f"{mk}+{method}"
+            if method == "lora" and mk.startswith("resnet"):
+                continue   # LoRA targets attention projections; the ResNet baseline is full fine-tuning only
             if args.mode == "pilot":
                 grid = json.loads(args.pilot_grid) if args.pilot_grid else PILOT_LRS
                 plan = [("banglalekha", 50, 0, lr) for lr in grid[method]]
