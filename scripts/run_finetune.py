@@ -150,6 +150,11 @@ def main() -> None:
                 if k == "full" and evals:
                     np.savez(RUNS / "preds" / f"{name}__{tds}__s{seed}.npz",
                              **{f"pred_{e}": preds[e] for e in evals})
+                    # keep the weights (fp16) so test sets can be re-scored later without retraining
+                    (RUNS / "ckpt").mkdir(exist_ok=True)
+                    torch.save({k_: v.half() if v.is_floating_point() else v
+                                for k_, v in model.trainable_state().items()},
+                               RUNS / "ckpt" / f"{name}__{tds}__s{seed}.pt")
                 msg = " ".join(f"{e}={np.mean(preds[e] == data[e]['labels'][rows[e][2][:args.test_limit or None]]):.4f}"
                                for e in evals)
                 print(f"   -> val {val_acc:.4f} {msg} | {ips:.0f} img/s, peak {peak:.1f} GB, "
