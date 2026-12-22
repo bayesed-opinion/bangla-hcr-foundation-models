@@ -1,0 +1,15 @@
+{
+ "clip_b16+ft": 3e-05,
+ "clip_b16+lora": 0.002,
+ "dinov2_b14+ft": 0.0001,
+ "dinov2_b14+lora": 0.002,
+ "dinov2_s14+ft": 3e-05,
+ "dinov2_s14+lora": 0.002,
+ "mae_b16+ft": 0.0003,
+ "mae_b16+lora": 0.002,
+ "resnet50_in1k+ft": 0.001,
+ "siglip_b16+ft": 0.0001,
+ "siglip_b16+lora": 0.002,
+ "vitb16_in21k+ft": 0.0001,
+ "vitb16_in21k+lora": 0.002
+}

@@ -134,3 +134,17 @@ Already at k=50 every fine-tuned model (90–93% val) is far above its frozen pr
 - ftpilot v3 (SigLIP only): FT 3e-4 → 92.2 (vs 1e-4 92.3, a tie within noise); LoRA 6e-3 diverged (2.95%). The divergence fix worked: the job completed and exited 0.
 - **Chosen LRs** (runs/ft_lrs.json, all now bracketed): FT 1e-4 (DINOv2-B, SigLIP, ViT-B), 3e-4 (MAE); LoRA 2e-3 (all four).
 - Still to tune if the full grid runs: DINOv2-S, CLIP, ResNet-50 (FT). If the main runs move to an A100 in bf16, spot-check the chosen LRs there (they were chosen under fp16).
+
+### LR pilot v4 (2026-12-22): DINOv2-S, CLIP, ResNet-50
+Grid FT {3e-5,1e-4,3e-4,1e-3,3e-3}, LoRA {6e-4,2e-3,6e-3}; BanglaLekha k=50, 400 steps, val acc.
+Code change: FineTuner head now concatenates all pooled features (ViTs [cls;mean] unchanged, ResNet gap); LoRA skipped for ResNet.
+- DINOv2-S FT: 3e-5 91.45; 1e-4 and above collapse to ~3-6% (finite loss, NOT caught by the diverged flag). LoRA: 6e-4 90.45, 2e-3 90.85, 6e-3 collapses.
+- CLIP FT: 3e-5 91.70, 1e-4 91.25, 3e-4+ collapse. LoRA: 6e-4 89.95, 2e-3 91.55, 6e-3 collapses.
+- ResNet-50 FT: 3e-5 83.2, 1e-4 89.25, 3e-4 91.5, 1e-3 91.8, 3e-3 90.9 -> 1e-3.
+- Throughput T4: DINOv2-S ~180 img/s (4.2 GB), CLIP ~85 (7.6 GB), ResNet-50 ~199 (3.6 GB).
+- DINOv2-S and CLIP FT best at grid edge (3e-5) -> v5 tests 1e-5.
+- Note for the paper: too-high LRs collapse to chance rather than producing NaN; report this, and check main-run val curves for collapse.
+
+### LR pilot v5 (2026-12-22): lower edge for DINOv2-S and CLIP FT
+- DINOv2-S FT 1e-5: 89.15 (< 91.45 at 3e-5); CLIP FT 1e-5: 90.45 (< 91.70 at 3e-5). Both 3e-5 choices now bracketed.
+- runs/ft_lrs.json is FINAL for all 13 model+method pairs (6 ViTs x {ft, lora} + ResNet-50 ft).
