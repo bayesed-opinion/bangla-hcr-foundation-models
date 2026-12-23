@@ -114,8 +114,14 @@ def keep_splits(old_npz: Path, names: list[str], labels: np.ndarray, qc: np.ndar
     split = np.where(qc, old["split"], -1).astype(np.int8)
     new = np.flatnonzero(qc & (old["split"] == -1))
     rng = np.random.default_rng(SEED + 1)
+    groups = old["groups"]
     for i in new:
-        split[i] = rng.choice(3, p=FRACS)
+        if groups[i] != "":   # writer-disjoint datasets: join the writer's existing split
+            same = split[(groups == groups[i]) & (split != -1)]
+            if len(same):
+                split[i] = same[0]
+                continue
+        split[i] = rng.choice(3, p=FRACS)   # no writer info (AIBangla), or a writer with no other images
     print(f"  kept splits from {old_npz.name}: {int((qc & (old['split'] != -1)).sum())} kept, "
           f"{int((~qc & (old['split'] != -1)).sum())} now fail QC (-> excluded), {len(new)} newly pass QC (assigned)",
           flush=True)
