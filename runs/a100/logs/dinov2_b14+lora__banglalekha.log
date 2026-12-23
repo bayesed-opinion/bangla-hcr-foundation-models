@@ -1,0 +1,242 @@
+GPU memory capped at 8.5 GB of 85 GB
+startup: data on GPU after 8 s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<01:12,  3.05it/s]Loading weights:  10%|▉         | 22/223 [00:00<00:04, 46.63it/s]Loading weights:  16%|█▌        | 36/223 [00:00<00:02, 62.58it/s]Loading weights:  20%|█▉        | 44/223 [00:00<00:03, 47.07it/s]Loading weights:  22%|██▏       | 50/223 [00:01<00:04, 39.86it/s]Loading weights:  38%|███▊      | 84/223 [00:01<00:01, 79.93it/s]Loading weights:  46%|████▌     | 102/223 [00:01<00:01, 96.40it/s]Loading weights:  51%|█████     | 114/223 [00:01<00:01, 99.86it/s]Loading weights:  67%|██████▋   | 149/223 [00:01<00:00, 142.38it/s]Loading weights:  82%|████████▏ | 183/223 [00:01<00:00, 185.08it/s]Loading weights:  91%|█████████▏| 204/223 [00:02<00:00, 169.98it/s]Loading weights: 100%|██████████| 223/223 [00:02<00:00, 108.43it/s]
+== dinov2_b14+lora banglalekha k=1 seed=0 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.714 val 0.3315
+    step 160/400 loss 0.704 val 0.3705
+    step 240/400 loss 0.703 val 0.3740
+    step 320/400 loss 0.703 val 0.3775
+    step 400/400 loss 0.703 val 0.3740
+   -> val 0.3775 banglalekha=0.3890 | 351 img/s, peak 5.3 GB, 3.9 min (model load 92 s, train 127 s, test+save 16 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:27,  7.99it/s]Loading weights:   8%|▊         | 17/223 [00:00<00:02, 81.47it/s]Loading weights:  14%|█▍        | 32/223 [00:00<00:02, 90.68it/s]Loading weights:  19%|█▉        | 42/223 [00:00<00:02, 73.72it/s]Loading weights:  26%|██▌       | 58/223 [00:00<00:01, 83.86it/s]Loading weights:  32%|███▏      | 72/223 [00:00<00:01, 97.30it/s]Loading weights:  46%|████▌     | 102/223 [00:00<00:00, 135.15it/s]Loading weights:  64%|██████▍   | 143/223 [00:01<00:00, 203.95it/s]Loading weights:  74%|███████▍  | 166/223 [00:01<00:00, 167.14it/s]Loading weights:  84%|████████▍ | 188/223 [00:01<00:00, 161.07it/s]Loading weights:  92%|█████████▏| 206/223 [00:01<00:00, 164.25it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 141.13it/s]
+== dinov2_b14+lora banglalekha k=1 seed=1 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.712 val 0.2730
+    step 160/400 loss 0.704 val 0.2965
+    step 240/400 loss 0.703 val 0.2990
+    step 320/400 loss 0.703 val 0.3070
+    step 400/400 loss 0.703 val 0.3085
+   -> val 0.3085 banglalekha=0.3162 | 381 img/s, peak 5.3 GB, 1.5 min (model load 12 s, train 69 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7761.17it/s]
+== dinov2_b14+lora banglalekha k=1 seed=2 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.714 val 0.2785
+    step 160/400 loss 0.704 val 0.3010
+    step 240/400 loss 0.703 val 0.3105
+    step 320/400 loss 0.703 val 0.3110
+    step 400/400 loss 0.703 val 0.3135
+   -> val 0.3135 banglalekha=0.3162 | 545 img/s, peak 5.3 GB, 1.1 min (model load 3 s, train 49 s, test+save 13 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 5371.60it/s]
+== dinov2_b14+lora banglalekha k=2 seed=0 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.766 val 0.3890
+    step 160/400 loss 0.712 val 0.4730
+    step 240/400 loss 0.705 val 0.5040
+    step 320/400 loss 0.704 val 0.5060
+    step 400/400 loss 0.704 val 0.5070
+   -> val 0.5070 banglalekha=0.5215 | 292 img/s, peak 6.5 GB, 2.1 min (model load 6 s, train 111 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:23,  9.39it/s]Loading weights:  11%|█         | 25/223 [00:00<00:01, 104.62it/s]Loading weights:  21%|██        | 47/223 [00:00<00:01, 140.71it/s]Loading weights:  27%|██▋       | 61/223 [00:00<00:01, 120.72it/s]Loading weights:  43%|████▎     | 97/223 [00:00<00:00, 162.24it/s]Loading weights:  62%|██████▏   | 138/223 [00:00<00:00, 207.67it/s]Loading weights:  74%|███████▎  | 164/223 [00:00<00:00, 218.87it/s]Loading weights:  85%|████████▍ | 189/223 [00:01<00:00, 225.97it/s]Loading weights:  95%|█████████▌| 212/223 [00:01<00:00, 221.30it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 195.16it/s]
+== dinov2_b14+lora banglalekha k=2 seed=1 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.746 val 0.3795
+    step 160/400 loss 0.715 val 0.4630
+    step 240/400 loss 0.705 val 0.4805
+    step 320/400 loss 0.704 val 0.4865
+    step 400/400 loss 0.704 val 0.4845
+   -> val 0.4865 banglalekha=0.5045 | 553 img/s, peak 6.5 GB, 1.6 min (model load 13 s, train 55 s, test+save 26 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   4%|▍         | 10/223 [00:00<00:02, 94.65it/s]Loading weights:  10%|▉         | 22/223 [00:00<00:02, 74.73it/s]Loading weights:  26%|██▌       | 57/223 [00:00<00:01, 162.28it/s]Loading weights:  34%|███▎      | 75/223 [00:00<00:00, 158.78it/s]Loading weights:  42%|████▏     | 93/223 [00:00<00:00, 162.03it/s]Loading weights:  54%|█████▍    | 120/223 [00:00<00:00, 178.19it/s]Loading weights:  62%|██████▏   | 139/223 [00:00<00:00, 166.11it/s]Loading weights:  85%|████████▍ | 189/223 [00:01<00:00, 238.20it/s]Loading weights:  96%|█████████▌| 213/223 [00:01<00:00, 225.60it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 194.87it/s]
+== dinov2_b14+lora banglalekha k=2 seed=2 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.753 val 0.4320
+    step 160/400 loss 0.712 val 0.4985
+    step 240/400 loss 0.705 val 0.5170
+    step 320/400 loss 0.704 val 0.5200
+    step 400/400 loss 0.704 val 0.5190
+   -> val 0.5200 banglalekha=0.5336 | 386 img/s, peak 6.5 GB, 2.0 min (model load 30 s, train 80 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:32,  6.76it/s]Loading weights:  27%|██▋       | 60/223 [00:00<00:00, 275.54it/s]Loading weights:  54%|█████▍    | 120/223 [00:00<00:00, 397.04it/s]Loading weights:  84%|████████▍ | 187/223 [00:00<00:00, 471.75it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 414.90it/s]
+== dinov2_b14+lora banglalekha k=5 seed=0 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.793 val 0.6335
+    step 160/400 loss 0.735 val 0.7005
+    step 240/400 loss 0.710 val 0.7355
+    step 320/400 loss 0.707 val 0.7380
+    step 400/400 loss 0.706 val 0.7380
+   -> val 0.7380 banglalekha=0.7529 | 191 img/s, peak 6.5 GB, 2.7 min (model load 9 s, train 136 s, test+save 15 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   1%|▏         | 3/223 [00:00<00:12, 17.50it/s]Loading weights:  11%|█         | 24/223 [00:00<00:02, 93.14it/s]Loading weights:  25%|██▌       | 56/223 [00:00<00:01, 139.03it/s]Loading weights:  36%|███▋      | 81/223 [00:00<00:01, 139.55it/s]Loading weights:  57%|█████▋    | 127/223 [00:00<00:00, 199.33it/s]Loading weights:  66%|██████▋   | 148/223 [00:00<00:00, 190.14it/s]Loading weights:  82%|████████▏ | 182/223 [00:01<00:00, 222.41it/s]Loading weights:  92%|█████████▏| 206/223 [00:01<00:00, 86.31it/s] Loading weights: 100%|██████████| 223/223 [00:01<00:00, 124.98it/s]
+== dinov2_b14+lora banglalekha k=5 seed=1 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.799 val 0.6280
+    step 160/400 loss 0.732 val 0.7045
+    step 240/400 loss 0.709 val 0.7530
+    step 320/400 loss 0.706 val 0.7570
+    step 400/400 loss 0.706 val 0.7585
+   -> val 0.7585 banglalekha=0.7692 | 171 img/s, peak 6.5 GB, 4.2 min (model load 60 s, train 175 s, test+save 19 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:05, 40.38it/s]Loading weights:  11%|█         | 25/223 [00:00<00:02, 83.42it/s]Loading weights:  19%|█▉        | 43/223 [00:00<00:01, 114.63it/s]Loading weights:  25%|██▌       | 56/223 [00:00<00:01, 111.04it/s]Loading weights:  38%|███▊      | 85/223 [00:00<00:00, 163.77it/s]Loading weights:  54%|█████▍    | 120/223 [00:00<00:00, 216.98it/s]Loading weights:  65%|██████▌   | 146/223 [00:00<00:00, 207.18it/s]Loading weights:  75%|███████▌  | 168/223 [00:01<00:00, 183.59it/s]Loading weights:  84%|████████▍ | 188/223 [00:01<00:00, 103.53it/s]Loading weights:  91%|█████████ | 203/223 [00:01<00:00, 106.86it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 134.84it/s]
+== dinov2_b14+lora banglalekha k=5 seed=2 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.797 val 0.6215
+    step 160/400 loss 0.733 val 0.6840
+    step 240/400 loss 0.709 val 0.7420
+    step 320/400 loss 0.707 val 0.7525
+    step 400/400 loss 0.706 val 0.7530
+   -> val 0.7530 banglalekha=0.7683 | 73 img/s, peak 6.5 GB, 6.0 min (model load 11 s, train 341 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   1%|          | 2/223 [00:00<00:21, 10.10it/s]Loading weights:   8%|▊         | 17/223 [00:00<00:03, 61.31it/s]Loading weights:  15%|█▌        | 34/223 [00:00<00:01, 98.02it/s]Loading weights:  23%|██▎       | 52/223 [00:00<00:01, 120.90it/s]Loading weights:  30%|██▉       | 66/223 [00:00<00:01, 124.42it/s]Loading weights:  36%|███▌      | 80/223 [00:00<00:01, 126.54it/s]Loading weights:  53%|█████▎    | 118/223 [00:00<00:00, 199.99it/s]Loading weights:  69%|██████▊   | 153/223 [00:01<00:00, 209.62it/s]Loading weights:  85%|████████▌ | 190/223 [00:01<00:00, 225.04it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 182.83it/s]
+== dinov2_b14+lora banglalekha k=10 seed=0 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.994 val 0.7290
+    step 160/400 loss 0.753 val 0.8005
+    step 240/400 loss 0.718 val 0.8425
+    step 320/400 loss 0.710 val 0.8615
+    step 400/400 loss 0.710 val 0.8650
+   -> val 0.8650 banglalekha=0.8640 | 38 img/s, peak 6.5 GB, 13.3 min (model load 17 s, train 761 s, test+save 20 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<03:22,  1.10it/s]Loading weights:   1%|          | 2/223 [00:01<02:23,  1.54it/s]Loading weights:   3%|▎         | 6/223 [00:01<00:38,  5.59it/s]Loading weights:  27%|██▋       | 60/223 [00:01<00:02, 75.78it/s]Loading weights:  36%|███▋      | 81/223 [00:01<00:01, 96.02it/s]Loading weights:  45%|████▌     | 101/223 [00:01<00:01, 114.58it/s]Loading weights:  62%|██████▏   | 138/223 [00:01<00:00, 166.80it/s]Loading weights:  76%|███████▌  | 170/223 [00:02<00:00, 201.60it/s]Loading weights:  89%|████████▉ | 198/223 [00:02<00:00, 205.37it/s]Loading weights: 100%|██████████| 223/223 [00:02<00:00, 99.91it/s] 
+== dinov2_b14+lora banglalekha k=10 seed=1 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.848 val 0.7300
+    step 160/400 loss 0.801 val 0.8005
+    step 240/400 loss 0.724 val 0.8540
+    step 320/400 loss 0.713 val 0.8650
+    step 400/400 loss 0.710 val 0.8645
+   -> val 0.8650 banglalekha=0.8786 | 575 img/s, peak 6.5 GB, 2.7 min (model load 23 s, train 130 s, test+save 11 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   3%|▎         | 7/223 [00:00<00:03, 64.88it/s]Loading weights:  14%|█▍        | 31/223 [00:00<00:01, 106.31it/s]Loading weights:  22%|██▏       | 50/223 [00:00<00:01, 126.02it/s]Loading weights:  40%|███▉      | 89/223 [00:00<00:00, 204.29it/s]Loading weights:  52%|█████▏    | 117/223 [00:00<00:00, 224.44it/s]Loading weights:  65%|██████▍   | 144/223 [00:00<00:00, 228.72it/s]Loading weights:  83%|████████▎ | 185/223 [00:00<00:00, 235.74it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 221.64it/s]
+== dinov2_b14+lora banglalekha k=10 seed=2 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.891 val 0.7305
+    step 160/400 loss 0.783 val 0.8010
+    step 240/400 loss 0.721 val 0.8440
+    step 320/400 loss 0.711 val 0.8535
+    step 400/400 loss 0.710 val 0.8530
+   -> val 0.8535 banglalekha=0.8660 | 357 img/s, peak 6.5 GB, 1.8 min (model load 13 s, train 81 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   7%|▋         | 15/223 [00:00<00:01, 143.44it/s]Loading weights:  16%|█▌        | 36/223 [00:00<00:01, 153.39it/s]Loading weights:  26%|██▋       | 59/223 [00:00<00:01, 154.28it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:00, 170.49it/s]Loading weights:  53%|█████▎    | 119/223 [00:00<00:00, 224.51it/s]Loading weights:  66%|██████▋   | 148/223 [00:00<00:00, 232.02it/s]Loading weights:  79%|███████▉  | 177/223 [00:00<00:00, 227.05it/s]Loading weights:  90%|█████████ | 201/223 [00:00<00:00, 229.84it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 222.51it/s]
+== dinov2_b14+lora banglalekha k=20 seed=0 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.163 val 0.7755
+    step 160/400 loss 0.826 val 0.8490
+    step 240/400 loss 0.760 val 0.8650
+    step 320/400 loss 0.721 val 0.8930
+    step 400/400 loss 0.716 val 0.8930
+   -> val 0.8930 banglalekha=0.9082 | 577 img/s, peak 6.5 GB, 1.1 min (model load 9 s, train 51 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7942.21it/s]
+== dinov2_b14+lora banglalekha k=20 seed=1 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.108 val 0.7805
+    step 160/400 loss 0.885 val 0.8395
+    step 240/400 loss 0.776 val 0.8695
+    step 320/400 loss 0.717 val 0.8925
+    step 400/400 loss 0.718 val 0.8945
+   -> val 0.8945 banglalekha=0.9119 | 562 img/s, peak 6.5 GB, 0.9 min (model load 3 s, train 46 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7930.69it/s]
+== dinov2_b14+lora banglalekha k=20 seed=2 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.048 val 0.7735
+    step 160/400 loss 0.819 val 0.8225
+    step 240/400 loss 0.752 val 0.8780
+    step 320/400 loss 0.732 val 0.8945
+    step 400/400 loss 0.717 val 0.8930
+   -> val 0.8945 banglalekha=0.9065 | 575 img/s, peak 6.5 GB, 0.9 min (model load 3 s, train 45 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7474.21it/s]
+== dinov2_b14+lora banglalekha k=50 seed=0 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.246 val 0.7990
+    step 160/400 loss 0.917 val 0.8725
+    step 240/400 loss 0.794 val 0.9035
+    step 320/400 loss 0.740 val 0.9210
+    step 400/400 loss 0.733 val 0.9230
+   -> val 0.9230 banglalekha=0.9348 | 549 img/s, peak 6.5 GB, 1.0 min (model load 2 s, train 48 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7451.76it/s]
+== dinov2_b14+lora banglalekha k=50 seed=1 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.361 val 0.8005
+    step 160/400 loss 0.995 val 0.8880
+    step 240/400 loss 0.812 val 0.9045
+    step 320/400 loss 0.738 val 0.9240
+    step 400/400 loss 0.728 val 0.9245
+   -> val 0.9245 banglalekha=0.9339 | 529 img/s, peak 6.5 GB, 1.0 min (model load 2 s, train 50 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7227.81it/s]
+== dinov2_b14+lora banglalekha k=50 seed=2 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.183 val 0.8035
+    step 160/400 loss 0.951 val 0.8545
+    step 240/400 loss 0.826 val 0.9065
+    step 320/400 loss 0.735 val 0.9245
+    step 400/400 loss 0.743 val 0.9245
+   -> val 0.9245 banglalekha=0.9353 | 52 img/s, peak 6.5 GB, 9.1 min (model load 3 s, train 475 s, test+save 66 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   6%|▌         | 13/223 [00:00<00:01, 121.05it/s]Loading weights:  13%|█▎        | 30/223 [00:00<00:01, 130.14it/s]Loading weights:  26%|██▌       | 57/223 [00:00<00:01, 160.73it/s]Loading weights:  33%|███▎      | 74/223 [00:00<00:01, 145.44it/s]Loading weights:  45%|████▌     | 101/223 [00:01<00:02, 47.11it/s]Loading weights:  50%|█████     | 112/223 [00:05<00:10, 10.57it/s]Loading weights:  53%|█████▎    | 119/223 [00:05<00:08, 11.90it/s]Loading weights:  67%|██████▋   | 150/223 [00:06<00:03, 22.51it/s]Loading weights:  77%|███████▋  | 172/223 [00:06<00:01, 32.17it/s]Loading weights:  90%|█████████ | 201/223 [00:06<00:00, 47.44it/s]Loading weights: 100%|██████████| 223/223 [00:06<00:00, 35.07it/s]
+== dinov2_b14+lora banglalekha k=100 seed=0 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.274 val 0.8040
+    step 160/400 loss 0.978 val 0.8750
+    step 240/400 loss 0.850 val 0.9095
+    step 320/400 loss 0.793 val 0.9225
+    step 400/400 loss 0.775 val 0.9340
+   -> val 0.9340 banglalekha=0.9454 | 369 img/s, peak 6.5 GB, 2.1 min (model load 28 s, train 83 s, test+save 15 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 171/223 [00:00<00:00, 1709.19it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 2111.03it/s]
+== dinov2_b14+lora banglalekha k=100 seed=1 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.200 val 0.8335
+    step 160/400 loss 1.027 val 0.8915
+    step 240/400 loss 0.873 val 0.9005
+    step 320/400 loss 0.784 val 0.9265
+    step 400/400 loss 0.783 val 0.9315
+   -> val 0.9315 banglalekha=0.9427 | 411 img/s, peak 6.5 GB, 1.3 min (model load 8 s, train 63 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7081.38it/s]
+== dinov2_b14+lora banglalekha k=100 seed=2 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.308 val 0.7970
+    step 160/400 loss 1.041 val 0.8820
+    step 240/400 loss 0.970 val 0.9140
+    step 320/400 loss 0.790 val 0.9250
+    step 400/400 loss 0.770 val 0.9320
+   -> val 0.9320 banglalekha=0.9440 | 510 img/s, peak 6.5 GB, 1.1 min (model load 4 s, train 51 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7544.14it/s]
+== dinov2_b14+lora banglalekha k=200 seed=0 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.387 val 0.8600
+    step 314/785 loss 1.034 val 0.8785
+    step 471/785 loss 0.900 val 0.9185
+    step 628/785 loss 0.781 val 0.9360
+    step 785/785 loss 0.749 val 0.9395
+   -> val 0.9395 banglalekha=0.9538 | 580 img/s, peak 6.5 GB, 1.6 min (model load 3 s, train 86 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7469.31it/s]
+== dinov2_b14+lora banglalekha k=200 seed=1 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.356 val 0.8465
+    step 314/785 loss 1.020 val 0.8815
+    step 471/785 loss 0.952 val 0.9245
+    step 628/785 loss 0.899 val 0.9345
+    step 785/785 loss 0.816 val 0.9385
+   -> val 0.9385 banglalekha=0.9542 | 165 img/s, peak 6.5 GB, 5.3 min (model load 3 s, train 300 s, test+save 16 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:30,  7.32it/s]Loading weights:   2%|▏         | 4/223 [00:00<00:15, 13.91it/s]Loading weights:  11%|█         | 25/223 [00:00<00:04, 44.89it/s]Loading weights:  24%|██▍       | 53/223 [00:00<00:01, 93.27it/s]Loading weights:  32%|███▏      | 71/223 [00:00<00:01, 107.37it/s]Loading weights:  40%|███▉      | 89/223 [00:00<00:01, 119.02it/s]Loading weights:  53%|█████▎    | 119/223 [00:01<00:00, 155.88it/s]Loading weights:  66%|██████▌   | 147/223 [00:01<00:00, 179.18it/s]Loading weights:  75%|███████▍  | 167/223 [00:01<00:00, 178.21it/s]Loading weights:  93%|█████████▎| 207/223 [00:01<00:00, 228.68it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 149.90it/s]
+== dinov2_b14+lora banglalekha k=200 seed=2 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.229 val 0.8290
+    step 314/785 loss 0.992 val 0.8955
+    step 471/785 loss 0.862 val 0.9245
+    step 628/785 loss 0.828 val 0.9365
+    step 785/785 loss 0.778 val 0.9385
+   -> val 0.9385 banglalekha=0.9509 | 352 img/s, peak 6.5 GB, 2.8 min (model load 11 s, train 144 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6600.22it/s]
+== dinov2_b14+lora banglalekha k=500 seed=0 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.203 val 0.8370
+    step 782/1955 loss 1.084 val 0.8935
+    step 1173/1955 loss 1.136 val 0.9345
+    step 1564/1955 loss 0.903 val 0.9405
+    step 1955/1955 loss 0.728 val 0.9460
+   -> val 0.9460 banglalekha=0.9598 | 97 img/s, peak 6.5 GB, 21.7 min (model load 3 s, train 1275 s, test+save 26 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:05, 39.34it/s]Loading weights:  11%|█         | 24/223 [00:00<00:01, 115.26it/s]Loading weights:  22%|██▏       | 49/223 [00:00<00:01, 159.03it/s]Loading weights:  30%|██▉       | 66/223 [00:00<00:01, 122.47it/s]Loading weights:  39%|███▊      | 86/223 [00:00<00:00, 142.63it/s]Loading weights:  59%|█████▊    | 131/223 [00:00<00:00, 210.16it/s]Loading weights:  77%|███████▋  | 171/223 [00:00<00:00, 257.92it/s]Loading weights:  89%|████████▉ | 199/223 [00:01<00:00, 246.67it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 206.70it/s]
+== dinov2_b14+lora banglalekha k=500 seed=1 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.130 val 0.8670
+    step 782/1955 loss 1.022 val 0.9020
+    step 1173/1955 loss 0.851 val 0.9220
+    step 1564/1955 loss 0.789 val 0.9430
+    step 1955/1955 loss 0.754 val 0.9450
+   -> val 0.9450 banglalekha=0.9597 | 215 img/s, peak 6.5 GB, 10.4 min (model load 12 s, train 584 s, test+save 30 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:28,  7.66it/s]Loading weights:   5%|▌         | 12/223 [00:00<00:03, 55.44it/s]Loading weights:  14%|█▍        | 31/223 [00:00<00:01, 104.74it/s]Loading weights:  19%|█▉        | 42/223 [00:00<00:01, 92.64it/s] Loading weights:  23%|██▎       | 52/223 [00:00<00:01, 89.42it/s]Loading weights:  37%|███▋      | 82/223 [00:00<00:00, 143.17it/s]Loading weights:  49%|████▉     | 110/223 [00:00<00:00, 178.36it/s]Loading weights:  68%|██████▊   | 151/223 [00:00<00:00, 230.10it/s]Loading weights:  84%|████████▍ | 188/223 [00:01<00:00, 246.71it/s]Loading weights:  96%|█████████▌| 213/223 [00:01<00:00, 232.16it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 178.85it/s]
+== dinov2_b14+lora banglalekha k=500 seed=2 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.211 val 0.8580
+    step 782/1955 loss 1.168 val 0.9035
+    step 1173/1955 loss 0.884 val 0.9325
+    step 1564/1955 loss 0.779 val 0.9415
+    step 1955/1955 loss 0.854 val 0.9455
+   -> val 0.9455 banglalekha=0.9602 | 100 img/s, peak 6.5 GB, 21.4 min (model load 13 s, train 1247 s, test+save 27 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:27,  8.15it/s]Loading weights:   6%|▋         | 14/223 [00:00<00:02, 71.86it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:01, 113.11it/s]Loading weights:  24%|██▍       | 54/223 [00:00<00:01, 99.88it/s] Loading weights:  30%|██▉       | 66/223 [00:00<00:01, 99.56it/s]Loading weights:  36%|███▌      | 80/223 [00:00<00:01, 107.94it/s]Loading weights:  52%|█████▏    | 117/223 [00:00<00:00, 160.66it/s]Loading weights:  71%|███████▏  | 159/223 [00:01<00:00, 209.16it/s]Loading weights:  85%|████████▌ | 190/223 [00:01<00:00, 214.74it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 172.19it/s]
+== dinov2_b14+lora banglalekha k=full seed=0 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.375 val 0.8580
+    step 1000/2500 loss 1.038 val 0.9115
+    step 1500/2500 loss 0.877 val 0.9315
+    step 2000/2500 loss 0.771 val 0.9430
+    step 2500/2500 loss 0.796 val 0.9455
+   -> val 0.9455 banglalekha=0.9627 ekush=0.9719 aibangla=0.8678 | 224 img/s, peak 6.6 GB, 13.5 min (model load 13 s, train 717 s, test+save 78 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  11%|█         | 24/223 [00:00<00:01, 174.77it/s]Loading weights:  19%|█▉        | 42/223 [00:00<00:01, 155.70it/s]Loading weights:  26%|██▌       | 58/223 [00:00<00:01, 110.89it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:01, 138.27it/s]Loading weights:  51%|█████     | 113/223 [00:00<00:00, 172.91it/s]Loading weights:  61%|██████    | 135/223 [00:00<00:00, 163.67it/s]Loading weights:  74%|███████▎  | 164/223 [00:01<00:00, 178.54it/s]Loading weights:  82%|████████▏ | 183/223 [00:01<00:00, 179.77it/s]Loading weights:  91%|█████████ | 202/223 [00:01<00:00, 178.80it/s]Loading weights:  99%|█████████▉| 221/223 [00:01<00:00, 181.77it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 168.70it/s]
+== dinov2_b14+lora banglalekha k=full seed=1 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.258 val 0.8635
+    step 1000/2500 loss 1.050 val 0.8835
+    step 1500/2500 loss 1.191 val 0.9240
+    step 2000/2500 loss 0.897 val 0.9480
+    step 2500/2500 loss 0.829 val 0.9540
+   -> val 0.9540 banglalekha=0.9625 ekush=0.9706 aibangla=0.8599 | 227 img/s, peak 6.6 GB, 13.0 min (model load 9 s, train 707 s, test+save 67 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:36,  6.05it/s]Loading weights:   9%|▉         | 21/223 [00:00<00:02, 94.03it/s]Loading weights:  15%|█▍        | 33/223 [00:00<00:02, 88.93it/s]Loading weights:  26%|██▌       | 57/223 [00:00<00:01, 129.05it/s]Loading weights:  39%|███▊      | 86/223 [00:00<00:00, 169.44it/s]Loading weights:  50%|████▉     | 111/223 [00:00<00:00, 191.47it/s]Loading weights:  60%|██████    | 134/223 [00:00<00:00, 197.70it/s]Loading weights:  70%|███████   | 157/223 [00:00<00:00, 194.65it/s]Loading weights:  79%|███████▉  | 177/223 [00:01<00:00, 195.24it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 189.36it/s]
+== dinov2_b14+lora banglalekha k=full seed=2 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.229 val 0.9005
+    step 1000/2500 loss 1.128 val 0.8950
+    step 1500/2500 loss 0.839 val 0.9320
+    step 2000/2500 loss 0.997 val 0.9435
+    step 2500/2500 loss 0.811 val 0.9485
+   -> val 0.9485 banglalekha=0.9616 ekush=0.9709 aibangla=0.8636 | 222 img/s, peak 6.6 GB, 13.2 min (model load 12 s, train 721 s, test+save 60 s)
