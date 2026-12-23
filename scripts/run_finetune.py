@@ -94,11 +94,13 @@ def main() -> None:
     if new:
         w.writeheader()
 
+    t_start = time.time()
     data = {ds: dict(np.load(DATA / f"{ds}.npz")) for ds in DATASETS}
     X = {ds: torch.from_numpy(data[ds]["images"]).to(dev) for ds in DATASETS}
     Y = {ds: torch.from_numpy(data[ds]["labels"].astype(np.int64)).to(dev) for ds in DATASETS}
     rows = {ds: {s: np.flatnonzero(data[ds]["split"] == s) for s in (0, 1, 2)} for ds in DATASETS}
     lrs = json.loads(Path(args.lr_json).read_text()) if args.lr_json else {}
+    print(f"startup: data on GPU after {time.time() - t_start:.0f} s", flush=True)
 
     for mk in args.models:
         for method in args.methods:
@@ -123,12 +125,14 @@ def main() -> None:
                 t = time.time()
                 torch.cuda.reset_peak_memory_stats()
                 model = FineTuner(SPECS[mk], method, grad_ckpt=args.grad_ckpt).to(dev)
+                t_model = time.time() - t
                 print(f"== {name} {tds} k={k} seed={seed} lr={lr:g} n={len(tr)} steps={steps}", flush=True)
                 trt, vat = torch.from_numpy(tr).to(dev), torch.from_numpy(va).to(dev)
                 val_acc, ips, diverged = train(model, X[tds][trt], Y[tds][trt], X[tds][vat], Y[tds][vat],
                                      steps=steps, lr=lr, batch=args.batch, seed=1000 * ti + seed,
                                      log=lambda s: print(s, flush=True))
                 peak = torch.cuda.max_memory_allocated() / 1e9
+                t_train = time.time() - t - t_model
                 evals = [] if args.mode == "pilot" else (DATASETS if k == "full" else [tds])
                 preds = {}
                 base = {"model": name, "pool": "cat", "train_ds": tds, "k": k, "seed": seed,
@@ -157,8 +161,10 @@ def main() -> None:
                                RUNS / "ckpt" / f"{name}__{tds}__s{seed}.pt")
                 msg = " ".join(f"{e}={np.mean(preds[e] == data[e]['labels'][rows[e][2][:args.test_limit or None]]):.4f}"
                                for e in evals)
-                print(f"   -> val {val_acc:.4f} {msg} | {ips:.0f} img/s, peak {peak:.1f} GB, "
-                      f"{(time.time() - t) / 60:.1f} min", flush=True)
+                tot = time.time() - t
+                print(f"   -> val {val_acc:.4f} {msg} | {ips:.0f} img/s, peak {peak:.1f} GB, {tot / 60:.1f} min "
+                      f"(model load {t_model:.0f} s, train {t_train:.0f} s, test+save {tot - t_model - t_train:.0f} s)",
+                      flush=True)
                 del model
                 torch.cuda.empty_cache()
     fh.close()

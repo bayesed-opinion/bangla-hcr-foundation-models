@@ -13,7 +13,7 @@ their other work leaves free. Each process gets a hard cap via BHCR_GPU_MEM_GB
 budget as cap + CTX_GB (CUDA context and libraries, measured ~0.5 GB here). Lowering the budget
 below what is running stops the newest tasks at once; they resume later from their last finished run.
 A task only starts if nvidia-smi also shows enough free memory, so other users are never squeezed.
-Processes run under `nice -n 19`.
+Processes run at normal priority with 1 CPU thread each (nice 19 + 8 threads starved them on the busy node).
 
 Restartable: each task writes to runs/a100/<model+method>__<ds>/ and skips finished runs on restart.
 Yield the GPU: `touch runs/a100/STOP` -> no new tasks start (running ones finish their current task;
@@ -65,7 +65,7 @@ def task_cmd(name: str, ds: str, jobs: str, extra: list[str]) -> list[str]:
     mk, method = name.split("+")
     cmd = [sys.executable, str(ROOT / "scripts" / "run_finetune.py"), "--mode", "main", "--models", mk,
            "--methods", method, "--datasets", ds, "--jobs", jobs, "--lr-json", str(RUNS / "ft_lrs.json"), *extra]
-    return (["nice", "-n", "19"] if shutil.which("nice") else []) + cmd
+    return cmd   # normal priority: at nice 19 on this busy node, loading/evaluation was starved of CPU (5 min vs 0.2 min)
 
 
 def task_env(runs_dir: Path, cap: float, gpu: str, ckpt: bool = False) -> dict:
@@ -74,8 +74,8 @@ def task_env(runs_dir: Path, cap: float, gpu: str, ckpt: bool = False) -> dict:
     env.update(BHCR_RUNS=str(runs_dir), BHCR_GPU_MEM_GB=f"{cap:.1f}", CUDA_VISIBLE_DEVICES=gpu,
                CUDA_DEVICE_ORDER="PCI_BUS_ID",   # same GPU numbering as nvidia-smi
                USE_HUB_KERNELS="NO", PYTHONUNBUFFERED="1",
-               # a busy 256-core shared node: 256 default threads per process waste CPU and slow us down
-               OMP_NUM_THREADS="8", MKL_NUM_THREADS="8")
+               # one CPU thread per process: on the busy shared node more threads only wait on each other
+               OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
     return env
 
 
@@ -101,7 +101,7 @@ def run_grid(args) -> None:
             if name in ckpt_peaks:   # measured peak with gradient checkpointing (same maths, less memory)
                 t["ckpt_cap"] = round(1.15 * ckpt_peaks[name] + 1.0, 1)
             tasks.append(t)
-    tasks.sort(key=lambda t: -t["cost"])          # longest first: better packing at the end
+    tasks.sort(key=lambda t: (t["ds"] == "aibangla", -t["cost"]))   # AIBangla last; longest first
     if args.dry_run:
         for t in tasks:
             print(f"{t['name']:<20} {t['ds']:<12} cap {t['cap']:>5.1f} GB  footprint {t['cap'] + CTX_GB:>5.1f} GB"
@@ -144,10 +144,16 @@ def run_grid(args) -> None:
                                           **({"ckpt_cap": round(t["ckpt_cap"] * 1.3, 1)} if "ckpt_cap" in t else {}))
                                      for t in failed], [], True
         stop = (OUT / "STOP").exists()
+        try:   # datasets listed in runs/a100/HOLD (one per line) are not started yet
+            hold = set((OUT / "HOLD").read_text().split())
+        except OSError:
+            hold = set()
         used = sum(r["task"]["cap"] + CTX_GB for r in running)
         for orig in pending[:]:
             if stop or len(running) >= (1 if solo else args.max_procs):
                 break
+            if orig["ds"] in hold:
+                continue
             if orig["cap"] + CTX_GB <= budget:
                 t = dict(orig, ckpt=False)
             elif orig.get("ckpt_cap") and orig["ckpt_cap"] + CTX_GB <= budget:
@@ -174,7 +180,10 @@ def run_grid(args) -> None:
                   f"{' (grad. checkpointing)' if t['ckpt'] else ''} "
                   f"(project in use {used:.1f}/{budget:g} GB, GPU free {free:.0f} GB)", flush=True)
         need = [min(t["cap"], t.get("ckpt_cap", t["cap"])) + CTX_GB for t in pending]
-        if pending and not running and not stop and min(need) > budget:
+        if pending and not running and not stop and all(t["ds"] in hold for t in pending):
+            print(f"only held datasets left ({', '.join(sorted(hold))}): waiting for runs/a100/HOLD to change", flush=True)
+            time.sleep(270)
+        elif pending and not running and not stop and min(need) > budget:
             print(f"budget {budget:g} GB is below the smallest pending task ({min(need):.1f} GB): waiting", flush=True)
         if stop and not running:
             print("STOP file present and nothing running: exiting (rerun to resume)", flush=True)
