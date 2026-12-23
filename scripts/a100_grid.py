@@ -79,6 +79,25 @@ def task_env(runs_dir: Path, cap: float, gpu: str, ckpt: bool = False) -> dict:
     return env
 
 
+def extras_done() -> set:
+    try:
+        return set((OUT / "extra_done.txt").read_text().split())
+    except OSError:
+        return set()
+
+
+def new_extras(pending, running, failed) -> list:
+    """Jobs listed in runs/a100/extra_tasks.json that are not done, queued, running or failed yet.
+    Entry: {"name": str, "cmd": [script, args...] (run with this Python, from the project root),
+            "cap": GB (hard per-process cap), "after": [names that must finish first], "env": {...}}"""
+    try:
+        entries = json.loads((OUT / "extra_tasks.json").read_text())
+    except (OSError, ValueError):
+        return []
+    known = extras_done() | {t["name"] for t in pending + failed} | {r["orig"]["name"] for r in running}
+    return [dict(e, ds="extra", cost=0.0, extra=True) for e in entries if e["name"] not in known]
+
+
 def read_budget(default: float) -> float:
     try:
         return float((OUT / "BUDGET_GB").read_text().strip())
@@ -113,8 +132,11 @@ def run_grid(args) -> None:
     pending, running, failed, done = list(tasks), [], [], []
     t0 = time.time()
     solo = False
-    while pending or running:
+    while pending or running or new_extras(pending, running, failed):
         budget = read_budget(args.budget_gb)
+        for e in new_extras(pending, running, failed):   # extra jobs go first, within the same budget
+            pending.insert(0, e)
+            print(f"[{(time.time() - t0) / 3600:5.2f} h] queued extra job {e['name']} (cap {e['cap']} GB)", flush=True)
         # budget lowered below what is running: stop the newest tasks now (they resume later)
         while running and sum(r["task"]["cap"] + CTX_GB for r in running) > budget:
             r = running.pop()
@@ -135,8 +157,11 @@ def run_grid(args) -> None:
             running.remove(r)
             r["log"].close()
             (done if rc == 0 else failed).append(r["orig"])
+            if rc == 0 and r["orig"].get("extra"):
+                with open(OUT / "extra_done.txt", "a") as fh:
+                    fh.write(r["orig"]["name"] + "\n")
             print(f"[{(time.time() - t0) / 3600:5.2f} h] {'done' if rc == 0 else f'FAILED rc={rc}'}: "
-                  f"{r['task']['name']} {r['task']['ds']}  ({len(done)}/{len(tasks)} done)", flush=True)
+                  f"{r['task']['name']} {r['task']['ds']}  ({sum(not t.get('extra') for t in done)}/{len(tasks)} grid tasks done)", flush=True)
         if not pending and not running and failed and not solo:
             # one retry of failed tasks, one at a time with the whole budget (e.g. after an OOM)
             print(f"retrying {len(failed)} failed task(s) one at a time", flush=True)
@@ -153,6 +178,8 @@ def run_grid(args) -> None:
             if stop or len(running) >= (1 if solo else args.max_procs):
                 break
             if orig["ds"] in hold:
+                continue
+            if orig.get("extra") and not set(orig.get("after", [])) <= extras_done():
                 continue
             if orig["cap"] + CTX_GB <= budget:
                 t = dict(orig, ckpt=False)
@@ -171,8 +198,13 @@ def run_grid(args) -> None:
                 break                      # other users need the memory: wait
             runs_dir = OUT / f"{t['name']}__{t['ds']}"
             log = open(OUT / "logs" / f"{t['name']}__{t['ds']}.log", "a")
-            proc = subprocess.Popen(task_cmd(t["name"], t["ds"], JOBS, []), cwd=ROOT, stdout=log,
-                                    stderr=subprocess.STDOUT, env=task_env(runs_dir, t["cap"], args.gpu, t["ckpt"]))
+            env = task_env(runs_dir, t["cap"], args.gpu, t["ckpt"])
+            if t.get("extra"):
+                env.update({k: str(v) for k, v in t.get("env", {}).items()})
+                cmd = [sys.executable, *t["cmd"]]
+            else:
+                cmd = task_cmd(t["name"], t["ds"], JOBS, [])
+            proc = subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=env)
             running.append({"task": t, "orig": orig, "proc": proc, "log": log})
             pending.remove(orig)
             used += t["cap"] + CTX_GB

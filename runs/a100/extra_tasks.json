@@ -1,0 +1,8 @@
+[
+ {"name": "v5_cnn", "cmd": ["scripts/capped.py", "scripts/run_cnn.py"], "cap": 3,
+  "env": {"BHCR_RUNS": "runs/v5"}},
+ {"name": "v5_probes", "cmd": ["scripts/capped.py", "scripts/run_probes.py"], "cap": 6, "after": ["v5_features"],
+  "env": {"BHCR_RUNS": "runs/v5"}},
+ {"name": "v5_features", "cmd": ["scripts/capped.py", "scripts/extract_features.py", "--subset", "full", "--amp", "--batch", "128"],
+  "cap": 4}
+]

@@ -51,7 +51,9 @@ for key in NAMES:
     check(len(np.unique(d["files"])) == n, "no duplicate files")
 
 # figure: 10 characters x 3 datasets x 6 samples
-font = font_manager.FontProperties(fname="C:/Windows/Fonts/Nirmala.ttc", size=18)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.classes import FONT  # noqa: E402
+font = font_manager.FontProperties(fname=str(FONT), size=18)
 glyphs = "অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ ক খ গ ঘ ঙ চ ছ জ ঝ ঞ ট ঠ ড ঢ ণ ত থ দ ধ ন প ফ ব ভ ম য র ল শ ষ স হ ড় ঢ় য় ৎ ং ঃ ঁ".split()
 assert len(glyphs) == 50
 show = [0, 7, 11, 16, 21, 28, 35, 42, 46, 49]
