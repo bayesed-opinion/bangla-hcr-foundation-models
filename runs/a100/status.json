@@ -1,11 +1,11 @@
 {
- "hours": 11.21,
- "done": 9,
+ "hours": 11.92,
+ "done": 10,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 9.9,
+ "in_use_gb": 6.1,
  "running": [
-  "siglip_b16+ft ekush"
+  "clip_b16+ft banglalekha"
  ],
  "failed": [],
  "stop": false
