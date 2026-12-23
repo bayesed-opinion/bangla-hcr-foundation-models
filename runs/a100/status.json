@@ -1,11 +1,11 @@
 {
- "hours": 16.52,
- "done": 16,
+ "hours": 17.15,
+ "done": 17,
  "total": 39,
  "budget_gb": 10.0,
  "in_use_gb": 9.8,
  "running": [
-  "mae_b16+ft banglalekha"
+  "mae_b16+ft ekush"
  ],
  "failed": [],
  "stop": false

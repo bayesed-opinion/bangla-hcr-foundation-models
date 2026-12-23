@@ -39,3 +39,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [15.77 h] start siglip_b16+lora ekush cap 7.0 GB (project in use 8.0/10 GB, GPU free 78 GB)
 [16.51 h] done: siglip_b16+lora ekush  (13/39 grid tasks done)
 [16.51 h] start mae_b16+ft banglalekha cap 8.8 GB (project in use 9.8/10 GB, GPU free 78 GB)
+[17.15 h] done: mae_b16+ft banglalekha  (14/39 grid tasks done)
+[17.15 h] start mae_b16+ft ekush cap 8.8 GB (project in use 9.8/10 GB, GPU free 78 GB)
