@@ -1,0 +1,242 @@
+GPU memory capped at 8.5 GB of 85 GB
+startup: data on GPU after 4 s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:25,  8.80it/s]Loading weights:   9%|▊         | 19/223 [00:00<00:02, 71.70it/s]Loading weights:  21%|██        | 47/223 [00:00<00:01, 138.64it/s]Loading weights:  28%|██▊       | 62/223 [00:00<00:01, 138.12it/s]Loading weights:  40%|████      | 90/223 [00:00<00:00, 173.77it/s]Loading weights:  50%|█████     | 112/223 [00:00<00:00, 184.49it/s]Loading weights:  63%|██████▎   | 140/223 [00:00<00:00, 206.84it/s]Loading weights:  76%|███████▌  | 169/223 [00:00<00:00, 221.68it/s]Loading weights:  86%|████████▌ | 192/223 [00:01<00:00, 212.47it/s]Loading weights:  96%|█████████▌| 214/223 [00:01<00:00, 205.96it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 186.18it/s]
+== dinov2_b14+lora ekush k=1 seed=0 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.712 val 0.3725
+    step 160/400 loss 0.704 val 0.3730
+    step 240/400 loss 0.703 val 0.3815
+    step 320/400 loss 0.703 val 0.3875
+    step 400/400 loss 0.703 val 0.3880
+   -> val 0.3880 ekush=0.3822 | 375 img/s, peak 5.3 GB, 3.3 min (model load 81 s, train 92 s, test+save 22 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7912.91it/s]
+== dinov2_b14+lora ekush k=1 seed=1 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.713 val 0.3395
+    step 160/400 loss 0.704 val 0.3695
+    step 240/400 loss 0.703 val 0.3745
+    step 320/400 loss 0.703 val 0.3815
+    step 400/400 loss 0.703 val 0.3820
+   -> val 0.3820 ekush=0.3742 | 362 img/s, peak 5.3 GB, 1.8 min (model load 4 s, train 72 s, test+save 34 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6751.63it/s]
+== dinov2_b14+lora ekush k=1 seed=2 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.713 val 0.3520
+    step 160/400 loss 0.704 val 0.3910
+    step 240/400 loss 0.703 val 0.3960
+    step 320/400 loss 0.703 val 0.4010
+    step 400/400 loss 0.703 val 0.4005
+   -> val 0.4010 ekush=0.4106 | 243 img/s, peak 5.3 GB, 2.7 min (model load 4 s, train 105 s, test+save 51 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   1%|▏         | 3/223 [00:00<00:10, 20.31it/s]Loading weights:  13%|█▎        | 30/223 [00:00<00:01, 131.62it/s]Loading weights:  23%|██▎       | 51/223 [00:00<00:01, 121.68it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:00, 175.09it/s]Loading weights:  47%|████▋     | 104/223 [00:00<00:00, 179.80it/s]Loading weights:  60%|█████▉    | 133/223 [00:00<00:00, 195.34it/s]Loading weights:  70%|██████▉   | 155/223 [00:00<00:00, 189.03it/s]Loading weights:  83%|████████▎ | 186/223 [00:01<00:00, 216.75it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 202.73it/s]
+== dinov2_b14+lora ekush k=2 seed=0 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.747 val 0.4865
+    step 160/400 loss 0.711 val 0.5830
+    step 240/400 loss 0.704 val 0.6015
+    step 320/400 loss 0.704 val 0.6020
+    step 400/400 loss 0.703 val 0.6005
+   -> val 0.6020 ekush=0.5983 | 247 img/s, peak 6.5 GB, 2.8 min (model load 13 s, train 118 s, test+save 38 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7822.31it/s]
+== dinov2_b14+lora ekush k=2 seed=1 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.759 val 0.4985
+    step 160/400 loss 0.706 val 0.5705
+    step 240/400 loss 0.704 val 0.5755
+    step 320/400 loss 0.704 val 0.5810
+    step 400/400 loss 0.703 val 0.5820
+   -> val 0.5820 ekush=0.6112 | 235 img/s, peak 6.5 GB, 2.5 min (model load 4 s, train 109 s, test+save 37 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7737.67it/s]
+== dinov2_b14+lora ekush k=2 seed=2 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.760 val 0.4830
+    step 160/400 loss 0.708 val 0.5940
+    step 240/400 loss 0.705 val 0.6010
+    step 320/400 loss 0.704 val 0.6115
+    step 400/400 loss 0.703 val 0.6110
+   -> val 0.6115 ekush=0.6104 | 228 img/s, peak 6.5 GB, 2.6 min (model load 4 s, train 112 s, test+save 37 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7143.30it/s]
+== dinov2_b14+lora ekush k=5 seed=0 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.789 val 0.7010
+    step 160/400 loss 0.725 val 0.8080
+    step 240/400 loss 0.707 val 0.8490
+    step 320/400 loss 0.705 val 0.8530
+    step 400/400 loss 0.705 val 0.8530
+   -> val 0.8530 ekush=0.8456 | 272 img/s, peak 6.5 GB, 2.0 min (model load 4 s, train 96 s, test+save 22 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7321.91it/s]
+== dinov2_b14+lora ekush k=5 seed=1 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.796 val 0.7420
+    step 160/400 loss 0.728 val 0.8120
+    step 240/400 loss 0.707 val 0.8335
+    step 320/400 loss 0.706 val 0.8320
+    step 400/400 loss 0.705 val 0.8340
+   -> val 0.8340 ekush=0.8418 | 312 img/s, peak 6.5 GB, 1.7 min (model load 2 s, train 83 s, test+save 20 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 5382.29it/s]
+== dinov2_b14+lora ekush k=5 seed=2 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.773 val 0.7230
+    step 160/400 loss 0.728 val 0.7995
+    step 240/400 loss 0.707 val 0.8190
+    step 320/400 loss 0.706 val 0.8225
+    step 400/400 loss 0.705 val 0.8230
+   -> val 0.8230 ekush=0.8380 | 318 img/s, peak 6.5 GB, 1.8 min (model load 4 s, train 82 s, test+save 22 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6515.62it/s]
+== dinov2_b14+lora ekush k=10 seed=0 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.860 val 0.8025
+    step 160/400 loss 0.755 val 0.8645
+    step 240/400 loss 0.721 val 0.9055
+    step 320/400 loss 0.709 val 0.9115
+    step 400/400 loss 0.709 val 0.9130
+   -> val 0.9130 ekush=0.9173 | 340 img/s, peak 6.5 GB, 1.7 min (model load 3 s, train 79 s, test+save 21 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7383.35it/s]
+== dinov2_b14+lora ekush k=10 seed=1 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.836 val 0.7445
+    step 160/400 loss 0.784 val 0.8745
+    step 240/400 loss 0.719 val 0.9140
+    step 320/400 loss 0.709 val 0.9105
+    step 400/400 loss 0.708 val 0.9110
+   -> val 0.9140 ekush=0.9074 | 341 img/s, peak 6.5 GB, 1.7 min (model load 3 s, train 77 s, test+save 25 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:43,  5.10it/s]Loading weights:   6%|▌         | 13/223 [00:00<00:04, 49.48it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:02, 92.79it/s]Loading weights:  25%|██▌       | 56/223 [00:00<00:01, 126.83it/s]Loading weights:  35%|███▍      | 78/223 [00:00<00:01, 137.21it/s]Loading weights:  45%|████▍     | 100/223 [00:00<00:00, 158.97it/s]Loading weights:  54%|█████▍    | 120/223 [00:00<00:00, 162.36it/s]Loading weights:  75%|███████▍  | 167/223 [00:01<00:00, 231.89it/s]Loading weights:  86%|████████▌ | 191/223 [00:01<00:00, 214.10it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 179.46it/s]
+== dinov2_b14+lora ekush k=10 seed=2 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.872 val 0.7925
+    step 160/400 loss 0.748 val 0.8640
+    step 240/400 loss 0.715 val 0.8865
+    step 320/400 loss 0.709 val 0.8925
+    step 400/400 loss 0.708 val 0.8950
+   -> val 0.8950 ekush=0.9012 | 298 img/s, peak 6.5 GB, 2.2 min (model load 10 s, train 90 s, test+save 32 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6962.51it/s]
+== dinov2_b14+lora ekush k=20 seed=0 lr=0.002 n=1000 steps=400
+    step 80/400 loss 0.915 val 0.8680
+    step 160/400 loss 0.788 val 0.9080
+    step 240/400 loss 0.736 val 0.9385
+    step 320/400 loss 0.717 val 0.9440
+    step 400/400 loss 0.711 val 0.9450
+   -> val 0.9450 ekush=0.9489 | 278 img/s, peak 6.5 GB, 2.1 min (model load 3 s, train 96 s, test+save 25 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7284.50it/s]
+== dinov2_b14+lora ekush k=20 seed=1 lr=0.002 n=1000 steps=400
+    step 80/400 loss 0.963 val 0.8575
+    step 160/400 loss 0.778 val 0.9100
+    step 240/400 loss 0.738 val 0.9415
+    step 320/400 loss 0.714 val 0.9530
+    step 400/400 loss 0.713 val 0.9525
+   -> val 0.9530 ekush=0.9443 | 254 img/s, peak 6.5 GB, 2.2 min (model load 4 s, train 100 s, test+save 26 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6270.23it/s]
+== dinov2_b14+lora ekush k=20 seed=2 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.014 val 0.8675
+    step 160/400 loss 0.791 val 0.8935
+    step 240/400 loss 0.737 val 0.9385
+    step 320/400 loss 0.718 val 0.9435
+    step 400/400 loss 0.712 val 0.9425
+   -> val 0.9435 ekush=0.9474 | 262 img/s, peak 6.5 GB, 2.1 min (model load 6 s, train 100 s, test+save 21 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7882.90it/s]
+== dinov2_b14+lora ekush k=50 seed=0 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.079 val 0.8505
+    step 160/400 loss 0.908 val 0.9350
+    step 240/400 loss 0.825 val 0.9295
+    step 320/400 loss 0.730 val 0.9585
+    step 400/400 loss 0.722 val 0.9610
+   -> val 0.9610 ekush=0.9632 | 356 img/s, peak 6.5 GB, 1.7 min (model load 3 s, train 73 s, test+save 26 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6718.65it/s]
+== dinov2_b14+lora ekush k=50 seed=1 lr=0.002 n=2500 steps=400
+    step 80/400 loss 0.979 val 0.8735
+    step 160/400 loss 0.983 val 0.9205
+    step 240/400 loss 0.790 val 0.9395
+    step 320/400 loss 0.731 val 0.9605
+    step 400/400 loss 0.723 val 0.9565
+   -> val 0.9605 ekush=0.9614 | 553 img/s, peak 6.5 GB, 1.1 min (model load 3 s, train 49 s, test+save 16 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:22,  9.95it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 1683.19it/s]
+== dinov2_b14+lora ekush k=50 seed=2 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.121 val 0.8515
+    step 160/400 loss 0.881 val 0.9350
+    step 240/400 loss 0.779 val 0.9500
+    step 320/400 loss 0.726 val 0.9600
+    step 400/400 loss 0.721 val 0.9655
+   -> val 0.9655 ekush=0.9625 | 568 img/s, peak 6.5 GB, 1.2 min (model load 7 s, train 50 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6328.78it/s]
+== dinov2_b14+lora ekush k=100 seed=0 lr=0.002 n=5000 steps=400
+    step 80/400 loss 0.978 val 0.8885
+    step 160/400 loss 1.007 val 0.9175
+    step 240/400 loss 0.808 val 0.9405
+    step 320/400 loss 0.772 val 0.9590
+    step 400/400 loss 0.738 val 0.9605
+   -> val 0.9605 ekush=0.9677 | 539 img/s, peak 6.5 GB, 1.1 min (model load 3 s, train 49 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6531.77it/s]
+== dinov2_b14+lora ekush k=100 seed=1 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.347 val 0.8630
+    step 160/400 loss 0.980 val 0.9295
+    step 240/400 loss 0.861 val 0.9485
+    step 320/400 loss 0.747 val 0.9590
+    step 400/400 loss 0.741 val 0.9675
+   -> val 0.9675 ekush=0.9646 | 558 img/s, peak 6.5 GB, 1.1 min (model load 5 s, train 46 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7213.88it/s]
+== dinov2_b14+lora ekush k=100 seed=2 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.154 val 0.8670
+    step 160/400 loss 0.895 val 0.9225
+    step 240/400 loss 0.875 val 0.9540
+    step 320/400 loss 0.811 val 0.9610
+    step 400/400 loss 0.741 val 0.9645
+   -> val 0.9645 ekush=0.9660 | 550 img/s, peak 6.5 GB, 1.1 min (model load 2 s, train 47 s, test+save 18 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6827.37it/s]
+== dinov2_b14+lora ekush k=200 seed=0 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.105 val 0.8850
+    step 314/785 loss 0.977 val 0.9410
+    step 471/785 loss 0.806 val 0.9635
+    step 628/785 loss 0.775 val 0.9690
+    step 785/785 loss 0.725 val 0.9710
+   -> val 0.9710 ekush=0.9724 | 520 img/s, peak 6.5 GB, 2.0 min (model load 3 s, train 98 s, test+save 18 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7391.98it/s]
+== dinov2_b14+lora ekush k=200 seed=1 lr=0.002 n=10000 steps=785
+    step 157/785 loss 0.982 val 0.8970
+    step 314/785 loss 0.929 val 0.9210
+    step 471/785 loss 0.822 val 0.9595
+    step 628/785 loss 0.747 val 0.9705
+    step 785/785 loss 0.770 val 0.9725
+   -> val 0.9725 ekush=0.9720 | 502 img/s, peak 6.5 GB, 1.9 min (model load 3 s, train 100 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:04, 43.60it/s]Loading weights:  12%|█▏        | 26/223 [00:00<00:01, 114.66it/s]Loading weights:  17%|█▋        | 38/223 [00:00<00:01, 101.16it/s]Loading weights:  24%|██▍       | 53/223 [00:00<00:01, 117.13it/s]Loading weights:  35%|███▌      | 79/223 [00:00<00:01, 143.91it/s]Loading weights:  52%|█████▏    | 116/223 [00:00<00:00, 193.44it/s]Loading weights:  66%|██████▋   | 148/223 [00:00<00:00, 205.38it/s]Loading weights:  80%|████████  | 179/223 [00:01<00:00, 194.67it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 199.14it/s]
+== dinov2_b14+lora ekush k=200 seed=2 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.126 val 0.9035
+    step 314/785 loss 1.033 val 0.9290
+    step 471/785 loss 0.818 val 0.9530
+    step 628/785 loss 0.796 val 0.9645
+    step 785/785 loss 0.742 val 0.9690
+   -> val 0.9690 ekush=0.9727 | 464 img/s, peak 6.5 GB, 2.1 min (model load 4 s, train 110 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7365.03it/s]
+== dinov2_b14+lora ekush k=500 seed=0 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.026 val 0.9215
+    step 782/1955 loss 0.960 val 0.9480
+    step 1173/1955 loss 0.851 val 0.9550
+    step 1564/1955 loss 0.723 val 0.9745
+    step 1955/1955 loss 0.853 val 0.9780
+   -> val 0.9780 ekush=0.9768 | 614 img/s, peak 6.5 GB, 3.7 min (model load 3 s, train 204 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7189.98it/s]
+== dinov2_b14+lora ekush k=500 seed=1 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 0.988 val 0.9160
+    step 782/1955 loss 1.083 val 0.9510
+    step 1173/1955 loss 0.852 val 0.9635
+    step 1564/1955 loss 0.751 val 0.9740
+    step 1955/1955 loss 0.712 val 0.9775
+   -> val 0.9775 ekush=0.9760 | 647 img/s, peak 6.5 GB, 3.6 min (model load 8 s, train 194 s, test+save 13 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7958.09it/s]
+== dinov2_b14+lora ekush k=500 seed=2 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 0.907 val 0.9020
+    step 782/1955 loss 0.880 val 0.9435
+    step 1173/1955 loss 0.898 val 0.9640
+    step 1564/1955 loss 0.758 val 0.9750
+    step 1955/1955 loss 0.717 val 0.9755
+   -> val 0.9755 ekush=0.9767 | 610 img/s, peak 6.5 GB, 3.7 min (model load 3 s, train 206 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7414.01it/s]
+== dinov2_b14+lora ekush k=full seed=0 lr=0.002 n=107476 steps=2500
+    step 500/2500 loss 0.980 val 0.9230
+    step 1000/2500 loss 0.973 val 0.9415
+    step 1500/2500 loss 0.826 val 0.9615
+    step 2000/2500 loss 0.828 val 0.9750
+    step 2500/2500 loss 0.784 val 0.9785
+   -> val 0.9785 banglalekha=0.9496 ekush=0.9777 aibangla=0.8589 | 613 img/s, peak 6.6 GB, 5.0 min (model load 5 s, train 262 s, test+save 33 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:41,  5.37it/s]Loading weights:  10%|▉         | 22/223 [00:00<00:02, 79.26it/s]Loading weights:  18%|█▊        | 41/223 [00:00<00:01, 92.34it/s]Loading weights:  23%|██▎       | 51/223 [00:00<00:02, 71.09it/s]Loading weights:  26%|██▋       | 59/223 [00:00<00:02, 70.45it/s]Loading weights:  39%|███▉      | 87/223 [00:00<00:01, 120.85it/s]Loading weights:  50%|████▉     | 111/223 [00:01<00:00, 144.75it/s]Loading weights:  60%|██████    | 134/223 [00:01<00:00, 162.78it/s]Loading weights:  83%|████████▎ | 184/223 [00:01<00:00, 229.52it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 160.32it/s]
+== dinov2_b14+lora ekush k=full seed=1 lr=0.002 n=107476 steps=2500
+    step 500/2500 loss 0.961 val 0.9285
+    step 1000/2500 loss 0.844 val 0.9500
+    step 1500/2500 loss 0.891 val 0.9640
+    step 2000/2500 loss 0.865 val 0.9750
+    step 2500/2500 loss 0.807 val 0.9785
+   -> val 0.9785 banglalekha=0.9478 ekush=0.9786 aibangla=0.8576 | 613 img/s, peak 6.6 GB, 5.0 min (model load 9 s, train 263 s, test+save 27 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7068.64it/s]
+== dinov2_b14+lora ekush k=full seed=2 lr=0.002 n=107476 steps=2500
+    step 500/2500 loss 0.934 val 0.9370
+    step 1000/2500 loss 0.917 val 0.9465
+    step 1500/2500 loss 0.918 val 0.9640
+    step 2000/2500 loss 0.865 val 0.9760
+    step 2500/2500 loss 0.770 val 0.9760
+   -> val 0.9760 banglalekha=0.9481 ekush=0.9754 aibangla=0.8541 | 652 img/s, peak 6.6 GB, 4.6 min (model load 6 s, train 246 s, test+save 27 s)
