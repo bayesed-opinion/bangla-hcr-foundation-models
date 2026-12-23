@@ -1,0 +1,12 @@
+{
+ "hours": 1.25,
+ "done": 2,
+ "total": 39,
+ "budget_gb": 10.0,
+ "in_use_gb": 5.8,
+ "running": [
+  "dinov2_s14+lora banglalekha"
+ ],
+ "failed": [],
+ "stop": false
+}
