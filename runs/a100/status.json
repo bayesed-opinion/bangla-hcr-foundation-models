@@ -1,11 +1,11 @@
 {
- "hours": 17.81,
- "done": 18,
+ "hours": 18.41,
+ "done": 19,
  "total": 39,
  "budget_gb": 10.0,
  "in_use_gb": 9.1,
  "running": [
-  "vitb16_in21k+ft banglalekha"
+  "vitb16_in21k+ft ekush"
  ],
  "failed": [],
  "stop": false
