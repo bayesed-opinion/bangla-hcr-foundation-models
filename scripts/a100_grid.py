@@ -244,10 +244,11 @@ def smoke(args) -> None:
     print(f"smoke OK -> {out / 'finetune.csv'} (check img_s and peak_gb; delete the folder afterwards)")
 
 
-def merge(_args) -> None:
+def merge(args) -> None:
+    dest = Path(args.out) if args.out else RUNS
     lrs = json.loads((RUNS / "ft_lrs.json").read_text())
     rows, header, missing = [], None, []
-    (RUNS / "preds").mkdir(exist_ok=True)
+    (dest / "preds").mkdir(parents=True, exist_ok=True)
     for name in lrs:
         for ds in DATASETS:
             d = OUT / f"{name}__{ds}"
@@ -262,13 +263,13 @@ def merge(_args) -> None:
                 missing.append(f"{name} {ds}: {len(got)}/{ROWS_PER_TASK} rows")
             rows += got
             for p in (d / "preds").glob("*.npz") if (d / "preds").exists() else []:
-                shutil.copy2(p, RUNS / "preds" / p.name)
+                shutil.copy2(p, dest / "preds" / p.name)
     if header:
-        with open(RUNS / "finetune.csv", "w", newline="") as fh:
+        with open(dest / "finetune.csv", "w", newline="") as fh:
             w = csv.DictWriter(fh, fieldnames=header)
             w.writeheader()
             w.writerows(rows)
-    print(f"merged {len(rows)} rows -> runs/finetune.csv")
+    print(f"merged {len(rows)} rows -> {dest / 'finetune.csv'}")
     # too-high LRs collapse to chance with a finite loss (LR pilots), which the 'diverged' flag misses
     bad = sorted({(r["model"], r["train_ds"], r["k"], r["seed"], r["val_acc"]) for r in rows
                   if r["diverged"] == "True" or float(r["val_acc"]) < 0.10})
@@ -286,6 +287,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--merge", action="store_true")
+    ap.add_argument("--out", default=None, help="--merge: destination folder (default runs/)")
     args = ap.parse_args()
     (smoke if args.smoke else merge if args.merge else run_grid)(args)
 
