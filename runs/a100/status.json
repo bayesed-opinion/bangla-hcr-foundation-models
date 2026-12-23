@@ -1,11 +1,11 @@
 {
- "hours": 13.59,
- "done": 12,
+ "hours": 14.32,
+ "done": 13,
  "total": 39,
  "budget_gb": 10.0,
  "in_use_gb": 9.1,
  "running": [
-  "clip_b16+lora banglalekha"
+  "clip_b16+lora ekush"
  ],
  "failed": [],
  "stop": false
