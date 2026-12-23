@@ -24,3 +24,14 @@ dinov2_s14+lora,cat,banglalekha,200,0,10000,0.05,0.9405,banglalekha,0.94988,0.94
 dinov2_s14+lora,cat,banglalekha,200,1,10000,0.05,0.941,banglalekha,0.95263,0.95263,66.3,lora,0.002,785,919.0,3.32,False,False
 dinov2_s14+lora,cat,banglalekha,200,2,10000,0.05,0.9355,banglalekha,0.94846,0.94844,72.9,lora,0.002,785,867.5,3.32,False,False
 dinov2_s14+lora,cat,banglalekha,500,0,25000,0.05,0.9525,banglalekha,0.95808,0.95806,146.2,lora,0.002,1955,960.6,3.34,False,False
+dinov2_s14+lora,cat,banglalekha,500,1,25000,0.05,0.947,banglalekha,0.95788,0.95787,145.3,lora,0.002,1955,961.8,3.34,False,False
+dinov2_s14+lora,cat,banglalekha,500,2,25000,0.05,0.949,banglalekha,0.95802,0.95806,160.0,lora,0.002,1955,836.2,3.34,False,False
+dinov2_s14+lora,cat,banglalekha,full,0,69174,0.05,0.948,banglalekha,0.96104,0.96106,188.8,lora,0.002,2500,889.8,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,0,69174,0.05,0.948,ekush,0.97056,0.97042,196.0,lora,0.002,2500,889.8,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,0,69174,0.05,0.948,aibangla,0.85679,0.85757,207.2,lora,0.002,2500,889.8,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,1,69174,0.05,0.952,banglalekha,0.96104,0.96105,237.4,lora,0.002,2500,811.3,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,1,69174,0.05,0.952,ekush,0.97099,0.97086,244.9,lora,0.002,2500,811.3,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,1,69174,0.05,0.952,aibangla,0.86053,0.86078,248.6,lora,0.002,2500,811.3,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,2,69174,0.05,0.948,banglalekha,0.96057,0.96058,203.7,lora,0.002,2500,869.3,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,2,69174,0.05,0.948,ekush,0.97003,0.96991,211.6,lora,0.002,2500,869.3,3.37,False,False
+dinov2_s14+lora,cat,banglalekha,full,2,69174,0.05,0.948,aibangla,0.86111,0.86194,214.6,lora,0.002,2500,869.3,3.37,False,False

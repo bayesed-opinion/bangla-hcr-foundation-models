@@ -202,3 +202,41 @@ startup: data on GPU after 6 s
    -> val 0.9525 banglalekha=0.9581 | 961 img/s, peak 3.3 GB, 2.4 min (model load 8 s, train 131 s, test+save 7 s)
 Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6964.17it/s]
 == dinov2_s14+lora banglalekha k=500 seed=1 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.030 val 0.8755
+    step 782/1955 loss 1.016 val 0.8965
+    step 1173/1955 loss 0.869 val 0.9345
+    step 1564/1955 loss 0.836 val 0.9400
+    step 1955/1955 loss 0.801 val 0.9470
+   -> val 0.9470 banglalekha=0.9579 | 962 img/s, peak 3.3 GB, 2.4 min (model load 3 s, train 137 s, test+save 5 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4041.40it/s]
+== dinov2_s14+lora banglalekha k=500 seed=2 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.397 val 0.8225
+    step 782/1955 loss 0.973 val 0.9035
+    step 1173/1955 loss 0.866 val 0.9300
+    step 1564/1955 loss 0.809 val 0.9420
+    step 1955/1955 loss 0.930 val 0.9490
+   -> val 0.9490 banglalekha=0.9580 | 836 img/s, peak 3.3 GB, 2.7 min (model load 4 s, train 150 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6173.51it/s]
+== dinov2_s14+lora banglalekha k=full seed=0 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.423 val 0.8810
+    step 1000/2500 loss 1.039 val 0.9005
+    step 1500/2500 loss 0.875 val 0.9335
+    step 2000/2500 loss 0.793 val 0.9425
+    step 2500/2500 loss 0.835 val 0.9480
+   -> val 0.9480 banglalekha=0.9610 ekush=0.9706 aibangla=0.8568 | 890 img/s, peak 3.4 GB, 3.5 min (model load 2 s, train 182 s, test+save 24 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:35,  6.31it/s]Loading weights:   2%|▏         | 4/223 [00:00<00:13, 15.93it/s]Loading weights:   4%|▎         | 8/223 [00:00<00:10, 19.91it/s]Loading weights:  13%|█▎        | 30/223 [00:00<00:02, 75.07it/s]Loading weights:  17%|█▋        | 39/223 [00:00<00:02, 67.97it/s]Loading weights:  35%|███▍      | 77/223 [00:00<00:01, 133.06it/s]Loading weights:  47%|████▋     | 105/223 [00:00<00:00, 166.00it/s]Loading weights:  59%|█████▉    | 132/223 [00:01<00:00, 175.89it/s]Loading weights:  76%|███████▌  | 169/223 [00:01<00:00, 220.47it/s]Loading weights:  87%|████████▋ | 193/223 [00:01<00:00, 189.89it/s]Loading weights:  96%|█████████▌| 214/223 [00:01<00:00, 185.68it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 146.46it/s]
+== dinov2_s14+lora banglalekha k=full seed=1 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.295 val 0.8775
+    step 1000/2500 loss 0.907 val 0.8995
+    step 1500/2500 loss 1.131 val 0.9350
+    step 2000/2500 loss 0.845 val 0.9450
+    step 2500/2500 loss 0.824 val 0.9520
+   -> val 0.9520 banglalekha=0.9610 ekush=0.9710 aibangla=0.8605 | 811 img/s, peak 3.4 GB, 4.2 min (model load 14 s, train 212 s, test+save 23 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   3%|▎         | 6/223 [00:00<00:04, 44.33it/s]Loading weights:  12%|█▏        | 27/223 [00:00<00:02, 92.30it/s]Loading weights:  24%|██▍       | 53/223 [00:00<00:01, 148.90it/s]Loading weights:  35%|███▌      | 79/223 [00:00<00:00, 159.54it/s]Loading weights:  43%|████▎     | 96/223 [00:00<00:00, 150.00it/s]Loading weights:  54%|█████▍    | 121/223 [00:00<00:00, 171.65it/s]Loading weights:  68%|██████▊   | 152/223 [00:00<00:00, 198.28it/s]Loading weights:  78%|███████▊  | 173/223 [00:01<00:00, 197.94it/s]Loading weights:  87%|████████▋ | 194/223 [00:01<00:00, 171.77it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 180.48it/s]
+== dinov2_s14+lora banglalekha k=full seed=2 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.203 val 0.8915
+    step 1000/2500 loss 1.067 val 0.9055
+    step 1500/2500 loss 0.931 val 0.9265
+    step 2000/2500 loss 1.004 val 0.9410
+    step 2500/2500 loss 0.817 val 0.9480
+   -> val 0.9480 banglalekha=0.9606 ekush=0.9700 aibangla=0.8611 | 869 img/s, peak 3.4 GB, 3.6 min (model load 10 s, train 185 s, test+save 20 s)
