@@ -1,0 +1,312 @@
+GPU memory capped at 5.2 GB of 85 GB
+startup: data on GPU after 4 s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   1%|▏         | 3/223 [00:00<00:13, 16.66it/s]Loading weights:  15%|█▍        | 33/223 [00:00<00:01, 137.53it/s]Loading weights:  26%|██▌       | 57/223 [00:00<00:00, 166.10it/s]Loading weights:  35%|███▌      | 79/223 [00:00<00:00, 148.08it/s]Loading weights:  43%|████▎     | 96/223 [00:00<00:01, 113.40it/s]Loading weights:  64%|██████▎   | 142/223 [00:00<00:00, 183.91it/s]Loading weights:  74%|███████▎  | 164/223 [00:01<00:00, 164.90it/s]Loading weights:  82%|████████▏ | 183/223 [00:01<00:00, 170.01it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 177.60it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=1 seed=0 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.744 val 0.1675
+    step 160/400 loss 0.710 val 0.3110
+    step 240/400 loss 0.702 val 0.3650
+    step 320/400 loss 0.702 val 0.3675
+    step 400/400 loss 0.702 val 0.3680
+   -> val 0.3680 banglalekha=0.3820 | 522 img/s, peak 3.7 GB, 3.5 min (model load 94 s, train 98 s, test+save 16 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<01:12,  3.06it/s]Loading weights:   6%|▌         | 13/223 [00:00<00:09, 21.97it/s]Loading weights:  22%|██▏       | 48/223 [00:00<00:02, 84.21it/s]Loading weights:  28%|██▊       | 63/223 [00:00<00:01, 95.56it/s]Loading weights:  39%|███▉      | 87/223 [00:01<00:01, 127.09it/s]Loading weights:  50%|█████     | 112/223 [00:01<00:00, 150.55it/s]Loading weights:  59%|█████▊    | 131/223 [00:01<00:00, 155.61it/s]Loading weights:  69%|██████▉   | 154/223 [00:01<00:00, 169.41it/s]Loading weights:  81%|████████  | 180/223 [00:01<00:00, 188.99it/s]Loading weights:  90%|█████████ | 201/223 [00:01<00:00, 167.82it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 137.25it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=1 seed=1 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.782 val 0.1535
+    step 160/400 loss 0.773 val 0.1520
+    step 240/400 loss 0.703 val 0.3130
+    step 320/400 loss 0.702 val 0.3350
+    step 400/400 loss 0.702 val 0.3360
+   -> val 0.3360 banglalekha=0.3408 | 321 img/s, peak 3.7 GB, 2.1 min (model load 20 s, train 95 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   4%|▍         | 10/223 [00:00<00:02, 88.19it/s]Loading weights:  12%|█▏        | 26/223 [00:00<00:01, 127.65it/s]Loading weights:  17%|█▋        | 39/223 [00:00<00:01, 114.95it/s]Loading weights:  26%|██▌       | 58/223 [00:00<00:01, 125.86it/s]Loading weights:  34%|███▍      | 76/223 [00:00<00:01, 138.93it/s]Loading weights:  50%|████▉     | 111/223 [00:00<00:00, 176.29it/s]Loading weights:  58%|█████▊    | 130/223 [00:00<00:00, 173.76it/s]Loading weights:  68%|██████▊   | 152/223 [00:00<00:00, 184.27it/s]Loading weights:  77%|███████▋  | 171/223 [00:01<00:00, 177.60it/s]Loading weights:  87%|████████▋ | 193/223 [00:01<00:00, 187.41it/s]Loading weights:  95%|█████████▌| 212/223 [00:01<00:00, 165.12it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 168.42it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=1 seed=2 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.787 val 0.2985
+    step 160/400 loss 0.712 val 0.3430
+    step 240/400 loss 0.702 val 0.3985
+    step 320/400 loss 0.702 val 0.3995
+    step 400/400 loss 0.702 val 0.3980
+   -> val 0.3995 banglalekha=0.4057 | 558 img/s, peak 3.7 GB, 1.1 min (model load 12 s, train 47 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6985.65it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=2 seed=0 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.817 val 0.4555
+    step 160/400 loss 0.831 val 0.3920
+    step 240/400 loss 0.727 val 0.5010
+    step 320/400 loss 0.703 val 0.6070
+    step 400/400 loss 0.702 val 0.6070
+   -> val 0.6070 banglalekha=0.6214 | 565 img/s, peak 3.6 GB, 1.1 min (model load 2 s, train 54 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6539.03it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=2 seed=1 lr=0.0001 n=100 steps=400
+    step 80/400 loss 1.029 val 0.3400
+    step 160/400 loss 0.854 val 0.3975
+    step 240/400 loss 0.712 val 0.5145
+    step 320/400 loss 0.702 val 0.5685
+    step 400/400 loss 0.702 val 0.5735
+   -> val 0.5735 banglalekha=0.5876 | 561 img/s, peak 3.6 GB, 0.9 min (model load 2 s, train 46 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7386.20it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=2 seed=2 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.802 val 0.4310
+    step 160/400 loss 0.797 val 0.3445
+    step 240/400 loss 0.722 val 0.5360
+    step 320/400 loss 0.703 val 0.5680
+    step 400/400 loss 0.703 val 0.5700
+   -> val 0.5700 banglalekha=0.5940 | 529 img/s, peak 3.6 GB, 1.0 min (model load 2 s, train 49 s, test+save 7 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6831.41it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=5 seed=0 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.875 val 0.6550
+    step 160/400 loss 0.766 val 0.5930
+    step 240/400 loss 0.851 val 0.6795
+    step 320/400 loss 0.704 val 0.7995
+    step 400/400 loss 0.703 val 0.8125
+   -> val 0.8125 banglalekha=0.8237 | 368 img/s, peak 3.6 GB, 1.3 min (model load 2 s, train 69 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<01:13,  3.03it/s]Loading weights:   5%|▌         | 12/223 [00:00<00:06, 34.29it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:02, 82.55it/s]Loading weights:  25%|██▌       | 56/223 [00:00<00:01, 112.39it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 308.05it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=5 seed=1 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.975 val 0.5725
+    step 160/400 loss 0.836 val 0.6050
+    step 240/400 loss 0.733 val 0.6535
+    step 320/400 loss 0.704 val 0.8120
+    step 400/400 loss 0.703 val 0.8110
+   -> val 0.8120 banglalekha=0.8075 | 105 img/s, peak 3.6 GB, 4.6 min (model load 19 s, train 250 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:28,  7.84it/s]Loading weights:   5%|▍         | 11/223 [00:00<00:03, 55.59it/s]Loading weights:   9%|▊         | 19/223 [00:00<00:03, 57.65it/s]Loading weights:  16%|█▌        | 36/223 [00:00<00:02, 85.51it/s]Loading weights:  22%|██▏       | 49/223 [00:00<00:01, 97.79it/s]Loading weights:  26%|██▋       | 59/223 [00:00<00:01, 86.28it/s]Loading weights:  30%|███       | 68/223 [00:00<00:01, 82.31it/s]Loading weights:  35%|███▍      | 78/223 [00:01<00:01, 78.47it/s]Loading weights:  42%|████▏     | 94/223 [00:01<00:01, 74.39it/s]Loading weights:  48%|████▊     | 107/223 [00:01<00:01, 80.65it/s]Loading weights:  52%|█████▏    | 116/223 [00:01<00:01, 81.66it/s]Loading weights:  61%|██████    | 135/223 [00:01<00:00, 107.34it/s]Loading weights:  77%|███████▋  | 172/223 [00:01<00:00, 163.92it/s]Loading weights:  85%|████████▌ | 190/223 [00:01<00:00, 153.53it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 116.11it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=5 seed=2 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.907 val 0.6330
+    step 160/400 loss 0.798 val 0.5305
+    step 240/400 loss 0.734 val 0.7000
+    step 320/400 loss 0.704 val 0.8190
+    step 400/400 loss 0.703 val 0.8270
+   -> val 0.8270 banglalekha=0.8346 | 349 img/s, peak 3.6 GB, 2.6 min (model load 29 s, train 112 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   4%|▍         | 10/223 [00:00<00:03, 55.81it/s]Loading weights:  14%|█▍        | 32/223 [00:00<00:02, 85.11it/s]Loading weights:  18%|█▊        | 41/223 [00:00<00:02, 86.05it/s]Loading weights:  26%|██▌       | 57/223 [00:00<00:01, 86.09it/s]Loading weights:  37%|███▋      | 82/223 [00:00<00:01, 127.17it/s]Loading weights:  43%|████▎     | 97/223 [00:00<00:00, 132.69it/s]Loading weights:  60%|██████    | 134/223 [00:00<00:00, 194.21it/s]Loading weights:  70%|██████▉   | 156/223 [00:01<00:00, 191.78it/s]Loading weights:  79%|███████▉  | 177/223 [00:01<00:00, 184.13it/s]Loading weights:  88%|████████▊ | 197/223 [00:01<00:00, 174.38it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 160.02it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=10 seed=0 lr=0.0001 n=500 steps=400
+    step 80/400 loss 1.295 val 0.7090
+    step 160/400 loss 0.952 val 0.7425
+    step 240/400 loss 0.843 val 0.8080
+    step 320/400 loss 0.713 val 0.8565
+    step 400/400 loss 0.705 val 0.8745
+   -> val 0.8745 banglalekha=0.8882 | 204 img/s, peak 3.6 GB, 2.5 min (model load 13 s, train 131 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:05, 42.41it/s]Loading weights:   6%|▋         | 14/223 [00:00<00:03, 53.11it/s]Loading weights:  15%|█▌        | 34/223 [00:00<00:01, 102.81it/s]Loading weights:  22%|██▏       | 49/223 [00:00<00:01, 107.64it/s]Loading weights:  29%|██▊       | 64/223 [00:00<00:01, 112.46it/s]Loading weights:  36%|███▌      | 80/223 [00:00<00:01, 121.90it/s]Loading weights:  42%|████▏     | 93/223 [00:00<00:01, 115.96it/s]Loading weights:  60%|█████▉    | 133/223 [00:00<00:00, 191.06it/s]Loading weights:  69%|██████▉   | 154/223 [00:01<00:00, 187.12it/s]Loading weights:  83%|████████▎ | 185/223 [00:01<00:00, 188.07it/s]Loading weights:  96%|█████████▋| 215/223 [00:01<00:00, 214.65it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 163.08it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=10 seed=1 lr=0.0001 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.066 val 0.6780
+    step 160/400 loss 0.908 val 0.6930
+    step 240/400 loss 0.757 val 0.8120
+    step 320/400 loss 0.711 val 0.8690
+    step 400/400 loss 0.705 val 0.8735
+   -> val 0.8735 banglalekha=0.8919 | 226 img/s, peak 3.6 GB, 2.2 min (model load 13 s, train 113 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<01:07,  3.27it/s]Loading weights:   9%|▊         | 19/223 [00:00<00:04, 48.97it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:02, 70.19it/s]Loading weights:  27%|██▋       | 61/223 [00:00<00:01, 100.84it/s]Loading weights:  33%|███▎      | 73/223 [00:00<00:01, 102.37it/s]Loading weights:  53%|█████▎    | 118/223 [00:01<00:00, 186.77it/s]Loading weights:  63%|██████▎   | 141/223 [00:01<00:00, 186.72it/s]Loading weights:  79%|███████▉  | 176/223 [00:01<00:00, 213.90it/s]Loading weights:  90%|█████████ | 201/223 [00:01<00:00, 219.29it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 158.53it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=10 seed=2 lr=0.0001 n=500 steps=400
+    step 80/400 loss 1.082 val 0.6330
+    step 160/400 loss 0.866 val 0.7580
+    step 240/400 loss 0.784 val 0.8070
+    step 320/400 loss 0.710 val 0.8750
+    step 400/400 loss 0.704 val 0.8780
+   -> val 0.8780 banglalekha=0.8872 | 165 img/s, peak 3.6 GB, 3.1 min (model load 15 s, train 162 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:41,  5.36it/s]Loading weights:   7%|▋         | 16/223 [00:00<00:03, 67.19it/s]Loading weights:  13%|█▎        | 30/223 [00:00<00:02, 93.53it/s]Loading weights:  18%|█▊        | 41/223 [00:00<00:01, 97.07it/s]Loading weights:  26%|██▌       | 58/223 [00:00<00:01, 104.36it/s]Loading weights:  39%|███▊      | 86/223 [00:00<00:00, 142.77it/s]Loading weights:  52%|█████▏    | 117/223 [00:00<00:00, 156.75it/s]Loading weights:  61%|██████    | 136/223 [00:01<00:00, 136.74it/s]Loading weights:  75%|███████▌  | 168/223 [00:01<00:00, 176.44it/s]Loading weights:  85%|████████▍ | 189/223 [00:01<00:00, 177.40it/s]Loading weights:  93%|█████████▎| 208/223 [00:01<00:00, 179.03it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 148.97it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=20 seed=0 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 1.123 val 0.7340
+    step 160/400 loss 0.825 val 0.7940
+    step 240/400 loss 0.851 val 0.8410
+    step 320/400 loss 0.721 val 0.8915
+    step 400/400 loss 0.708 val 0.9000
+   -> val 0.9000 banglalekha=0.9205 | 120 img/s, peak 3.7 GB, 5.6 min (model load 39 s, train 290 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:07, 27.63it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:01, 145.68it/s]Loading weights:  28%|██▊       | 62/223 [00:00<00:00, 167.86it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:00, 175.99it/s]Loading weights:  55%|█████▍    | 122/223 [00:00<00:00, 235.51it/s]Loading weights:  66%|██████▋   | 148/223 [00:00<00:00, 231.54it/s]Loading weights:  83%|████████▎ | 186/223 [00:00<00:00, 271.30it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 234.93it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=20 seed=1 lr=0.0001 n=1000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.641 val 0.6780
+    step 160/400 loss 0.983 val 0.7995
+    step 240/400 loss 0.785 val 0.8575
+    step 320/400 loss 0.752 val 0.8880
+    step 400/400 loss 0.710 val 0.9000
+   -> val 0.9000 banglalekha=0.9156 | 318 img/s, peak 3.7 GB, 1.7 min (model load 10 s, train 80 s, test+save 13 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6389.13it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=20 seed=2 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 1.065 val 0.7220
+    step 160/400 loss 1.214 val 0.7285
+    step 240/400 loss 0.844 val 0.8735
+    step 320/400 loss 0.716 val 0.8935
+    step 400/400 loss 0.707 val 0.9070
+   -> val 0.9070 banglalekha=0.9213 | 228 img/s, peak 3.7 GB, 4.2 min (model load 2 s, train 243 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:33,  6.53it/s]Loading weights:   8%|▊         | 17/223 [00:00<00:02, 69.43it/s]Loading weights:  11%|█         | 25/223 [00:00<00:02, 71.37it/s]Loading weights:  19%|█▉        | 42/223 [00:00<00:01, 99.50it/s]Loading weights:  25%|██▍       | 55/223 [00:00<00:01, 98.98it/s]Loading weights:  30%|██▉       | 66/223 [00:00<00:01, 101.28it/s]Loading weights:  35%|███▍      | 77/223 [00:00<00:01, 88.25it/s] Loading weights:  44%|████▍     | 99/223 [00:01<00:01, 104.08it/s]Loading weights:  56%|█████▌    | 125/223 [00:01<00:00, 127.80it/s]Loading weights:  69%|██████▊   | 153/223 [00:01<00:00, 154.50it/s]Loading weights:  78%|███████▊  | 174/223 [00:01<00:00, 164.80it/s]Loading weights:  86%|████████▌ | 191/223 [00:01<00:00, 150.40it/s]Loading weights:  93%|█████████▎| 207/223 [00:01<00:00, 139.97it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 128.68it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=50 seed=0 lr=0.0001 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.443 val 0.7880
+    step 160/400 loss 1.123 val 0.8230
+    step 240/400 loss 0.840 val 0.8880
+    step 320/400 loss 0.750 val 0.9195
+    step 400/400 loss 0.727 val 0.9280
+   -> val 0.9280 banglalekha=0.9423 | 339 img/s, peak 3.6 GB, 1.6 min (model load 16 s, train 75 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7699.71it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=50 seed=1 lr=0.0001 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.362 val 0.6565
+    step 160/400 loss 1.123 val 0.8195
+    step 240/400 loss 0.900 val 0.8365
+    step 320/400 loss 0.748 val 0.9180
+    step 400/400 loss 0.723 val 0.9330
+   -> val 0.9330 banglalekha=0.9375 | 331 img/s, peak 3.6 GB, 1.5 min (model load 3 s, train 78 s, test+save 7 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7585.68it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=50 seed=2 lr=0.0001 n=2500 steps=400
+    step 80/400 loss 1.312 val 0.6525
+    step 160/400 loss 0.944 val 0.8510
+    step 240/400 loss 0.930 val 0.8890
+    step 320/400 loss 0.735 val 0.9205
+    step 400/400 loss 0.727 val 0.9245
+   -> val 0.9245 banglalekha=0.9378 | 343 img/s, peak 3.6 GB, 1.4 min (model load 3 s, train 74 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7695.02it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=100 seed=0 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.424 val 0.7135
+    step 160/400 loss 1.171 val 0.7985
+    step 240/400 loss 0.913 val 0.8910
+    step 320/400 loss 0.833 val 0.9185
+    step 400/400 loss 0.759 val 0.9280
+   -> val 0.9280 banglalekha=0.9465 | 355 img/s, peak 3.6 GB, 1.4 min (model load 2 s, train 71 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7130.72it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=100 seed=1 lr=0.0001 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.484 val 0.6980
+    step 160/400 loss 1.397 val 0.7990
+    step 240/400 loss 0.911 val 0.8775
+    step 320/400 loss 0.787 val 0.9165
+    step 400/400 loss 0.834 val 0.9320
+   -> val 0.9320 banglalekha=0.9440 | 311 img/s, peak 3.7 GB, 1.8 min (model load 3 s, train 95 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7647.64it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=100 seed=2 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.407 val 0.7470
+    step 160/400 loss 1.170 val 0.8320
+    step 240/400 loss 0.906 val 0.8895
+    step 320/400 loss 0.756 val 0.9170
+    step 400/400 loss 0.747 val 0.9270
+   -> val 0.9270 banglalekha=0.9433 | 367 img/s, peak 3.6 GB, 1.3 min (model load 5 s, train 69 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:38,  5.70it/s]Loading weights:   6%|▌         | 13/223 [00:00<00:03, 56.63it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 641.03it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=200 seed=0 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 1.444 val 0.7515
+    step 314/785 loss 1.058 val 0.7810
+    step 471/785 loss 1.048 val 0.8910
+    step 628/785 loss 0.772 val 0.9310
+    step 785/785 loss 0.775 val 0.9395
+   -> val 0.9395 banglalekha=0.9524 | 395 img/s, peak 3.7 GB, 2.3 min (model load 4 s, train 127 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 30/223 [00:00<00:01, 179.46it/s]Loading weights:  26%|██▌       | 58/223 [00:00<00:01, 160.13it/s]Loading weights:  39%|███▉      | 88/223 [00:00<00:00, 204.19it/s]Loading weights:  52%|█████▏    | 116/223 [00:00<00:00, 225.37it/s]Loading weights:  63%|██████▎   | 141/223 [00:00<00:00, 217.48it/s]Loading weights:  74%|███████▎  | 164/223 [00:00<00:00, 210.40it/s]Loading weights:  83%|████████▎ | 186/223 [00:00<00:00, 186.79it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 233.29it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=200 seed=1 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 1.392 val 0.7880
+    step 314/785 loss 1.208 val 0.8105
+    step 471/785 loss 0.910 val 0.9090
+    step 628/785 loss 0.925 val 0.9400
+    step 785/785 loss 0.858 val 0.9430
+   -> val 0.9430 banglalekha=0.9537 | 449 img/s, peak 3.7 GB, 2.1 min (model load 3 s, train 112 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  92%|█████████▏| 206/223 [00:00<00:00, 1584.97it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 1379.23it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=200 seed=2 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 1.153 val 0.7680
+    step 314/785 loss 1.126 val 0.8100
+    step 471/785 loss 1.015 val 0.8960
+    step 628/785 loss 0.842 val 0.9315
+    step 785/785 loss 0.769 val 0.9435
+   -> val 0.9435 banglalekha=0.9528 | 434 img/s, peak 3.7 GB, 2.3 min (model load 10 s, train 119 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8044.05it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=500 seed=0 lr=0.0001 n=25000 steps=1955
+    step 391/1955 loss 1.429 val 0.7935
+    step 782/1955 loss 1.198 val 0.8695
+    step 1173/1955 loss 1.054 val 0.9180
+    step 1564/1955 loss 0.882 val 0.9335
+    step 1955/1955 loss 0.744 val 0.9465
+   -> val 0.9465 banglalekha=0.9580 | 380 img/s, peak 3.7 GB, 5.7 min (model load 3 s, train 328 s, test+save 8 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7783.00it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=500 seed=1 lr=0.0001 n=25000 steps=1955
+    step 391/1955 loss 1.099 val 0.8450
+    step 782/1955 loss 1.091 val 0.8425
+    step 1173/1955 loss 0.817 val 0.9200
+    step 1564/1955 loss 0.848 val 0.9405
+    step 1955/1955 loss 0.770 val 0.9530
+   -> val 0.9530 banglalekha=0.9594 | 320 img/s, peak 3.7 GB, 6.8 min (model load 5 s, train 392 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:58,  3.83it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:29,  7.46it/s]Loading weights:   5%|▌         | 12/223 [00:00<00:13, 15.60it/s]Loading weights:  15%|█▌        | 34/223 [00:01<00:04, 45.94it/s]Loading weights:  23%|██▎       | 52/223 [00:01<00:02, 70.17it/s]Loading weights:  28%|██▊       | 63/223 [00:01<00:02, 66.56it/s]Loading weights:  37%|███▋      | 82/223 [00:01<00:01, 87.16it/s]Loading weights:  43%|████▎     | 97/223 [00:01<00:01, 75.70it/s]Loading weights:  53%|█████▎    | 118/223 [00:01<00:01, 87.80it/s]Loading weights:  58%|█████▊    | 129/223 [00:02<00:01, 64.81it/s]Loading weights:  68%|██████▊   | 152/223 [00:02<00:00, 77.29it/s]Loading weights:  77%|███████▋  | 172/223 [00:02<00:00, 82.11it/s]Loading weights:  82%|████████▏ | 182/223 [00:03<00:00, 58.49it/s]Loading weights: 100%|██████████| 223/223 [00:03<00:00, 70.69it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=500 seed=2 lr=0.0001 n=25000 steps=1955
+    step 391/1955 loss 1.387 val 0.7155
+    step 782/1955 loss 1.030 val 0.8930
+    step 1173/1955 loss 0.809 val 0.9115
+    step 1564/1955 loss 0.811 val 0.9425
+    step 1955/1955 loss 0.858 val 0.9495
+   -> val 0.9495 banglalekha=0.9594 | 337 img/s, peak 3.7 GB, 6.7 min (model load 22 s, train 372 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7119.00it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=full seed=0 lr=0.0001 n=69174 steps=2500
+    step 500/2500 loss 1.313 val 0.7975
+    step 1000/2500 loss 0.950 val 0.8635
+    step 1500/2500 loss 0.917 val 0.9120
+    step 2000/2500 loss 0.760 val 0.9425
+    step 2500/2500 loss 0.814 val 0.9510
+   -> val 0.9510 banglalekha=0.9610 ekush=0.9728 aibangla=0.8631 | 265 img/s, peak 3.7 GB, 10.8 min (model load 4 s, train 602 s, test+save 41 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:46,  4.73it/s]Loading weights:  10%|▉         | 22/223 [00:00<00:02, 81.15it/s]Loading weights:  15%|█▍        | 33/223 [00:00<00:02, 79.56it/s]Loading weights:  25%|██▌       | 56/223 [00:00<00:01, 124.64it/s]Loading weights:  32%|███▏      | 71/223 [00:00<00:01, 125.34it/s]Loading weights:  41%|████▏     | 92/223 [00:00<00:00, 147.70it/s]Loading weights:  48%|████▊     | 108/223 [00:01<00:01, 113.24it/s]Loading weights:  55%|█████▍    | 122/223 [00:01<00:00, 114.89it/s]Loading weights:  61%|██████    | 135/223 [00:01<00:00, 113.28it/s]Loading weights:  69%|██████▉   | 154/223 [00:01<00:00, 128.50it/s]Loading weights:  85%|████████▌ | 190/223 [00:01<00:00, 157.17it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 138.89it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=full seed=1 lr=0.0001 n=69174 steps=2500
+    step 500/2500 loss 1.424 val 0.8760
+    step 1000/2500 loss 0.886 val 0.8625
+    step 1500/2500 loss 1.143 val 0.9230
+    step 2000/2500 loss 0.878 val 0.9430
+    step 2500/2500 loss 0.805 val 0.9535
+   -> val 0.9535 banglalekha=0.9632 ekush=0.9706 aibangla=0.8605 | 260 img/s, peak 3.7 GB, 11.1 min (model load 11 s, train 623 s, test+save 33 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:37,  5.98it/s]Loading weights:  10%|▉         | 22/223 [00:00<00:02, 81.45it/s]Loading weights:  14%|█▍        | 31/223 [00:00<00:02, 68.61it/s]Loading weights:  19%|█▉        | 43/223 [00:00<00:02, 81.94it/s]Loading weights:  26%|██▌       | 57/223 [00:00<00:01, 89.92it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:01, 133.85it/s]Loading weights:  52%|█████▏    | 116/223 [00:00<00:00, 168.31it/s]Loading weights:  62%|██████▏   | 139/223 [00:01<00:00, 175.53it/s]Loading weights:  83%|████████▎ | 186/223 [00:01<00:00, 230.42it/s]Loading weights:  95%|█████████▍| 211/223 [00:01<00:00, 232.53it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 167.09it/s]
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+== dinov2_b14+ft banglalekha k=full seed=2 lr=0.0001 n=69174 steps=2500
+    step 500/2500 loss 1.343 val 0.8365
+    step 1000/2500 loss 0.985 val 0.8675
+    step 1500/2500 loss 0.841 val 0.9180
+    step 2000/2500 loss 1.016 val 0.9440
+    step 2500/2500 loss 0.780 val 0.9490
+   -> val 0.9490 banglalekha=0.9641 ekush=0.9724 aibangla=0.8591 | 211 img/s, peak 3.7 GB, 13.9 min (model load 14 s, train 760 s, test+save 58 s)
