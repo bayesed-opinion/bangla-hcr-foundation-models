@@ -1,11 +1,11 @@
 {
- "hours": 1.53,
- "done": 2,
+ "hours": 2.93,
+ "done": 4,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 5.8,
+ "in_use_gb": 6.2,
  "running": [
-  "dinov2_s14+lora banglalekha"
+  "dinov2_b14+ft banglalekha"
  ],
  "failed": [],
  "stop": false

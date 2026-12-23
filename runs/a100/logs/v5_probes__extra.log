@@ -1,0 +1,36 @@
+GPU memory capped at 6 GB of 85 GB
+== resnet50_in1k pool=gap dim=2048
+  full banglalekha: val 0.8508  test banglalekha=0.8709 ekush=0.8469 aibangla=0.6164  wd=0.001  73s
+  full ekush: val 0.9143  test banglalekha=0.8070 ekush=0.9103 aibangla=0.5640  wd=0.001  17s
+  full aibangla: val 0.7733  test banglalekha=0.7426 ekush=0.7355 aibangla=0.7756  wd=0.001  14s
+   resnet50_in1k finished
+== vitb16_in21k pool=cat dim=1536
+  full banglalekha: val 0.8851  test banglalekha=0.9020 ekush=0.8940 aibangla=0.7037  wd=0.001  16s
+  full ekush: val 0.9367  test banglalekha=0.8596 ekush=0.9377 aibangla=0.6623  wd=0.0001  10s
+  full aibangla: val 0.8371  test banglalekha=0.8176 ekush=0.8148 aibangla=0.8387  wd=0.0001  8s
+   vitb16_in21k finished
+== dinov2_s14 pool=cat dim=768
+  full banglalekha: val 0.8840  test banglalekha=0.9003 ekush=0.8841 aibangla=0.6930  wd=0.0001  7s
+  full ekush: val 0.9363  test banglalekha=0.8654 ekush=0.9354 aibangla=0.6825  wd=0.0001  8s
+  full aibangla: val 0.8283  test banglalekha=0.8119 ekush=0.8158 aibangla=0.8289  wd=0.0001  7s
+   dinov2_s14 finished
+== dinov2_b14 pool=cat dim=1536
+  full banglalekha: val 0.8900  test banglalekha=0.9073 ekush=0.9002 aibangla=0.7143  wd=0.001  197s
+  full ekush: val 0.9390  test banglalekha=0.8712 ekush=0.9412 aibangla=0.6810  wd=0.0001  39s
+  full aibangla: val 0.8429  test banglalekha=0.8356 ekush=0.8425 aibangla=0.8449  wd=0.001  7s
+   dinov2_b14 finished
+== clip_b16 pool=cat dim=1536
+  full banglalekha: val 0.8955  test banglalekha=0.9131 ekush=0.9103 aibangla=0.7311  wd=0.001  9s
+  full ekush: val 0.9437  test banglalekha=0.8814 ekush=0.9444 aibangla=0.7092  wd=0.001  10s
+  full aibangla: val 0.8550  test banglalekha=0.8442 ekush=0.8541 aibangla=0.8503  wd=0.001  7s
+   clip_b16 finished
+== siglip_b16 pool=cat dim=1536
+  full banglalekha: val 0.8996  test banglalekha=0.9161 ekush=0.9166 aibangla=0.7430  wd=0.001  9s
+  full ekush: val 0.9451  test banglalekha=0.8911 ekush=0.9428 aibangla=0.7262  wd=0.001  10s
+  full aibangla: val 0.8512  test banglalekha=0.8551 ekush=0.8695 aibangla=0.8516  wd=0.001  6s
+   siglip_b16 finished
+== mae_b16 pool=cat dim=1536
+  full banglalekha: val 0.9095  test banglalekha=0.9252 ekush=0.9086 aibangla=0.7231  wd=0.001  9s
+  full ekush: val 0.9531  test banglalekha=0.8897 ekush=0.9511 aibangla=0.7033  wd=0.0001  30s
+  full aibangla: val 0.8681  test banglalekha=0.8544 ekush=0.8599 aibangla=0.8656  wd=0.001  10s
+   mae_b16 finished

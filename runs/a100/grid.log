@@ -11,3 +11,7 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [ 0.63 h] done: v5_features extra  (0/39 grid tasks done)
 [ 0.63 h] start dinov2_s14+lora banglalekha cap 4.8 GB (project in use 9.8/10 GB, GPU free 58 GB)
 [ 1.13 h] done: v5_cnn extra  (0/39 grid tasks done)
+[ 1.54 h] done: dinov2_s14+lora banglalekha  (1/39 grid tasks done)
+[ 1.54 h] start v5_probes extra cap 6 GB (project in use 7.0/10 GB, GPU free 59 GB)
+[ 2.91 h] done: v5_probes extra  (1/39 grid tasks done)
+[ 2.91 h] start dinov2_b14+ft banglalekha cap 5.2 GB (grad. checkpointing) (project in use 6.2/10 GB, GPU free 77 GB)
