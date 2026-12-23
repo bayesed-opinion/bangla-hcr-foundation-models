@@ -105,7 +105,24 @@ def make_splits(labels: np.ndarray, groups: np.ndarray, qc: np.ndarray, rng: np.
     return split
 
 
-def build(name: str, workers: int) -> None:
+def keep_splits(old_npz: Path, names: list[str], labels: np.ndarray, qc: np.ndarray) -> np.ndarray:
+    """Reuse an earlier build's split for every image that still passes QC (so before/after comparisons use
+    the same test images). Images failing QC now -> -1; images that newly pass QC are assigned by a seeded
+    per-class draw with the usual fractions."""
+    old = np.load(old_npz)
+    assert list(old["files"]) == list(names), "file lists differ: cannot keep splits"
+    split = np.where(qc, old["split"], -1).astype(np.int8)
+    new = np.flatnonzero(qc & (old["split"] == -1))
+    rng = np.random.default_rng(SEED + 1)
+    for i in new:
+        split[i] = rng.choice(3, p=FRACS)
+    print(f"  kept splits from {old_npz.name}: {int((qc & (old['split'] != -1)).sum())} kept, "
+          f"{int((~qc & (old['split'] != -1)).sum())} now fail QC (-> excluded), {len(new)} newly pass QC (assigned)",
+          flush=True)
+    return split
+
+
+def build(name: str, workers: int, keep_from: Path | None = None) -> None:
     rel, label_of, group_fn, cleanup = DATASETS[name]
     archive = RAW / rel
     names, labels = [], []
@@ -138,7 +155,8 @@ def build(name: str, workers: int) -> None:
                       f"({time.time() - t0:.0f}s)", flush=True)
     imgs, ink = np.concatenate(imgs), np.concatenate(ink)
     qc = (ink >= QC_MIN) & (ink <= QC_MAX)
-    split = make_splits(labels, groups, qc, np.random.default_rng(SEED))
+    split = (keep_splits(keep_from, names, labels, qc) if keep_from
+             else make_splits(labels, groups, qc, np.random.default_rng(SEED)))
 
     OUT.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(OUT / f"{name}.npz", images=imgs, labels=labels, groups=groups,
@@ -164,6 +182,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("datasets", nargs="*", default=list(DATASETS))
     ap.add_argument("--workers", type=int, default=10)
+    ap.add_argument("--keep-splits-from", type=Path, default=None,
+                    help="earlier .npz of the same dataset whose split assignment to reuse")
     a = ap.parse_args()
     for d in a.datasets:
-        build(d, a.workers)
+        build(d, a.workers, a.keep_splits_from)

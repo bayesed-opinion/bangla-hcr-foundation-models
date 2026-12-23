@@ -1,0 +1,12 @@
+speck threshold 0.20% of image area; counted: removed components >= 0.02% lying below the character's middle
+
+| class | test images | lost a mark below, v4 filter | median size (% of image) | lost, v5 filter |
+|---|---|---|---|---|
+| ড (ḍa) | 245 | 19 (7.8%) | 0.047 | 16 (6.5%) |
+| ড় (ṛa) | 236 | 65 (27.5%) | 0.106 | 25 (10.6%) |
+| ঢ (ḍha) | 237 | 24 (10.1%) | 0.051 | 15 (6.3%) |
+| ঢ় (ṛha) | 247 | 90 (36.4%) | 0.071 | 29 (11.7%) |
+| য (ya) | 231 | 40 (17.3%) | 0.043 | 34 (14.7%) |
+| য় (ẏa) | 247 | 102 (41.3%) | 0.107 | 21 (8.5%) |
+
+wrote notes/figures/dot_check.png

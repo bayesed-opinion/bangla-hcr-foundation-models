@@ -45,18 +45,19 @@ def binary_mask(img: np.ndarray) -> np.ndarray:
     return P.drop_border_lines(binary)
 
 
-def removed_below(binary: np.ndarray) -> list[dict]:
+def removed_below(binary: np.ndarray, rescue: bool) -> list[dict]:
     """components the speck filter drops (but bigger than MIN_REAL) that sit below the kept ink's middle."""
     n, lab, st, cen = cv2.connectedComponentsWithStats(binary, connectivity=8)
-    big = st[1:, cv2.CC_STAT_AREA] >= P.MIN_SPECK_FRAC * binary.size
-    if not big.any():
+    kept = P.speck_filter(binary, rescue)
+    if not kept.any():
         return []
-    kept = np.isin(lab, np.flatnonzero(big) + 1)
+    dropped = np.zeros(n, bool)
+    dropped[1:] = [not kept[lab == i].any() for i in range(1, n)]
     ys, xs = np.nonzero(kept)
     y_mid, y1, x0, x1 = (ys.min() + ys.max()) / 2, ys.max(), xs.min(), xs.max()
     h = ys.max() - ys.min() + 1
     out = []
-    for i in np.flatnonzero(~big) + 1:
+    for i in np.flatnonzero(dropped):
         a = st[i, cv2.CC_STAT_AREA]
         cy, cx = cen[i][1], cen[i][0]
         if a >= MIN_REAL * binary.size and cy > y_mid and cy < y1 + 0.5 * h and x0 - 0.2 * h < cx < x1 + 0.2 * h:
@@ -73,36 +74,41 @@ def main() -> None:
     for pair in PAIRS:
         for k in pair:
             idx = te[d["labels"][te] == k]
-            hits, areas = 0, []
+            hits, areas, hits_new = 0, [], 0
             for i in idx:
                 raw = np.array(Image.open(io.BytesIO(zf.read(d["files"][i]))))
-                r = removed_below(binary_mask(raw))
+                b = binary_mask(raw)
+                hits_new += bool(removed_below(b, rescue=True))
+                r = removed_below(b, rescue=False)
                 if r:
                     hits += 1
                     areas += [x["frac"] for x in r]
                     if k in (43, 44, 45) and len(examples.setdefault(k, [])) < 4 and rng.random() < 0.5:
-                        examples[k].append((raw, d["images"][i]))
-            res[k] = (len(idx), hits, np.median(areas) if areas else np.nan)
+                        examples[k].append((raw, d["images"][i], P.canonicalise(raw, photo_cleanup=True)))
+            res[k] = (len(idx), hits, np.median(areas) if areas else np.nan, hits_new)
     print(f"speck threshold {P.MIN_SPECK_FRAC:.2%} of image area; counted: removed components "
           f">= {MIN_REAL:.2%} lying below the character's middle\n")
-    print("| class | test images | lost a component below | median size (% of image) |\n|---|---|---|---|")
+    print("| class | test images | lost a mark below, v4 filter | median size (% of image) | lost, v5 filter |\n"
+          "|---|---|---|---|---|")
     for pair in PAIRS:
         for k in pair:
-            n, h, a = res[k]
-            print(f"| {CHARS[k]} ({ROMAN[k]}) | {n} | {h} ({100 * h / n:.1f}%) | {100 * a:.3f} |")
+            n, h, a, h5 = res[k]
+            print(f"| {CHARS[k]} ({ROMAN[k]}) | {n} | {h} ({100 * h / n:.1f}%) | {100 * a:.3f} | {h5} ({100 * h5 / n:.1f}%) |")
     # figure: raw photo vs canonical 28x28, for dotted letters that lost a component
     rows = [(k, ex) for k in (43, 44, 45) for ex in examples.get(k, [])]
     if rows:
-        fig, axes = plt.subplots(2, len(rows), figsize=(1.6 * len(rows), 3.4))
-        for j, (k, (raw, canon)) in enumerate(rows):
+        fig, axes = plt.subplots(3, len(rows), figsize=(1.6 * len(rows), 5.0))
+        for j, (k, (raw, canon, canon5)) in enumerate(rows):
             axes[0, j].imshow(raw, cmap="gray")
             axes[0, j].set_title(ROMAN[k], fontsize=8)
             axes[1, j].imshow(canon, cmap="gray", vmin=0, vmax=255)
+            axes[2, j].imshow(canon5, cmap="gray", vmin=0, vmax=255)
             for ax in axes[:, j]:
                 ax.set_xticks([])
                 ax.set_yticks([])
         axes[0, 0].set_ylabel("raw photo", fontsize=8)
-        axes[1, 0].set_ylabel("our 28×28", fontsize=8)
+        axes[1, 0].set_ylabel("v4 28×28", fontsize=8)
+        axes[2, 0].set_ylabel("v5 (fixed)", fontsize=8)
         fig.tight_layout()
         fig.savefig(ROOT / "notes" / "figures" / "dot_check.png", dpi=150, facecolor="white")
         print("\nwrote notes/figures/dot_check.png")

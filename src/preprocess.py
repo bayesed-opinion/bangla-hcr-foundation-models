@@ -11,7 +11,11 @@ cross-dataset differences reflect handwriting, not image format:
    - photos (AIBangla): paper shading flattened (max-filter background estimate,
      divided out), then an adaptive (local) threshold, then printed form-box edges
      near the border and line-like / side-spanning border components are erased
-5. crop to the bounding box of the remaining ink (ignoring tiny specks)
+4b. drop tiny specks, BUT keep a small mark that sits next to the character and is not tiny
+    relative to the character (v5, 23 Dec 2026): the speck threshold is a fraction of the whole
+    image, and in AIBangla's photographed form boxes the character is small, so v4 erased the nukta
+    dot of ড় ঢ় য় in ~1/4-1/3 of test images (scripts/check_dots.py)
+5. crop to the bounding box of the remaining ink
 6. pad to a square with a fixed margin, resize to CANON x CANON (area interpolation)
 
 CANON = 28 because Ekush is only distributed at 28x28; downsampling everything to
@@ -29,7 +33,11 @@ EDGE_BAND = 0.2        # ...and lie within this outer fraction of the image (box
 THIN_FRAC = 0.06       # border-touching component this thin (fraction of side) is a line, not ink
 SPAN_FRAC = 0.85       # border-touching component spanning this much of a side is a paper/box edge
 ADAPT_C = 12           # adaptive threshold: ink must be this much darker than its neighbourhood
-MIN_SPECK_FRAC = 0.002 # connected components smaller than this fraction of the image area are noise
+MIN_SPECK_FRAC = 0.002 # connected components smaller than this fraction of the image area are noise...
+RESCUE_FRAC = 0.01     # ...unless >= this fraction of the character's ink (a nukta is ~2-7%)
+RESCUE_REACH = 0.35    # ...and its centre lies within the character's box grown by this fraction of its size
+RESCUE_ASPECT = 3.0    # ...and it is compact (long side / short side <= this) and off the image edge:
+                       #    a dot, not a leftover fragment of the printed form box
 
 
 def to_gray(img: np.ndarray) -> np.ndarray:
@@ -95,7 +103,33 @@ def flatten_background(g: np.ndarray) -> np.ndarray:
     return np.clip(flat * 255, 0, 255).astype(np.uint8)
 
 
-def canonicalise(img: np.ndarray, size: int = CANON, photo_cleanup: bool = False) -> np.ndarray:
+def speck_filter(binary: np.ndarray, rescue: bool = True) -> np.ndarray:
+    """Boolean ink mask: components >= MIN_SPECK_FRAC of the image, plus (rescue) small components close to
+    them that are >= RESCUE_FRAC of their ink, such as the nukta dot."""
+    n, lab, stats, cen = cv2.connectedComponentsWithStats(binary, connectivity=8)
+    area = stats[:, cv2.CC_STAT_AREA]
+    keep = np.zeros(n, bool)
+    keep[1:] = area[1:] >= MIN_SPECK_FRAC * binary.size
+    if rescue and keep.any():
+        big = np.flatnonzero(keep)
+        x0 = stats[big, cv2.CC_STAT_LEFT].min()
+        y0 = stats[big, cv2.CC_STAT_TOP].min()
+        x1 = (stats[big, cv2.CC_STAT_LEFT] + stats[big, cv2.CC_STAT_WIDTH]).max()
+        y1 = (stats[big, cv2.CC_STAT_TOP] + stats[big, cv2.CC_STAT_HEIGHT]).max()
+        reach = RESCUE_REACH * max(x1 - x0, y1 - y0)
+        min_area = max(4, RESCUE_FRAC * area[big].sum())
+        for i in np.flatnonzero(~keep[1:]) + 1:          # small components (0 = background)
+            cx, cy = cen[i]
+            l, t, w, h = stats[i, :4]
+            compact = max(w, h) <= RESCUE_ASPECT * min(w, h)
+            off_edge = l > 0 and t > 0 and l + w < binary.shape[1] and t + h < binary.shape[0]
+            if (area[i] >= min_area and compact and off_edge
+                    and x0 - reach <= cx <= x1 + reach and y0 - reach <= cy <= y1 + reach):
+                keep[i] = True
+    return keep[lab]
+
+
+def canonicalise(img: np.ndarray, size: int = CANON, photo_cleanup: bool = False, rescue: bool = True) -> np.ndarray:
     """photo_cleanup=True for photographed form crops (AIBangla): flattens the paper
     background and removes box edges, shadows and paper borders before the shared
     steps. Off for already-clean scans."""
@@ -121,11 +155,7 @@ def canonicalise(img: np.ndarray, size: int = CANON, photo_cleanup: bool = False
         g = normalise_polarity(g)
         blur = cv2.GaussianBlur(g, (3, 3), 0) if min(g.shape) > 40 else g
         thr, binary = cv2.threshold(blur, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
-    # drop tiny specks
-    n, lab, stats, _ = cv2.connectedComponentsWithStats(binary, connectivity=8)
-    keep = np.zeros(n, bool)
-    keep[1:] = stats[1:, cv2.CC_STAT_AREA] >= MIN_SPECK_FRAC * binary.size
-    mask = keep[lab]
+    mask = speck_filter(binary, rescue)
     if not mask.any():                      # nothing survived: fall back to the raw threshold
         mask = binary > 0
     if not mask.any():
