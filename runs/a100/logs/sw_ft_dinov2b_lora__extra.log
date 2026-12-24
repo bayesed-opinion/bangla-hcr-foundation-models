@@ -2,3 +2,4 @@ GPU memory capped at 8.5 GB of 85 GB
 startup: data on GPU after 4 s
 Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  10%|█         | 23/223 [00:00<00:01, 151.69it/s]Loading weights:  24%|██▍       | 53/223 [00:00<00:00, 221.17it/s]Loading weights:  35%|███▍      | 77/223 [00:00<00:00, 212.30it/s]Loading weights:  44%|████▍     | 99/223 [00:00<00:00, 202.21it/s]Loading weights:  58%|█████▊    | 129/223 [00:00<00:00, 230.28it/s]Loading weights:  74%|███████▍  | 166/223 [00:00<00:00, 264.15it/s]Loading weights:  87%|████████▋ | 193/223 [00:00<00:00, 238.86it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 240.38it/s]
 == dinov2_b14+lora banglalekha k=full seed=0 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.406 val 0.8470

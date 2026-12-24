@@ -1,5 +1,5 @@
 <!--
-FIRST DRAFT, written by Claude for Antareep to rewrite in his own words. Not for submission as is.
+FIRST DRAFT, written by Claude for Antareep to rewrite in their own words. Not for submission as is.
 Spectrum: <= 3,500 words including footnotes; MLA 8th edition; author details on a separate page.
 Check Spectrum's policy on disclosing AI assistance before submitting.
 Placeholders [[...]] are filled when the last experiments finish.
@@ -10,7 +10,7 @@ Word budget: abstract 180 | intro 450 | related 380 | data 380 | method 600 | re
 
 ## Abstract
 
-Large vision models pretrained on hundreds of millions of images are now routinely reused for new recognition tasks, but it is unclear whether what they learn transfers to a script such as Bangla. We compare five such "foundation models" (DINOv2-S and -B, CLIP, SigLIP and MAE) with two ImageNet baselines and a small convolutional network trained from scratch, on the 50 basic characters shared by three public datasets: BanglaLekha-Isolated, Ekush and AIBangla. Each model is used frozen with a linear classifier, fine-tuned fully, and fine-tuned with LoRA, at ten label budgets from one example per character to the full training set, with writer-disjoint splits and repeated runs. Frozen features fall [[3–7]] points short of the small CNN. Lightly adapted foundation models, however, match the CNN on full data and clearly beat it with few labels ([[e.g. 86–89 % vs 82 % at ten examples per character]]) and when tested on a different dataset ([[about 86 % vs 82 %]]). We also show that a common clean-up step silently erased the dot that distinguishes ড় from ড, costing up to two points of accuracy, and test whether normalising stroke width closes the gap between scanned and photographed handwriting. [[one-sentence stroke-width result]]
+Large vision models pretrained on hundreds of millions of images are now routinely reused for new recognition tasks, but it is unclear what they offer for a script such as Bangla. We compare five such "foundation models" (DINOv2-S and -B, CLIP, SigLIP and MAE) with two ImageNet models and a small convolutional network (CNN) trained from scratch, on the 50 basic characters shared by three public datasets: BanglaLekha-Isolated, Ekush and AIBangla. Each pretrained model is used frozen with a linear classifier, fully fine-tuned and fine-tuned with LoRA, at ten label budgets from one example per character to the full training set, with writer-disjoint splits and repeated runs (about 2,300 trained models). Frozen features fall 2.6–7.1 points short of the small CNN. Once fine-tuned, every pretrained model matches or slightly beats it (up to 96.4, 97.9 and 94.7 % accuracy on the three datasets); the advantage of foundation models appears with few labels (about 80 % against 64 % for the CNN at five examples per character) and on unseen datasets (86 % against 82 % from scanned to photographed handwriting). We also show that a routine clean-up step erased the dot that distinguishes ড় from ড, costing up to 2.4 points, and that normalising stroke width does not close the gap between scanned and photographed handwriting.
 
 ## 1. Introduction
 
@@ -58,31 +58,39 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 **Label budgets and repetitions.** For each dataset we train on k = 1, 2, 5, 10, 20, 50, 100, 200 and 500 randomly drawn images per character, and on the full training set. The same draws are used for every method. Probes and the CNN use five draws per budget; fine-tuning uses three (each a separate draw and seed). Full-data CNN and fine-tuning runs are repeated with three seeds.
 
-**Evaluation.** We report test accuracy and macro-F1. Models trained on the full training set of one dataset are also tested on the other two (cross-dataset transfer). Confidence intervals come from a bootstrap that resamples whole writers (2,000 resamples), and differences between two systems are tested on the same resamples. In total the study trains [[N]] models. Experiments ran on a single NVIDIA A100 (80 GB) and Kaggle T4 GPUs.
+**Evaluation.** We report test accuracy and macro-F1. Models trained on the full training set of one dataset are also tested on the other two (cross-dataset transfer). Confidence intervals come from a bootstrap that resamples whole writers (2,000 resamples), and differences between two systems are tested on the same resamples. In total the study trains about 2,300 models (966 probes, 144 CNNs, 1,170 fine-tuned networks and the ablation). Experiments ran on a single NVIDIA A100 (80 GB) and Kaggle T4 GPUs.
 
 ## 5. Results
 
-[[5.1 Frozen features (RQ1, RQ2): table indomain; MAE best probe 92.5 / 95.1 / 86.6; ResNet-50 lowest; CNN 96.1 / 97.7 / 93.6 above all probes]]
+**5.1 Frozen features are not enough (RQ1, RQ2).** With a linear classifier on frozen features (Table 2), every foundation model beats ResNet-50 (87.1, 91.0 and 77.6 % on BanglaLekha, Ekush and AIBangla), confirming that ImageNet CNN features transfer weakly (Khatun et al.). MAE, which learns by reconstructing pixels, is the best frozen model on all three datasets (92.5, 95.1, 86.6 %), as the Latin-handwriting result predicts (Garrido-Munoz and Calvo-Zaragoza). Yet even MAE stays well below the small CNN trained from scratch (96.1, 97.7, 93.6 %); the gaps of 2.6–7.1 points are significant on every dataset.
 
-[[5.2 Fine-tuning closes the gap: FT/LoRA vs probe vs CNN, full data; paired differences]]
+**5.2 Fine-tuning closes the gap.** Adapting the pretrained models changes the picture. Every fine-tuned model reaches 95.8–96.4 % on BanglaLekha, 97.6–97.9 % on Ekush and 92.8–94.7 % on AIBangla, 2.5–16 points above its frozen version. The best system, a fully fine-tuned ImageNet-21k ViT-B, beats the CNN by 0.4 and 1.1 points on BanglaLekha and AIBangla (significant) and ties on Ekush. With all labels available, the pretraining objective hardly matters: fine-tuned DINOv2, CLIP, SigLIP, MAE and the supervised ViT-B are within about a point of each other, and fine-tuned ResNet-50 equals the CNN. LoRA, which trains under 2 % of the weights, comes within 0.5 points of full fine-tuning on the scanned datasets and about 1 point on AIBangla.
 
-[[5.3 Label efficiency (RQ3): figure label_efficiency_ft; crossing points; k=10 numbers]]
+*Table 2. Full training data, test accuracy (%) on the same dataset; trained systems are means of three seeds.* [[short table: ResNet-50 probe, MAE probe, CNN, ResNet-50 FT, ViT-B FT, DINOv2-B FT/LoRA, SigLIP FT, CLIP FT — from runs/v5/tables/indomain.md]]
 
-[[5.4 Across datasets (RQ4): cross table; retention; scans -> AIBangla vs AIBangla -> scans asymmetry]]
+**5.3 Few labels: where foundation models matter (RQ3).** Figure 1 shows accuracy against the number of labelled images per character. Fine-tuned foundation models learn fastest. With five images per character, fully fine-tuned DINOv2-B reaches 79.9 % (mean over the three datasets) and SigLIP 78.1 %, against 73.8 % for the ImageNet ViT-B, 73.9 % for ResNet-50, 64.4 % for the CNN and 54.5 % for the best frozen probe. With ten images the order is the same (87.0, 85.7, 83.8, 83.7, 77.7 and 64.5 %). The advantage shrinks as labels grow, and by 500 images per character all fine-tuned models and the CNN are within about one point (94.8–95.9 %). Frozen probes stay far behind at every budget.
 
-[[5.5 Which characters are confused: shared pairs ণ–ন, ড–ভ, খ–থ, ম–স, য–ষ; agreement rho ~0.85-0.89; dot fix effect]]
+*Figure 1. Test accuracy against labelled images per character. Lines for foundation models are means over DINOv2-S/B, CLIP, SigLIP and MAE (band: range across them).* (runs/v5/figures/label_efficiency_main.pdf)
 
-[[5.6 Stroke-width normalisation: does it close the scans <-> AIBangla gap?]]
+**5.4 Across datasets (RQ4).** Trained on one dataset and tested on another, fine-tuned transformers keep 96 % of their accuracy (91.8–92.6 % across the six train–test pairs), against 95 % for fine-tuned ResNet-50 (91.1 %) and 94 % for the CNN (90.5 %). The hardest transfer is from scans to the AIBangla photographs: 84.9–86.0 % for fine-tuned transformers, 83.0 % for ResNet-50 and 82.0 % for the CNN. Frozen features transfer worst (59–74 % from scans to AIBangla). Transfer is asymmetric: models trained on AIBangla generalise to the scans (95 %) far better than the reverse.
+
+**5.5 Which characters are confused.** All 21 systems fail on largely the same characters: per-class error rates correlate at a median ρ = 0.90 (BanglaLekha, Ekush) and 0.85 (AIBangla), and ণ–ন, ড–ভ and খ–থ are among every system's ten most confused pairs. The hardest characters are য, খ, ভ, ম and স; the easiest are the diacritics ং ঃ ঁ and ৎ. Stronger systems concentrate their remaining errors on these few pairs (33–38 % of errors in the top ten pairs for fine-tuned models, 22–27 % for frozen ones), which suggests the residual errors are genuinely ambiguous at 28 × 28 rather than model-specific. Correcting the dot-erasing preprocessing raised every AIBangla result by 1.2–2.4 points and removed ড–ড়, ঢ–ঢ় and য–য় from the top of the AIBangla confusion list.
+
+**5.6 Is stroke width the problem?** AIBangla strokes are much thinner than those in the scans (median ink 8.5 % of pixels against 13–15 %). Redrawing every character with the same pen width lowered accuracy on the same dataset for every system except ResNet-50 (by 1.6–1.9 points). It helped transfer for features sensitive to thickness, most for frozen ResNet-50 (+4.0 points across datasets) and slightly for the image-only transformers (about +1), but not for CLIP and SigLIP, the CNN (−1.4) [[or fine-tuned DINOv2-B LoRA: result pending]]. The gap between scans and photographs therefore has other causes, such as lighting, paper texture, box remnants and the writers themselves.
 
 ## 6. Discussion
 
-[[Implications: frozen features are not enough for fine-grained script; light adaptation is; LoRA vs full FT; which pretraining; data efficiency; cross-dataset robustness.]]
+Our results revise the conclusion that pretrained models transfer poorly to Bangla handwriting. It holds for *frozen* features: no foundation model, used as a fixed feature extractor, matches a 0.3-million-parameter CNN trained on the target data. But that is a statement about how the models are used, not about what they know. Light adaptation (LoRA, training under 2 % of the weights) is enough to reach the CNN, and the pretrained models then bring two concrete benefits: they need far fewer labels (fine-tuned DINOv2-B with five images per character beats the CNN with ten), and they generalise better to handwriting collected and digitised differently. For a script with limited labelled data, such as historical documents or regional writing styles, this is the practically important regime.
 
-**Limitations.** [[28 × 28 resolution chosen for comparability may hide detail; AIBangla random split; possible Ekush writer leak (form IDs); one learning-rate pilot dataset; no compound characters; single run of probes at full data (deterministic).]]
+Which pretraining is best depends on the setting. Frozen, the pixel-reconstruction model MAE is best within a dataset and the image–text model SigLIP across datasets. Fine-tuned with few labels, DINOv2-B and the image–text models (SigLIP, CLIP) lead, and the supervised ImageNet models trail by 4–6 points. With abundant labels the objective no longer matters.
+
+The shared confusion pairs point to the limits of 28 × 28 images: ণ and ন, or ড and ভ, differ by details a few pixels wide, and the dot experiment shows how easily such details are lost. Preprocessing deserves the same scrutiny as models; a filter that looks harmless erased a distinguishing mark in up to 41 % of images of three characters.
+
+**Limitations.** We used 28 × 28 images because Ekush is released only at that size; higher resolution may change the ranking. AIBangla has no writer information, so its random split may slightly overstate in-domain accuracy, and Ekush form identifiers may not map one-to-one to writers. Learning rates were tuned on one dataset and budget. We study only the 50 basic characters, not compound characters or digits.
 
 ## 7. Conclusion
 
-[[140 words]]
+Vision foundation models do read Bangla handwriting, but not out of the box. Frozen, they fall short of a small CNN trained from scratch; fine-tuned, even cheaply with LoRA, they match it on full data, beat it clearly when only a handful of labelled examples per character exist, and transfer better to unseen datasets. The remaining errors are shared across all models and concentrate on a few genuinely similar character pairs. For practitioners digitising Bangla handwriting with limited labels, the recommendation is simple: fine-tune a pretrained transformer rather than train from scratch or use frozen features, and check that preprocessing preserves small diacritic marks. Code, splits and all results are released.
 
 ## Works Cited
 
