@@ -306,3 +306,5 @@ startup: data on GPU after 5 s
     step 500/2500 loss 0.916 val 0.9270
     step 1000/2500 loss 0.860 val 0.9495
     step 1500/2500 loss 0.824 val 0.9655
+    step 2000/2500 loss 0.846 val 0.9790
+    step 2500/2500 loss 0.813 val 0.9805
