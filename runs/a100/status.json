@@ -1,11 +1,12 @@
 {
- "hours": 0.82,
- "done": 23,
+ "hours": 0.84,
+ "done": 24,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 6.8,
+ "in_use_gb": 9.0,
  "running": [
-  "dinov2_s14+ft ekush"
+  "sw_cnn extra",
+  "sw_features extra"
  ],
  "failed": [],
  "stop": false

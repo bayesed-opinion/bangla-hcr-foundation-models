@@ -32,3 +32,6 @@ dinov2_s14+ft,cat,ekush,full,0,107476,0.05,0.979,aibangla,0.85579,0.85707,1199.3
 dinov2_s14+ft,cat,ekush,full,1,107476,0.05,0.979,banglalekha,0.9492,0.94924,1206.2,ft,3e-05,2500,140.8,4.24,False,False
 dinov2_s14+ft,cat,ekush,full,1,107476,0.05,0.979,ekush,0.97902,0.97895,1261.2,ft,3e-05,2500,140.8,4.24,False,False
 dinov2_s14+ft,cat,ekush,full,1,107476,0.05,0.979,aibangla,0.86103,0.86126,1289.0,ft,3e-05,2500,140.8,4.24,False,False
+dinov2_s14+ft,cat,ekush,full,2,107476,0.05,0.9805,banglalekha,0.94873,0.94876,400.7,ft,3e-05,2500,436.9,4.24,False,False
+dinov2_s14+ft,cat,ekush,full,2,107476,0.05,0.9805,ekush,0.9788,0.97871,405.6,ft,3e-05,2500,436.9,4.24,False,False
+dinov2_s14+ft,cat,ekush,full,2,107476,0.05,0.9805,aibangla,0.85554,0.85685,408.3,ft,3e-05,2500,436.9,4.24,False,False

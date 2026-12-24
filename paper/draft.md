@@ -37,7 +37,7 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 ## 3. Data
 
-**Datasets.** We use three public datasets (Table 1). BanglaLekha-Isolated (Biswas et al.) contains scanned forms from 1,990 writers; Ekush (Rabby et al.) contains scans distributed only at 28 × 28 pixels; AIBangla contains photographs of handwritten forms, with uneven lighting and printed box borders. All three include the same 50 basic characters (11 vowels and 39 consonants, including ড় ঢ় য় ৎ ং ঃ ঁ); we verified the mapping between their label numbers visually.
+**Datasets.** We use three public datasets (Table 1). BanglaLekha-Isolated (Biswas et al.) contains scanned forms from 1,990 writers; Ekush (Rabby et al.) contains scans distributed only at 28 × 28 pixels; AIBangla (Hasan et al.) contains photographs of handwritten forms from more than 2,000 writers, with uneven lighting and printed box borders. All three include the same 50 basic characters (11 vowels and 39 consonants, including ড় ঢ় য় ৎ ং ঃ ঁ); we verified the mapping between their label numbers visually.
 
 **Splits.** For BanglaLekha and Ekush we derive writer (form) identifiers from the file names and split by writer, 70/15/15 % for training, validation and test, so that no writer appears in two splits. AIBangla has no writer information and is split at random within each class, which may make its in-domain accuracy slightly optimistic. Split files are released.
 
@@ -86,4 +86,4 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 ## Works Cited
 
-[[MLA 8 list, verified against the sources]]
+See `paper/works_cited.md` (MLA 8; ⚠ entries still need checking).

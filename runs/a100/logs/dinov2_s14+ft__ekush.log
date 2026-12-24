@@ -308,3 +308,4 @@ startup: data on GPU after 5 s
     step 1500/2500 loss 0.824 val 0.9655
     step 2000/2500 loss 0.846 val 0.9790
     step 2500/2500 loss 0.813 val 0.9805
+   -> val 0.9805 banglalekha=0.9487 ekush=0.9788 aibangla=0.8555 | 437 img/s, peak 4.2 GB, 6.8 min (model load 16 s, train 380 s, test+save 12 s)
