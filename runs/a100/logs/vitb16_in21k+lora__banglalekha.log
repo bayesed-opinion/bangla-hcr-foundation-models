@@ -1,0 +1,213 @@
+GPU memory capped at 6.2 GB of 85 GB
+startup: data on GPU after 4 s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== vitb16_in21k+lora banglalekha k=1 seed=0 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.712 val 0.3085
+    step 160/400 loss 0.705 val 0.3265
+    step 240/400 loss 0.704 val 0.3340
+    step 320/400 loss 0.703 val 0.3365
+    step 400/400 loss 0.703 val 0.3375
+   -> val 0.3375 banglalekha=0.3610 | 1157 img/s, peak 3.7 GB, 1.5 min (model load 36 s, train 50 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=1 seed=1 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.714 val 0.2535
+    step 160/400 loss 0.706 val 0.2945
+    step 240/400 loss 0.703 val 0.2985
+    step 320/400 loss 0.703 val 0.3030
+    step 400/400 loss 0.703 val 0.3000
+   -> val 0.3030 banglalekha=0.2990 | 1148 img/s, peak 3.7 GB, 0.5 min (model load 3 s, train 23 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=1 seed=2 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.716 val 0.3005
+    step 160/400 loss 0.704 val 0.3055
+    step 240/400 loss 0.703 val 0.3235
+    step 320/400 loss 0.703 val 0.3230
+    step 400/400 loss 0.703 val 0.3240
+   -> val 0.3240 banglalekha=0.3279 | 1143 img/s, peak 3.7 GB, 0.5 min (model load 3 s, train 23 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=2 seed=0 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.740 val 0.4105
+    step 160/400 loss 0.716 val 0.4780
+    step 240/400 loss 0.707 val 0.4850
+    step 320/400 loss 0.705 val 0.4925
+    step 400/400 loss 0.704 val 0.4950
+   -> val 0.4950 banglalekha=0.5006 | 1136 img/s, peak 4.5 GB, 0.5 min (model load 3 s, train 23 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=2 seed=1 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.728 val 0.4165
+    step 160/400 loss 0.709 val 0.4490
+    step 240/400 loss 0.705 val 0.4640
+    step 320/400 loss 0.704 val 0.4680
+    step 400/400 loss 0.704 val 0.4655
+   -> val 0.4680 banglalekha=0.4755 | 1101 img/s, peak 4.5 GB, 0.5 min (model load 3 s, train 24 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=2 seed=2 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.737 val 0.3860
+    step 160/400 loss 0.710 val 0.4420
+    step 240/400 loss 0.706 val 0.4540
+    step 320/400 loss 0.704 val 0.4540
+    step 400/400 loss 0.704 val 0.4585
+   -> val 0.4585 banglalekha=0.4715 | 1124 img/s, peak 4.5 GB, 0.5 min (model load 3 s, train 23 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=5 seed=0 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.790 val 0.6055
+    step 160/400 loss 0.718 val 0.6585
+    step 240/400 loss 0.712 val 0.6995
+    step 320/400 loss 0.708 val 0.7045
+    step 400/400 loss 0.708 val 0.7040
+   -> val 0.7045 banglalekha=0.6997 | 936 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=5 seed=1 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.800 val 0.6235
+    step 160/400 loss 0.719 val 0.6910
+    step 240/400 loss 0.711 val 0.7075
+    step 320/400 loss 0.707 val 0.7100
+    step 400/400 loss 0.708 val 0.7115
+   -> val 0.7115 banglalekha=0.7196 | 964 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=5 seed=2 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.788 val 0.6390
+    step 160/400 loss 0.724 val 0.7000
+    step 240/400 loss 0.710 val 0.7145
+    step 320/400 loss 0.708 val 0.7220
+    step 400/400 loss 0.707 val 0.7240
+   -> val 0.7240 banglalekha=0.7273 | 933 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=10 seed=0 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.883 val 0.7160
+    step 160/400 loss 0.743 val 0.7860
+    step 240/400 loss 0.716 val 0.8170
+    step 320/400 loss 0.713 val 0.8180
+    step 400/400 loss 0.711 val 0.8195
+   -> val 0.8195 banglalekha=0.8327 | 950 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=10 seed=1 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.884 val 0.7100
+    step 160/400 loss 0.751 val 0.7765
+    step 240/400 loss 0.720 val 0.8305
+    step 320/400 loss 0.714 val 0.8450
+    step 400/400 loss 0.711 val 0.8430
+   -> val 0.8450 banglalekha=0.8394 | 959 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=10 seed=2 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.972 val 0.7270
+    step 160/400 loss 0.758 val 0.7680
+    step 240/400 loss 0.718 val 0.8050
+    step 320/400 loss 0.711 val 0.8100
+    step 400/400 loss 0.711 val 0.8115
+   -> val 0.8115 banglalekha=0.8291 | 959 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=20 seed=0 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.213 val 0.7200
+    step 160/400 loss 0.886 val 0.8240
+    step 240/400 loss 0.743 val 0.8625
+    step 320/400 loss 0.724 val 0.8755
+    step 400/400 loss 0.718 val 0.8755
+   -> val 0.8755 banglalekha=0.8862 | 951 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=20 seed=1 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.155 val 0.6870
+    step 160/400 loss 0.817 val 0.8275
+    step 240/400 loss 0.763 val 0.8590
+    step 320/400 loss 0.726 val 0.8790
+    step 400/400 loss 0.721 val 0.8820
+   -> val 0.8820 banglalekha=0.8963 | 929 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=20 seed=2 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.205 val 0.8040
+    step 160/400 loss 0.805 val 0.8320
+    step 240/400 loss 0.750 val 0.8715
+    step 320/400 loss 0.727 val 0.8805
+    step 400/400 loss 0.721 val 0.8835
+   -> val 0.8835 banglalekha=0.8951 | 933 img/s, peak 4.5 GB, 0.6 min (model load 4 s, train 29 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=50 seed=0 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.330 val 0.8200
+    step 160/400 loss 0.901 val 0.8805
+    step 240/400 loss 0.809 val 0.9010
+    step 320/400 loss 0.747 val 0.9110
+    step 400/400 loss 0.739 val 0.9120
+   -> val 0.9120 banglalekha=0.9269 | 920 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 7 s)
+== vitb16_in21k+lora banglalekha k=50 seed=1 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.219 val 0.8245
+    step 160/400 loss 0.941 val 0.8700
+    step 240/400 loss 0.814 val 0.8985
+    step 320/400 loss 0.747 val 0.9135
+    step 400/400 loss 0.737 val 0.9165
+   -> val 0.9165 banglalekha=0.9240 | 839 img/s, peak 4.5 GB, 0.7 min (model load 3 s, train 31 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=50 seed=2 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.191 val 0.7945
+    step 160/400 loss 0.919 val 0.8750
+    step 240/400 loss 0.840 val 0.8970
+    step 320/400 loss 0.741 val 0.9090
+    step 400/400 loss 0.754 val 0.9130
+   -> val 0.9130 banglalekha=0.9282 | 665 img/s, peak 4.5 GB, 0.8 min (model load 5 s, train 39 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=100 seed=0 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.374 val 0.7910
+    step 160/400 loss 1.008 val 0.8770
+    step 240/400 loss 0.842 val 0.9080
+    step 320/400 loss 0.828 val 0.9105
+    step 400/400 loss 0.794 val 0.9175
+   -> val 0.9175 banglalekha=0.9377 | 938 img/s, peak 4.5 GB, 0.7 min (model load 6 s, train 28 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=100 seed=1 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.234 val 0.8220
+    step 160/400 loss 1.112 val 0.8820
+    step 240/400 loss 0.846 val 0.8975
+    step 320/400 loss 0.790 val 0.9190
+    step 400/400 loss 0.793 val 0.9245
+   -> val 0.9245 banglalekha=0.9364 | 944 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=100 seed=2 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.251 val 0.8360
+    step 160/400 loss 0.967 val 0.8755
+    step 240/400 loss 0.939 val 0.9050
+    step 320/400 loss 0.775 val 0.9170
+    step 400/400 loss 0.777 val 0.9210
+   -> val 0.9210 banglalekha=0.9356 | 944 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=200 seed=0 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.242 val 0.8570
+    step 314/785 loss 0.982 val 0.8730
+    step 471/785 loss 0.832 val 0.9195
+    step 628/785 loss 0.799 val 0.9275
+    step 785/785 loss 0.754 val 0.9270
+   -> val 0.9275 banglalekha=0.9479 | 1004 img/s, peak 4.5 GB, 1.0 min (model load 3 s, train 50 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=200 seed=1 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.255 val 0.8740
+    step 314/785 loss 0.971 val 0.9175
+    step 471/785 loss 0.850 val 0.9200
+    step 628/785 loss 0.793 val 0.9300
+    step 785/785 loss 0.806 val 0.9335
+   -> val 0.9335 banglalekha=0.9499 | 1016 img/s, peak 4.5 GB, 1.0 min (model load 3 s, train 50 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=200 seed=2 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.200 val 0.8645
+    step 314/785 loss 0.968 val 0.8975
+    step 471/785 loss 0.880 val 0.9145
+    step 628/785 loss 0.836 val 0.9285
+    step 785/785 loss 0.765 val 0.9315
+   -> val 0.9315 banglalekha=0.9513 | 1016 img/s, peak 4.5 GB, 1.0 min (model load 3 s, train 50 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=500 seed=0 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.253 val 0.8950
+    step 782/1955 loss 0.985 val 0.9000
+    step 1173/1955 loss 0.937 val 0.9320
+    step 1564/1955 loss 0.862 val 0.9390
+    step 1955/1955 loss 0.724 val 0.9460
+   -> val 0.9460 banglalekha=0.9583 | 1063 img/s, peak 4.5 GB, 2.1 min (model load 3 s, train 119 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=500 seed=1 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.073 val 0.8895
+    step 782/1955 loss 0.993 val 0.9115
+    step 1173/1955 loss 0.836 val 0.9285
+    step 1564/1955 loss 0.786 val 0.9420
+    step 1955/1955 loss 0.795 val 0.9450
+   -> val 0.9450 banglalekha=0.9586 | 1060 img/s, peak 4.5 GB, 2.1 min (model load 3 s, train 119 s, test+save 6 s)
+== vitb16_in21k+lora banglalekha k=500 seed=2 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.239 val 0.8720
+    step 782/1955 loss 1.122 val 0.9185
+    step 1173/1955 loss 0.852 val 0.9275
+    step 1564/1955 loss 0.781 val 0.9450
+    step 1955/1955 loss 0.895 val 0.9460
+   -> val 0.9460 banglalekha=0.9615 | 990 img/s, peak 4.5 GB, 2.3 min (model load 3 s, train 127 s, test+save 5 s)
+== vitb16_in21k+lora banglalekha k=full seed=0 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.199 val 0.8915
+    step 1000/2500 loss 0.992 val 0.9140
+    step 1500/2500 loss 0.833 val 0.9340
+    step 2000/2500 loss 0.789 val 0.9445
+    step 2500/2500 loss 0.839 val 0.9470
+   -> val 0.9470 banglalekha=0.9636 ekush=0.9714 aibangla=0.8587 | 1048 img/s, peak 4.6 GB, 3.0 min (model load 7 s, train 154 s, test+save 17 s)
+== vitb16_in21k+lora banglalekha k=full seed=1 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.185 val 0.8920
+    step 1000/2500 loss 0.858 val 0.9160
+    step 1500/2500 loss 1.024 val 0.9325
+    step 2000/2500 loss 0.902 val 0.9420
+    step 2500/2500 loss 0.800 val 0.9455
+   -> val 0.9455 banglalekha=0.9616 ekush=0.9707 aibangla=0.8499 | 1071 img/s, peak 4.6 GB, 2.8 min (model load 3 s, train 150 s, test+save 17 s)
+== vitb16_in21k+lora banglalekha k=full seed=2 lr=0.002 n=69174 steps=2500
+    step 500/2500 loss 1.264 val 0.9025
+    step 1000/2500 loss 0.947 val 0.9255
+    step 1500/2500 loss 0.864 val 0.9335
+    step 2000/2500 loss 0.949 val 0.9445
+    step 2500/2500 loss 0.808 val 0.9495
+   -> val 0.9495 banglalekha=0.9622 ekush=0.9708 aibangla=0.8588 | 1072 img/s, peak 4.6 GB, 2.8 min (model load 4 s, train 149 s, test+save 17 s)
