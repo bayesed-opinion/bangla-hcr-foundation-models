@@ -76,3 +76,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [ 1.55 h] start sw_probes extra cap 6 GB (project in use 7.0/10 GB, GPU free 70 GB)
 [ 1.89 h] done: sw_probes extra  (24/39 grid tasks done)
 [ 1.89 h] start resnet50_in1k+ft banglalekha cap 5.1 GB (project in use 6.1/10 GB, GPU free 43 GB)
+[ 2.80 h] done: resnet50_in1k+ft banglalekha  (25/39 grid tasks done)
+[ 2.80 h] start resnet50_in1k+ft ekush cap 5.1 GB (project in use 6.1/10 GB, GPU free 15 GB)

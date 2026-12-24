@@ -1,11 +1,11 @@
 {
- "hours": 1.9,
- "done": 27,
+ "hours": 2.81,
+ "done": 28,
  "total": 39,
  "budget_gb": 10.0,
  "in_use_gb": 6.1,
  "running": [
-  "resnet50_in1k+ft banglalekha"
+  "resnet50_in1k+ft ekush"
  ],
  "failed": [],
  "stop": false

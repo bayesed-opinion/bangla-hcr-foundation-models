@@ -1,0 +1,273 @@
+GPU memory capped at 5.1 GB of 85 GB
+startup: data on GPU after 5 s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== resnet50_in1k+ft banglalekha k=1 seed=0 lr=0.001 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.743 val 0.0860
+    step 160/400 loss 0.705 val 0.2810
+    step 240/400 loss 0.702 val 0.2975
+    step 320/400 loss 0.702 val 0.2960
+    step 400/400 loss 0.702 val 0.2975
+   -> val 0.2975 banglalekha=0.2944 | 1055 img/s, peak 3.0 GB, 2.0 min (model load 44 s, train 71 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=1 seed=1 lr=0.001 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.719 val 0.1730
+    step 160/400 loss 0.703 val 0.2770
+    step 240/400 loss 0.703 val 0.2835
+    step 320/400 loss 0.702 val 0.2820
+    step 400/400 loss 0.702 val 0.2840
+   -> val 0.2840 banglalekha=0.2999 | 1133 img/s, peak 3.0 GB, 0.5 min (model load 2 s, train 23 s, test+save 5 s)
+== resnet50_in1k+ft banglalekha k=1 seed=2 lr=0.001 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.710 val 0.1905
+    step 160/400 loss 0.703 val 0.2805
+    step 240/400 loss 0.702 val 0.2810
+    step 320/400 loss 0.702 val 0.2855
+    step 400/400 loss 0.702 val 0.2845
+   -> val 0.2855 banglalekha=0.2947 | 1043 img/s, peak 3.0 GB, 0.5 min (model load 1 s, train 25 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=2 seed=0 lr=0.001 n=100 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.825 val 0.2300
+    step 160/400 loss 0.720 val 0.4795
+    step 240/400 loss 0.707 val 0.5170
+    step 320/400 loss 0.705 val 0.5200
+    step 400/400 loss 0.706 val 0.5270
+   -> val 0.5270 banglalekha=0.5364 | 1303 img/s, peak 3.6 GB, 0.5 min (model load 3 s, train 22 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=2 seed=1 lr=0.001 n=100 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.898 val 0.0200
+    step 160/400 loss 0.736 val 0.4375
+    step 240/400 loss 0.711 val 0.5025
+    step 320/400 loss 0.706 val 0.5075
+    step 400/400 loss 0.705 val 0.5030
+   -> val 0.5075 banglalekha=0.5270 | 1054 img/s, peak 3.6 GB, 0.5 min (model load 2 s, train 28 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=2 seed=2 lr=0.001 n=100 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.873 val 0.2220
+    step 160/400 loss 0.728 val 0.4450
+    step 240/400 loss 0.709 val 0.4810
+    step 320/400 loss 0.706 val 0.4795
+    step 400/400 loss 0.705 val 0.4840
+   -> val 0.4840 banglalekha=0.4944 | 953 img/s, peak 3.6 GB, 0.6 min (model load 2 s, train 27 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=5 seed=0 lr=0.001 n=250 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.008 val 0.4335
+    step 160/400 loss 0.775 val 0.6665
+    step 240/400 loss 0.716 val 0.7450
+    step 320/400 loss 0.710 val 0.7490
+    step 400/400 loss 0.708 val 0.7545
+   -> val 0.7545 banglalekha=0.7684 | 1022 img/s, peak 3.6 GB, 0.8 min (model load 8 s, train 39 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=5 seed=1 lr=0.001 n=250 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.960 val 0.4725
+    step 160/400 loss 0.791 val 0.5595
+    step 240/400 loss 0.716 val 0.7305
+    step 320/400 loss 0.709 val 0.7275
+    step 400/400 loss 0.708 val 0.7310
+   -> val 0.7310 banglalekha=0.7496 | 958 img/s, peak 3.6 GB, 0.6 min (model load 5 s, train 30 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=5 seed=2 lr=0.001 n=250 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.040 val 0.4690
+    step 160/400 loss 0.786 val 0.6150
+    step 240/400 loss 0.713 val 0.7665
+    step 320/400 loss 0.710 val 0.7695
+    step 400/400 loss 0.708 val 0.7710
+   -> val 0.7710 banglalekha=0.7807 | 1000 img/s, peak 3.6 GB, 0.5 min (model load 2 s, train 27 s, test+save 5 s)
+== resnet50_in1k+ft banglalekha k=10 seed=0 lr=0.001 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.154 val 0.1245
+    step 160/400 loss 0.942 val 0.7135
+    step 240/400 loss 0.756 val 0.8375
+    step 320/400 loss 0.724 val 0.8525
+    step 400/400 loss 0.716 val 0.8565
+   -> val 0.8565 banglalekha=0.8713 | 863 img/s, peak 3.6 GB, 0.7 min (model load 3 s, train 34 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=10 seed=1 lr=0.001 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.392 val 0.4735
+    step 160/400 loss 0.876 val 0.6775
+    step 240/400 loss 0.745 val 0.8320
+    step 320/400 loss 0.721 val 0.8605
+    step 400/400 loss 0.719 val 0.8595
+   -> val 0.8605 banglalekha=0.8605 | 1163 img/s, peak 3.6 GB, 0.5 min (model load 2 s, train 23 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=10 seed=2 lr=0.001 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.262 val 0.3820
+    step 160/400 loss 0.869 val 0.6760
+    step 240/400 loss 0.780 val 0.8135
+    step 320/400 loss 0.722 val 0.8445
+    step 400/400 loss 0.717 val 0.8480
+   -> val 0.8480 banglalekha=0.8685 | 989 img/s, peak 3.6 GB, 0.5 min (model load 2 s, train 27 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=20 seed=0 lr=0.001 n=1000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.531 val 0.0570
+    step 160/400 loss 1.036 val 0.7355
+    step 240/400 loss 0.839 val 0.8630
+    step 320/400 loss 0.743 val 0.8900
+    step 400/400 loss 0.732 val 0.8970
+   -> val 0.8970 banglalekha=0.9072 | 1038 img/s, peak 3.6 GB, 0.6 min (model load 1 s, train 33 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=20 seed=1 lr=0.001 n=1000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.793 val 0.5875
+    step 160/400 loss 1.163 val 0.7445
+    step 240/400 loss 0.875 val 0.8375
+    step 320/400 loss 0.748 val 0.8820
+    step 400/400 loss 0.744 val 0.8885
+   -> val 0.8885 banglalekha=0.9029 | 1006 img/s, peak 3.6 GB, 0.5 min (model load 1 s, train 26 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=20 seed=2 lr=0.001 n=1000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.447 val 0.4270
+    step 160/400 loss 1.055 val 0.7560
+    step 240/400 loss 0.907 val 0.8125
+    step 320/400 loss 0.755 val 0.8795
+    step 400/400 loss 0.743 val 0.8875
+   -> val 0.8875 banglalekha=0.9078 | 790 img/s, peak 3.6 GB, 0.8 min (model load 3 s, train 38 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=50 seed=0 lr=0.001 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.689 val 0.5645
+    step 160/400 loss 1.178 val 0.7355
+    step 240/400 loss 0.943 val 0.8660
+    step 320/400 loss 0.790 val 0.9030
+    step 400/400 loss 0.824 val 0.9130
+   -> val 0.9130 banglalekha=0.9268 | 898 img/s, peak 3.6 GB, 0.7 min (model load 6 s, train 30 s, test+save 5 s)
+== resnet50_in1k+ft banglalekha k=50 seed=1 lr=0.001 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.636 val 0.5630
+    step 160/400 loss 1.229 val 0.7530
+    step 240/400 loss 0.934 val 0.8755
+    step 320/400 loss 0.805 val 0.9090
+    step 400/400 loss 0.767 val 0.9175
+   -> val 0.9175 banglalekha=0.9288 | 900 img/s, peak 3.6 GB, 1.0 min (model load 19 s, train 37 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=50 seed=2 lr=0.001 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.459 val 0.5580
+    step 160/400 loss 1.155 val 0.7945
+    step 240/400 loss 1.027 val 0.8600
+    step 320/400 loss 0.773 val 0.9100
+    step 400/400 loss 0.806 val 0.9175
+   -> val 0.9175 banglalekha=0.9302 | 1062 img/s, peak 3.6 GB, 0.6 min (model load 4 s, train 26 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=100 seed=0 lr=0.001 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.855 val 0.5645
+    step 160/400 loss 1.273 val 0.6390
+    step 240/400 loss 0.955 val 0.8810
+    step 320/400 loss 0.924 val 0.9220
+    step 400/400 loss 0.823 val 0.9250
+   -> val 0.9250 banglalekha=0.9389 | 985 img/s, peak 3.6 GB, 0.5 min (model load 2 s, train 27 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=100 seed=1 lr=0.001 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.706 val 0.6190
+    step 160/400 loss 1.403 val 0.6810
+    step 240/400 loss 0.997 val 0.8805
+    step 320/400 loss 0.879 val 0.9150
+    step 400/400 loss 0.911 val 0.9295
+   -> val 0.9295 banglalekha=0.9368 | 983 img/s, peak 3.6 GB, 0.5 min (model load 1 s, train 27 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=100 seed=2 lr=0.001 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.899 val 0.4800
+    step 160/400 loss 1.019 val 0.8405
+    step 240/400 loss 1.142 val 0.8815
+    step 320/400 loss 0.823 val 0.9135
+    step 400/400 loss 0.844 val 0.9255
+   -> val 0.9255 banglalekha=0.9379 | 1004 img/s, peak 3.6 GB, 0.5 min (model load 2 s, train 27 s, test+save 3 s)
+== resnet50_in1k+ft banglalekha k=200 seed=0 lr=0.001 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.559 val 0.7310
+    step 314/785 loss 1.048 val 0.8335
+    step 471/785 loss 1.067 val 0.9030
+    step 628/785 loss 0.850 val 0.9280
+    step 785/785 loss 0.847 val 0.9360
+   -> val 0.9360 banglalekha=0.9475 | 914 img/s, peak 3.6 GB, 1.0 min (model load 2 s, train 56 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=200 seed=1 lr=0.001 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.500 val 0.6865
+    step 314/785 loss 1.166 val 0.8210
+    step 471/785 loss 1.053 val 0.9130
+    step 628/785 loss 0.932 val 0.9410
+    step 785/785 loss 0.883 val 0.9435
+   -> val 0.9435 banglalekha=0.9503 | 952 img/s, peak 3.6 GB, 1.2 min (model load 3 s, train 63 s, test+save 5 s)
+== resnet50_in1k+ft banglalekha k=200 seed=2 lr=0.001 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.386 val 0.4235
+    step 314/785 loss 1.049 val 0.8490
+    step 471/785 loss 0.994 val 0.9065
+    step 628/785 loss 0.901 val 0.9305
+    step 785/785 loss 0.844 val 0.9370
+   -> val 0.9370 banglalekha=0.9488 | 998 img/s, peak 3.6 GB, 1.0 min (model load 6 s, train 52 s, test+save 4 s)
+== resnet50_in1k+ft banglalekha k=500 seed=0 lr=0.001 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 1.343 val 0.8100
+    step 782/1955 loss 1.111 val 0.8720
+    step 1173/1955 loss 1.125 val 0.9185
+    step 1564/1955 loss 0.869 val 0.9430
+    step 1955/1955 loss 0.739 val 0.9465
+   -> val 0.9465 banglalekha=0.9585 | 957 img/s, peak 3.6 GB, 2.3 min (model load 3 s, train 132 s, test+save 6 s)
+== resnet50_in1k+ft banglalekha k=500 seed=1 lr=0.001 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 1.110 val 0.8190
+    step 782/1955 loss 1.093 val 0.8940
+    step 1173/1955 loss 0.914 val 0.9260
+    step 1564/1955 loss 0.820 val 0.9420
+    step 1955/1955 loss 0.811 val 0.9475
+   -> val 0.9475 banglalekha=0.9582 | 568 img/s, peak 3.6 GB, 4.0 min (model load 4 s, train 222 s, test+save 15 s)
+== resnet50_in1k+ft banglalekha k=500 seed=2 lr=0.001 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 1.488 val 0.7875
+    step 782/1955 loss 1.116 val 0.8750
+    step 1173/1955 loss 0.826 val 0.9335
+    step 1564/1955 loss 0.811 val 0.9430
+    step 1955/1955 loss 0.939 val 0.9485
+   -> val 0.9485 banglalekha=0.9592 | 374 img/s, peak 3.6 GB, 6.0 min (model load 10 s, train 339 s, test+save 11 s)
+== resnet50_in1k+ft banglalekha k=full seed=0 lr=0.001 n=69174 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.331 val 0.8345
+    step 1000/2500 loss 1.085 val 0.9060
+    step 1500/2500 loss 0.835 val 0.9385
+    step 2000/2500 loss 0.829 val 0.9505
+    step 2500/2500 loss 0.811 val 0.9485
+   -> val 0.9505 banglalekha=0.9591 ekush=0.9604 aibangla=0.8290 | 401 img/s, peak 3.6 GB, 7.6 min (model load 16 s, train 407 s, test+save 34 s)
+== resnet50_in1k+ft banglalekha k=full seed=1 lr=0.001 n=69174 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.516 val 0.8450
+    step 1000/2500 loss 0.938 val 0.8960
+    step 1500/2500 loss 1.117 val 0.9305
+    step 2000/2500 loss 0.970 val 0.9400
+    step 2500/2500 loss 0.809 val 0.9510
+   -> val 0.9510 banglalekha=0.9622 ekush=0.9666 aibangla=0.8372 | 421 img/s, peak 3.6 GB, 7.1 min (model load 12 s, train 383 s, test+save 30 s)
+== resnet50_in1k+ft banglalekha k=full seed=2 lr=0.001 n=69174 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.226 val 0.8720
+    step 1000/2500 loss 0.964 val 0.9065
+    step 1500/2500 loss 0.850 val 0.9310
+    step 2000/2500 loss 0.989 val 0.9415
+    step 2500/2500 loss 0.827 val 0.9510
+   -> val 0.9510 banglalekha=0.9616 ekush=0.9671 aibangla=0.8401 | 414 img/s, peak 3.6 GB, 7.1 min (model load 5 s, train 389 s, test+save 33 s)
