@@ -1,28 +1,30 @@
-# environments and caches
-.venv/
-.hf_cache/
-.tmp/
-__pycache__/
-*.pyc
 # data: not redistributed (download with scripts/download_data.py; splits/ are included)
-data/raw/
-data/processed/
-features/
-# large or machine-specific outputs
-runs/a100/*/ckpt/
-runs/checks/*.npz
-runs/a100_smoke/
-kaggle/build/
-kaggle/staging/
-kaggle/output/
-# private: chat transcript, credentials
-bhcr_chat/
-*token*
-kaggle.json
-*.pem
-id_*
-*.part
-.ipynb_checkpoints/
-checkpoints/
+# environments and caches
 # internal handoff notes for the assistant (mention the lab machine): never published
+# large or machine-specific outputs
+# private: chat transcript, credentials
+*.part
+*.pem
+*.pyc
+*token*
+.hf_cache/
+.ipynb_checkpoints/
+.tmp/
+.venv/
 CLAUDE.md
+__pycache__/
+bhcr_chat/
+checkpoints/
+data/processed/
+data/processed_sw/
+data/raw/
+features/
+features_sw/
+id_*
+kaggle.json
+kaggle/build/
+kaggle/output/
+kaggle/staging/
+runs/a100/*/ckpt/
+runs/a100_smoke/
+runs/checks/*.npz

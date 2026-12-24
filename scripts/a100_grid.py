@@ -129,7 +129,16 @@ def run_grid(args) -> None:
         return
 
     (OUT / "logs").mkdir(parents=True, exist_ok=True)
-    pending, running, failed, done = list(tasks), [], [], []
+    def finished(t):   # all runs of this task already recorded (e.g. before a restart)
+        f = OUT / f"{t['name']}__{t['ds']}" / "finetune.csv"
+        try:
+            return sum(1 for _ in open(f)) - 1 >= ROWS_PER_TASK
+        except OSError:
+            return False
+    done = [t for t in tasks if finished(t)]
+    pending, running, failed = [t for t in tasks if not finished(t)], [], []
+    if done:
+        print(f"{len(done)} tasks already complete; {len(pending)} to run", flush=True)
     t0 = time.time()
     solo = False
     while pending or running or new_extras(pending, running, failed):

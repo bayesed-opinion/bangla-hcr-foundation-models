@@ -1,8 +1,89 @@
 [
- {"name": "v5_cnn", "cmd": ["scripts/capped.py", "scripts/run_cnn.py"], "cap": 3,
-  "env": {"BHCR_RUNS": "runs/v5"}},
- {"name": "v5_probes", "cmd": ["scripts/capped.py", "scripts/run_probes.py"], "cap": 6, "after": ["v5_features"],
-  "env": {"BHCR_RUNS": "runs/v5"}},
- {"name": "v5_features", "cmd": ["scripts/capped.py", "scripts/extract_features.py", "--subset", "full", "--amp", "--batch", "128"],
-  "cap": 4}
+ {
+  "name": "v5_cnn",
+  "cmd": [
+   "scripts/capped.py",
+   "scripts/run_cnn.py"
+  ],
+  "cap": 3,
+  "env": {
+   "BHCR_RUNS": "runs/v5"
+  }
+ },
+ {
+  "name": "v5_probes",
+  "cmd": [
+   "scripts/capped.py",
+   "scripts/run_probes.py"
+  ],
+  "cap": 6,
+  "after": [
+   "v5_features"
+  ],
+  "env": {
+   "BHCR_RUNS": "runs/v5"
+  }
+ },
+ {
+  "name": "v5_features",
+  "cmd": [
+   "scripts/capped.py",
+   "scripts/extract_features.py",
+   "--subset",
+   "full",
+   "--amp",
+   "--batch",
+   "128"
+  ],
+  "cap": 4
+ },
+ {
+  "name": "sw_features",
+  "cmd": [
+   "scripts/capped.py",
+   "scripts/extract_features.py",
+   "--subset",
+   "full",
+   "--amp",
+   "--batch",
+   "128"
+  ],
+  "cap": 4,
+  "env": {
+   "BHCR_DATA": "data/processed_sw",
+   "BHCR_FEATURES": "features_sw",
+   "BHCR_RUNS": "runs/sw"
+  }
+ },
+ {
+  "name": "sw_cnn",
+  "cmd": [
+   "scripts/capped.py",
+   "scripts/run_cnn.py",
+   "--skip-budgets"
+  ],
+  "cap": 3,
+  "env": {
+   "BHCR_DATA": "data/processed_sw",
+   "BHCR_FEATURES": "features_sw",
+   "BHCR_RUNS": "runs/sw"
+  }
+ },
+ {
+  "name": "sw_probes",
+  "cmd": [
+   "scripts/capped.py",
+   "scripts/run_probes.py",
+   "--skip-budgets"
+  ],
+  "cap": 6,
+  "after": [
+   "sw_features"
+  ],
+  "env": {
+   "BHCR_DATA": "data/processed_sw",
+   "BHCR_FEATURES": "features_sw",
+   "BHCR_RUNS": "runs/sw"
+  }
+ }
 ]

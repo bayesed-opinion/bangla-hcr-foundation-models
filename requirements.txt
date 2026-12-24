@@ -10,6 +10,7 @@ huggingface-hub==2.8.0
 safetensors==0.8.0
 peft==0.22.0
 scikit-learn==1.8.0
+scikit-image==0.25.2   # stroke-width normalisation ablation (skeletonize)
 numpy==2.5.5
 pandas==3.1.2
 matplotlib==3.11.2

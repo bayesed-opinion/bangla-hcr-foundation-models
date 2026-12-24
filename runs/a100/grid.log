@@ -59,3 +59,12 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [21.97 h] start dinov2_s14+ft banglalekha cap 5.8 GB (project in use 6.8/10 GB, GPU free 78 GB)
 [22.67 h] done: dinov2_s14+ft banglalekha  (23/39 grid tasks done)
 [22.67 h] start dinov2_s14+ft ekush cap 5.8 GB (project in use 6.8/10 GB, GPU free 69 GB)
+[ 0.00 h] start dinov2_b14+ft banglalekha cap 5.2 GB (grad. checkpointing) (project in use 6.2/10 GB, GPU free 78 GB)
+[ 0.03 h] FAILED rc=-15: dinov2_b14+ft banglalekha  (0/39 grid tasks done)
+STOP file present and nothing running: exiting (rerun to resume)
+finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
+23 tasks already complete; 16 to run
+[ 0.00 h] start dinov2_s14+ft ekush cap 5.8 GB (project in use 6.8/10 GB, GPU free 78 GB)
+[ 0.79 h] queued extra job sw_features (cap 4 GB)
+[ 0.79 h] queued extra job sw_cnn (cap 3 GB)
+[ 0.79 h] queued extra job sw_probes (cap 6 GB)
