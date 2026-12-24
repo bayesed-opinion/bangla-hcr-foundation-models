@@ -1,0 +1,219 @@
+GPU memory capped at 8.1 GB of 85 GB
+startup: data on GPU after 5 s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== vitb16_in21k+ft ekush k=1 seed=0 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.706 val 0.3960
+    step 160/400 loss 0.703 val 0.4180
+    step 240/400 loss 0.702 val 0.4295
+    step 320/400 loss 0.702 val 0.4300
+    step 400/400 loss 0.702 val 0.4285
+   -> val 0.4300 ekush=0.4341 | 1017 img/s, peak 5.3 GB, 1.4 min (model load 35 s, train 46 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=1 seed=1 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.707 val 0.3960
+    step 160/400 loss 0.703 val 0.4255
+    step 240/400 loss 0.702 val 0.4285
+    step 320/400 loss 0.702 val 0.4280
+    step 400/400 loss 0.702 val 0.4300
+   -> val 0.4300 ekush=0.4155 | 1033 img/s, peak 5.3 GB, 0.6 min (model load 3 s, train 25 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=1 seed=2 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.705 val 0.4045
+    step 160/400 loss 0.703 val 0.4330
+    step 240/400 loss 0.703 val 0.4315
+    step 320/400 loss 0.702 val 0.4350
+    step 400/400 loss 0.702 val 0.4345
+   -> val 0.4350 ekush=0.4422 | 1032 img/s, peak 5.3 GB, 0.6 min (model load 3 s, train 26 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=2 seed=0 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.728 val 0.5395
+    step 160/400 loss 0.703 val 0.6195
+    step 240/400 loss 0.703 val 0.6155
+    step 320/400 loss 0.703 val 0.6215
+    step 400/400 loss 0.703 val 0.6240
+   -> val 0.6240 ekush=0.6150 | 998 img/s, peak 6.2 GB, 0.6 min (model load 3 s, train 26 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=2 seed=1 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.737 val 0.4845
+    step 160/400 loss 0.705 val 0.5685
+    step 240/400 loss 0.703 val 0.5780
+    step 320/400 loss 0.702 val 0.5830
+    step 400/400 loss 0.702 val 0.5835
+   -> val 0.5835 ekush=0.5927 | 1001 img/s, peak 6.2 GB, 0.6 min (model load 3 s, train 26 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=2 seed=2 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.746 val 0.5285
+    step 160/400 loss 0.704 val 0.6005
+    step 240/400 loss 0.703 val 0.6095
+    step 320/400 loss 0.702 val 0.6155
+    step 400/400 loss 0.702 val 0.6145
+   -> val 0.6155 ekush=0.6138 | 1008 img/s, peak 6.2 GB, 0.6 min (model load 3 s, train 26 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=5 seed=0 lr=0.0001 n=250 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.817 val 0.6900
+    step 160/400 loss 0.714 val 0.8115
+    step 240/400 loss 0.704 val 0.8380
+    step 320/400 loss 0.703 val 0.8405
+    step 400/400 loss 0.703 val 0.8405
+   -> val 0.8405 ekush=0.8398 | 850 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 31 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=5 seed=1 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.756 val 0.7100
+    step 160/400 loss 0.714 val 0.7860
+    step 240/400 loss 0.703 val 0.8180
+    step 320/400 loss 0.703 val 0.8185
+    step 400/400 loss 0.703 val 0.8190
+   -> val 0.8190 ekush=0.8303 | 863 img/s, peak 6.2 GB, 0.6 min (model load 3 s, train 30 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=5 seed=2 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.811 val 0.7175
+    step 160/400 loss 0.722 val 0.7915
+    step 240/400 loss 0.704 val 0.8350
+    step 320/400 loss 0.703 val 0.8350
+    step 400/400 loss 0.703 val 0.8350
+   -> val 0.8350 ekush=0.8405 | 867 img/s, peak 6.2 GB, 0.6 min (model load 3 s, train 30 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=10 seed=0 lr=0.0001 n=500 steps=400
+    step 80/400 loss 0.924 val 0.7780
+    step 160/400 loss 0.746 val 0.8595
+    step 240/400 loss 0.706 val 0.9020
+    step 320/400 loss 0.704 val 0.9095
+    step 400/400 loss 0.704 val 0.9110
+   -> val 0.9110 ekush=0.9104 | 864 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 30 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=10 seed=1 lr=0.0001 n=500 steps=400
+    step 80/400 loss 0.827 val 0.8045
+    step 160/400 loss 0.730 val 0.8425
+    step 240/400 loss 0.707 val 0.8885
+    step 320/400 loss 0.704 val 0.8955
+    step 400/400 loss 0.704 val 0.8940
+   -> val 0.8955 ekush=0.8987 | 867 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 30 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=10 seed=2 lr=0.0001 n=500 steps=400
+    step 80/400 loss 0.845 val 0.7565
+    step 160/400 loss 0.731 val 0.8530
+    step 240/400 loss 0.709 val 0.8895
+    step 320/400 loss 0.704 val 0.9000
+    step 400/400 loss 0.704 val 0.9005
+   -> val 0.9005 ekush=0.9057 | 862 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 30 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=20 seed=0 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 0.850 val 0.8440
+    step 160/400 loss 0.751 val 0.9160
+    step 240/400 loss 0.715 val 0.9280
+    step 320/400 loss 0.705 val 0.9385
+    step 400/400 loss 0.705 val 0.9385
+   -> val 0.9385 ekush=0.9406 | 844 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 32 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=20 seed=1 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 0.829 val 0.8620
+    step 160/400 loss 0.770 val 0.9285
+    step 240/400 loss 0.717 val 0.9345
+    step 320/400 loss 0.705 val 0.9435
+    step 400/400 loss 0.704 val 0.9425
+   -> val 0.9435 ekush=0.9418 | 860 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 31 s, test+save 8 s)
+== vitb16_in21k+ft ekush k=20 seed=2 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 1.028 val 0.8405
+    step 160/400 loss 0.759 val 0.9065
+    step 240/400 loss 0.752 val 0.9200
+    step 320/400 loss 0.706 val 0.9425
+    step 400/400 loss 0.706 val 0.9435
+   -> val 0.9435 ekush=0.9439 | 854 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 31 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=50 seed=0 lr=0.0001 n=2500 steps=400
+    step 80/400 loss 1.032 val 0.8940
+    step 160/400 loss 0.853 val 0.9165
+    step 240/400 loss 0.806 val 0.9370
+    step 320/400 loss 0.710 val 0.9550
+    step 400/400 loss 0.711 val 0.9525
+   -> val 0.9550 ekush=0.9571 | 845 img/s, peak 6.2 GB, 1.0 min (model load 9 s, train 43 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=50 seed=1 lr=0.0001 n=2500 steps=400
+    step 80/400 loss 1.037 val 0.8815
+    step 160/400 loss 0.820 val 0.9010
+    step 240/400 loss 0.746 val 0.9405
+    step 320/400 loss 0.713 val 0.9505
+    step 400/400 loss 0.710 val 0.9550
+   -> val 0.9550 ekush=0.9585 | 850 img/s, peak 6.2 GB, 0.7 min (model load 5 s, train 31 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=50 seed=2 lr=0.0001 n=2500 steps=400
+    step 80/400 loss 1.040 val 0.9010
+    step 160/400 loss 0.809 val 0.9320
+    step 240/400 loss 0.757 val 0.9385
+    step 320/400 loss 0.711 val 0.9550
+    step 400/400 loss 0.709 val 0.9590
+   -> val 0.9590 ekush=0.9605 | 851 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 31 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=100 seed=0 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 0.965 val 0.9040
+    step 160/400 loss 0.802 val 0.9265
+    step 240/400 loss 0.743 val 0.9535
+    step 320/400 loss 0.771 val 0.9540
+    step 400/400 loss 0.716 val 0.9625
+   -> val 0.9625 ekush=0.9654 | 819 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 32 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=100 seed=1 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.281 val 0.8785
+    step 160/400 loss 0.850 val 0.9450
+    step 240/400 loss 0.789 val 0.9545
+    step 320/400 loss 0.722 val 0.9605
+    step 400/400 loss 0.716 val 0.9655
+   -> val 0.9655 ekush=0.9645 | 854 img/s, peak 6.2 GB, 0.6 min (model load 3 s, train 30 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=100 seed=2 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.085 val 0.8685
+    step 160/400 loss 0.921 val 0.9285
+    step 240/400 loss 0.787 val 0.9530
+    step 320/400 loss 0.737 val 0.9605
+    step 400/400 loss 0.720 val 0.9610
+   -> val 0.9610 ekush=0.9655 | 836 img/s, peak 6.2 GB, 0.7 min (model load 3 s, train 31 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=200 seed=0 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 0.959 val 0.9225
+    step 314/785 loss 0.892 val 0.9455
+    step 471/785 loss 0.728 val 0.9485
+    step 628/785 loss 0.750 val 0.9700
+    step 785/785 loss 0.710 val 0.9715
+   -> val 0.9715 ekush=0.9701 | 896 img/s, peak 6.2 GB, 1.1 min (model load 3 s, train 57 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=200 seed=1 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 0.994 val 0.9110
+    step 314/785 loss 0.894 val 0.9420
+    step 471/785 loss 0.737 val 0.9580
+    step 628/785 loss 0.715 val 0.9655
+    step 785/785 loss 0.772 val 0.9680
+   -> val 0.9680 ekush=0.9714 | 890 img/s, peak 6.2 GB, 1.1 min (model load 3 s, train 57 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=200 seed=2 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 1.111 val 0.9205
+    step 314/785 loss 0.840 val 0.9470
+    step 471/785 loss 0.726 val 0.9590
+    step 628/785 loss 0.782 val 0.9665
+    step 785/785 loss 0.712 val 0.9700
+   -> val 0.9700 ekush=0.9710 | 890 img/s, peak 6.2 GB, 1.1 min (model load 3 s, train 57 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=500 seed=0 lr=0.0001 n=25000 steps=1955
+    step 391/1955 loss 0.877 val 0.9315
+    step 782/1955 loss 1.080 val 0.9600
+    step 1173/1955 loss 0.742 val 0.9725
+    step 1564/1955 loss 0.792 val 0.9765
+    step 1955/1955 loss 0.799 val 0.9775
+   -> val 0.9775 ekush=0.9767 | 936 img/s, peak 6.2 GB, 2.4 min (model load 3 s, train 134 s, test+save 8 s)
+== vitb16_in21k+ft ekush k=500 seed=1 lr=0.0001 n=25000 steps=1955
+    step 391/1955 loss 0.970 val 0.9370
+    step 782/1955 loss 0.930 val 0.9655
+    step 1173/1955 loss 0.817 val 0.9710
+    step 1564/1955 loss 0.753 val 0.9730
+    step 1955/1955 loss 0.705 val 0.9740
+   -> val 0.9740 ekush=0.9752 | 875 img/s, peak 6.2 GB, 2.6 min (model load 3 s, train 143 s, test+save 7 s)
+== vitb16_in21k+ft ekush k=500 seed=2 lr=0.0001 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 0.911 val 0.9505
+    step 782/1955 loss 0.862 val 0.9575
+    step 1173/1955 loss 0.839 val 0.9675
+    step 1564/1955 loss 0.713 val 0.9755
+    step 1955/1955 loss 0.705 val 0.9765
+   -> val 0.9765 ekush=0.9765 | 946 img/s, peak 6.2 GB, 2.4 min (model load 7 s, train 133 s, test+save 6 s)
+== vitb16_in21k+ft ekush k=full seed=0 lr=0.0001 n=107476 steps=2500
+    step 500/2500 loss 0.844 val 0.9470
+    step 1000/2500 loss 0.889 val 0.9615
+    step 1500/2500 loss 0.720 val 0.9735
+    step 2000/2500 loss 0.816 val 0.9765
+    step 2500/2500 loss 0.772 val 0.9795
+   -> val 0.9795 banglalekha=0.9496 ekush=0.9778 aibangla=0.8475 | 952 img/s, peak 6.3 GB, 3.2 min (model load 3 s, train 169 s, test+save 19 s)
+== vitb16_in21k+ft ekush k=full seed=1 lr=0.0001 n=107476 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 0.840 val 0.9500
+    step 1000/2500 loss 0.834 val 0.9500
+    step 1500/2500 loss 0.814 val 0.9695
+    step 2000/2500 loss 0.822 val 0.9750
+    step 2500/2500 loss 0.718 val 0.9775
+   -> val 0.9775 banglalekha=0.9513 ekush=0.9791 aibangla=0.8545 | 951 img/s, peak 6.3 GB, 3.1 min (model load 3 s, train 170 s, test+save 14 s)
+== vitb16_in21k+ft ekush k=full seed=2 lr=0.0001 n=107476 steps=2500
+    step 500/2500 loss 0.907 val 0.9355
+    step 1000/2500 loss 0.843 val 0.9610
+    step 1500/2500 loss 0.802 val 0.9685
+    step 2000/2500 loss 0.842 val 0.9795
+    step 2500/2500 loss 0.787 val 0.9815
+   -> val 0.9815 banglalekha=0.9503 ekush=0.9789 aibangla=0.8531 | 952 img/s, peak 6.3 GB, 3.1 min (model load 3 s, train 170 s, test+save 14 s)
