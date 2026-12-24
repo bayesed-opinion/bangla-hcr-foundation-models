@@ -45,10 +45,13 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 **A dot that disappears.** A first version of the speck filter removed any blob smaller than 0.2 % of the image. In AIBangla photographs the character occupies a small part of the frame, so this rule erased the nukta, the dot that turns ড into ড়, in 28–41 % of test images of ড়, ঢ় and য়, against 8–17 % for their dotless partners. We keep a small component if it is compact, away from the image border, close to the character and at least 1 % of its ink. After the fix the rates are 9–12 % and 6–15 %. All results use the corrected data; we report the effect of the fix in Section 5.
 
-*Table 1. Datasets after preprocessing.* [[dataset table: images, writers, train/val/test, medium]]
-- BanglaLekha: 98,950 images, 1,990 writers, 69,174 / 14,840 / 14,863, scans
-- Ekush: 154,824 images, ~4,460 forms, 107,476 / 24,346 / 22,926, scans (28 × 28 only)
-- AIBangla: 80,403 images, no writer IDs, 55,885 / 11,968 / 12,024, photographs
+*Table 1. Datasets after preprocessing (50 basic characters).*
+
+| Dataset | Medium | Images | Writers | Train / validation / test | Split |
+|---|---|---|---|---|---|
+| BanglaLekha-Isolated | scanned forms | 98,950 | 1,990 | 69,174 / 14,840 / 14,863 | by writer |
+| Ekush | scans, 28 × 28 only | 154,824 | ≈4,460 forms | 107,476 / 24,346 / 22,926 | by form |
+| AIBangla | photographed forms | 80,403 | >2,000 (not identified) | 55,885 / 11,968 / 12,024 | random, per class |
 
 ## 4. Method
 
@@ -66,7 +69,21 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 **5.2 Fine-tuning closes the gap.** Adapting the pretrained models changes the picture. Every fine-tuned model reaches 95.8–96.4 % on BanglaLekha, 97.6–97.9 % on Ekush and 92.8–94.7 % on AIBangla, 2.5–16 points above its frozen version. The best system, a fully fine-tuned ImageNet-21k ViT-B, beats the CNN by 0.4 and 1.1 points on BanglaLekha and AIBangla (significant) and ties on Ekush. With all labels available, the pretraining objective hardly matters: fine-tuned DINOv2, CLIP, SigLIP, MAE and the supervised ViT-B are within about a point of each other, and fine-tuned ResNet-50 equals the CNN. LoRA, which trains under 2 % of the weights, comes within 0.5 points of full fine-tuning on the scanned datasets and about 1 point on AIBangla.
 
-*Table 2. Full training data, test accuracy (%) on the same dataset; trained systems are means of three seeds.* [[short table: ResNet-50 probe, MAE probe, CNN, ResNet-50 FT, ViT-B FT, DINOv2-B FT/LoRA, SigLIP FT, CLIP FT — from runs/v5/tables/indomain.md]]
+*Table 2. Test accuracy (%) with the full training set: on the same dataset, and mean over the six train–test pairs across datasets. Trained systems are means of three seeds; all 21 systems, with confidence intervals and macro-F1, are in the released tables.*
+
+| Model | Use | BanglaLekha | Ekush | AIBangla | Other datasets (mean) |
+|---|---|---|---|---|---|
+| ResNet-50 (ImageNet) | frozen | 87.1 | 91.0 | 77.6 | 71.9 |
+| SigLIP | frozen | 91.6 | 94.3 | 85.2 | 83.4 |
+| MAE | frozen | 92.5 | 95.1 | 86.6 | 82.3 |
+| Small CNN | from scratch | 96.1 | 97.7 | 93.6 | 90.5 |
+| ResNet-50 (ImageNet) | full FT | 96.1 | 97.6 | 93.8 | 91.1 |
+| ViT-B (ImageNet-21k) | full FT | 96.4 | 97.9 | 94.7 | 92.3 |
+| DINOv2-B | LoRA | 96.2 | 97.7 | 94.1 | 92.6 |
+| DINOv2-B | full FT | 96.3 | 97.8 | 94.5 | 92.2 |
+| CLIP | full FT | 96.4 | 97.9 | 94.6 | 92.5 |
+| SigLIP | full FT | 96.3 | 97.7 | 94.6 | 92.3 |
+| MAE | full FT | 96.3 | 97.8 | 94.5 | 92.1 |
 
 **5.3 Few labels: where foundation models matter (RQ3).** Figure 1 shows accuracy against the number of labelled images per character. Fine-tuned foundation models learn fastest. With five images per character, fully fine-tuned DINOv2-B reaches 79.9 % (mean over the three datasets) and SigLIP 78.1 %, against 73.8 % for the ImageNet ViT-B, 73.9 % for ResNet-50, 64.4 % for the CNN and 54.5 % for the best frozen probe. With ten images the order is the same (87.0, 85.7, 83.8, 83.7, 77.7 and 64.5 %). The advantage shrinks as labels grow, and by 500 images per character all fine-tuned models and the CNN are within about one point (94.8–95.9 %). Frozen probes stay far behind at every budget.
 
