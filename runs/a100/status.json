@@ -1,11 +1,11 @@
 {
- "hours": 21.5,
- "done": 24,
+ "hours": 21.99,
+ "done": 25,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 5.8,
+ "in_use_gb": 6.8,
  "running": [
-  "dinov2_s14+lora ekush"
+  "dinov2_s14+ft banglalekha"
  ],
  "failed": [],
  "stop": false

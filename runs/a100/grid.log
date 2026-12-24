@@ -55,3 +55,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [20.90 h] start vitb16_in21k+lora ekush cap 6.2 GB (project in use 7.2/10 GB, GPU free 78 GB)
 [21.49 h] done: vitb16_in21k+lora ekush  (21/39 grid tasks done)
 [21.49 h] start dinov2_s14+lora ekush cap 4.8 GB (project in use 5.8/10 GB, GPU free 78 GB)
+[21.97 h] done: dinov2_s14+lora ekush  (22/39 grid tasks done)
+[21.97 h] start dinov2_s14+ft banglalekha cap 5.8 GB (project in use 6.8/10 GB, GPU free 78 GB)
