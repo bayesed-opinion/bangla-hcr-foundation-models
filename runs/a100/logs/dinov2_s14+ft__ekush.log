@@ -1,0 +1,283 @@
+GPU memory capped at 5.8 GB of 85 GB
+startup: data on GPU after 5 s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  60%|██████    | 134/223 [00:00<00:00, 1339.74it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 2013.37it/s]
+== dinov2_s14+ft ekush k=1 seed=0 lr=3e-05 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.719 val 0.3145
+    step 160/400 loss 0.705 val 0.3825
+    step 240/400 loss 0.702 val 0.3935
+    step 320/400 loss 0.702 val 0.3950
+    step 400/400 loss 0.702 val 0.3965
+   -> val 0.3965 ekush=0.4004 | 454 img/s, peak 3.4 GB, 2.6 min (model load 65 s, train 75 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7314.29it/s]
+== dinov2_s14+ft ekush k=1 seed=1 lr=3e-05 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.733 val 0.4035
+    step 160/400 loss 0.705 val 0.4085
+    step 240/400 loss 0.702 val 0.4435
+    step 320/400 loss 0.702 val 0.4455
+    step 400/400 loss 0.702 val 0.4485
+   -> val 0.4485 ekush=0.4455 | 455 img/s, peak 3.4 GB, 1.2 min (model load 2 s, train 58 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8055.76it/s]
+== dinov2_s14+ft ekush k=1 seed=2 lr=3e-05 n=50 steps=400
+    step 80/400 loss 0.722 val 0.3750
+    step 160/400 loss 0.707 val 0.4180
+    step 240/400 loss 0.702 val 0.4630
+    step 320/400 loss 0.702 val 0.4650
+    step 400/400 loss 0.702 val 0.4660
+   -> val 0.4660 ekush=0.4569 | 459 img/s, peak 3.4 GB, 1.2 min (model load 3 s, train 57 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8151.16it/s]
+== dinov2_s14+ft ekush k=2 seed=0 lr=3e-05 n=100 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.751 val 0.4860
+    step 160/400 loss 0.720 val 0.5610
+    step 240/400 loss 0.706 val 0.5885
+    step 320/400 loss 0.703 val 0.6175
+    step 400/400 loss 0.703 val 0.6170
+   -> val 0.6175 ekush=0.6135 | 449 img/s, peak 4.2 GB, 1.2 min (model load 2 s, train 58 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7761.04it/s]
+== dinov2_s14+ft ekush k=2 seed=1 lr=3e-05 n=100 steps=400
+    step 80/400 loss 0.745 val 0.4550
+    step 160/400 loss 0.769 val 0.5370
+    step 240/400 loss 0.706 val 0.6025
+    step 320/400 loss 0.703 val 0.6120
+    step 400/400 loss 0.703 val 0.6155
+   -> val 0.6155 ekush=0.6252 | 454 img/s, peak 4.2 GB, 1.2 min (model load 2 s, train 57 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8215.89it/s]
+== dinov2_s14+ft ekush k=2 seed=2 lr=3e-05 n=100 steps=400
+    step 80/400 loss 0.763 val 0.5265
+    step 160/400 loss 0.737 val 0.5680
+    step 240/400 loss 0.708 val 0.6505
+    step 320/400 loss 0.703 val 0.6715
+    step 400/400 loss 0.702 val 0.6735
+   -> val 0.6735 ekush=0.6809 | 438 img/s, peak 4.2 GB, 1.3 min (model load 2 s, train 60 s, test+save 15 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7145.32it/s]
+== dinov2_s14+ft ekush k=5 seed=0 lr=3e-05 n=250 steps=400
+    step 80/400 loss 0.815 val 0.7215
+    step 160/400 loss 0.735 val 0.7515
+    step 240/400 loss 0.713 val 0.8235
+    step 320/400 loss 0.704 val 0.8310
+    step 400/400 loss 0.703 val 0.8335
+   -> val 0.8335 ekush=0.8428 | 376 img/s, peak 4.2 GB, 1.5 min (model load 3 s, train 70 s, test+save 15 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7346.35it/s]
+== dinov2_s14+ft ekush k=5 seed=1 lr=3e-05 n=250 steps=400
+    step 80/400 loss 0.865 val 0.6570
+    step 160/400 loss 0.739 val 0.7620
+    step 240/400 loss 0.721 val 0.7940
+    step 320/400 loss 0.704 val 0.8270
+    step 400/400 loss 0.703 val 0.8240
+   -> val 0.8270 ekush=0.8373 | 363 img/s, peak 4.2 GB, 1.6 min (model load 3 s, train 72 s, test+save 19 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 3135.07it/s]
+== dinov2_s14+ft ekush k=5 seed=2 lr=3e-05 n=250 steps=400
+    step 80/400 loss 0.806 val 0.6780
+    step 160/400 loss 0.738 val 0.7255
+    step 240/400 loss 0.710 val 0.8175
+    step 320/400 loss 0.704 val 0.8310
+    step 400/400 loss 0.703 val 0.8345
+   -> val 0.8345 ekush=0.8395 | 580 img/s, peak 4.2 GB, 1.2 min (model load 7 s, train 54 s, test+save 10 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6888.67it/s]
+== dinov2_s14+ft ekush k=10 seed=0 lr=3e-05 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.962 val 0.7210
+    step 160/400 loss 0.787 val 0.8320
+    step 240/400 loss 0.720 val 0.8860
+    step 320/400 loss 0.708 val 0.9070
+    step 400/400 loss 0.705 val 0.9075
+   -> val 0.9075 ekush=0.9052 | 1213 img/s, peak 4.2 GB, 0.5 min (model load 2 s, train 24 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7843.24it/s]
+== dinov2_s14+ft ekush k=10 seed=1 lr=3e-05 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.976 val 0.7885
+    step 160/400 loss 0.800 val 0.8465
+    step 240/400 loss 0.733 val 0.8865
+    step 320/400 loss 0.707 val 0.9135
+    step 400/400 loss 0.705 val 0.9130
+   -> val 0.9135 ekush=0.9079 | 1160 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 23 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7851.86it/s]
+== dinov2_s14+ft ekush k=10 seed=2 lr=3e-05 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.962 val 0.8365
+    step 160/400 loss 0.777 val 0.8495
+    step 240/400 loss 0.723 val 0.8725
+    step 320/400 loss 0.708 val 0.9025
+    step 400/400 loss 0.706 val 0.9040
+   -> val 0.9040 ekush=0.9076 | 1098 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 24 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7462.58it/s]
+== dinov2_s14+ft ekush k=20 seed=0 lr=3e-05 n=1000 steps=400
+    step 80/400 loss 1.160 val 0.8030
+    step 160/400 loss 0.797 val 0.8630
+    step 240/400 loss 0.742 val 0.9155
+    step 320/400 loss 0.715 val 0.9335
+    step 400/400 loss 0.709 val 0.9390
+   -> val 0.9390 ekush=0.9412 | 816 img/s, peak 4.2 GB, 0.6 min (model load 1 s, train 32 s, test+save 5 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7527.26it/s]
+== dinov2_s14+ft ekush k=20 seed=1 lr=3e-05 n=1000 steps=400
+    step 80/400 loss 1.116 val 0.7865
+    step 160/400 loss 0.791 val 0.8985
+    step 240/400 loss 0.760 val 0.9210
+    step 320/400 loss 0.718 val 0.9410
+    step 400/400 loss 0.711 val 0.9440
+   -> val 0.9440 ekush=0.9423 | 783 img/s, peak 4.2 GB, 0.7 min (model load 1 s, train 35 s, test+save 7 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7488.99it/s]
+== dinov2_s14+ft ekush k=20 seed=2 lr=3e-05 n=1000 steps=400
+    step 80/400 loss 1.051 val 0.8180
+    step 160/400 loss 0.763 val 0.8990
+    step 240/400 loss 0.759 val 0.9040
+    step 320/400 loss 0.713 val 0.9375
+    step 400/400 loss 0.708 val 0.9390
+   -> val 0.9390 ekush=0.9411 | 1175 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 23 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8070.01it/s]
+== dinov2_s14+ft ekush k=50 seed=0 lr=3e-05 n=2500 steps=400
+    step 80/400 loss 1.231 val 0.8200
+    step 160/400 loss 0.955 val 0.8920
+    step 240/400 loss 0.833 val 0.9385
+    step 320/400 loss 0.745 val 0.9510
+    step 400/400 loss 0.736 val 0.9570
+   -> val 0.9570 ekush=0.9575 | 1170 img/s, peak 4.2 GB, 0.5 min (model load 2 s, train 22 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7938.90it/s]
+== dinov2_s14+ft ekush k=50 seed=1 lr=3e-05 n=2500 steps=400
+    step 80/400 loss 1.476 val 0.7335
+    step 160/400 loss 1.052 val 0.8950
+    step 240/400 loss 0.803 val 0.9290
+    step 320/400 loss 0.744 val 0.9500
+    step 400/400 loss 0.726 val 0.9550
+   -> val 0.9550 ekush=0.9566 | 1189 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 23 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7896.28it/s]
+== dinov2_s14+ft ekush k=50 seed=2 lr=3e-05 n=2500 steps=400
+    step 80/400 loss 1.258 val 0.8015
+    step 160/400 loss 0.933 val 0.9190
+    step 240/400 loss 0.812 val 0.9380
+    step 320/400 loss 0.740 val 0.9555
+    step 400/400 loss 0.731 val 0.9595
+   -> val 0.9595 ekush=0.9586 | 1213 img/s, peak 4.2 GB, 0.5 min (model load 2 s, train 22 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7719.47it/s]
+== dinov2_s14+ft ekush k=100 seed=0 lr=3e-05 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.109 val 0.8370
+    step 160/400 loss 0.941 val 0.9195
+    step 240/400 loss 0.852 val 0.9310
+    step 320/400 loss 0.786 val 0.9540
+    step 400/400 loss 0.759 val 0.9555
+   -> val 0.9555 ekush=0.9622 | 1217 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 21 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7346.52it/s]
+== dinov2_s14+ft ekush k=100 seed=1 lr=3e-05 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.560 val 0.8145
+    step 160/400 loss 0.959 val 0.9270
+    step 240/400 loss 0.867 val 0.9395
+    step 320/400 loss 0.770 val 0.9510
+    step 400/400 loss 0.762 val 0.9595
+   -> val 0.9595 ekush=0.9604 | 1193 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 23 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8119.96it/s]
+== dinov2_s14+ft ekush k=100 seed=2 lr=3e-05 n=5000 steps=400
+    step 80/400 loss 1.425 val 0.8235
+    step 160/400 loss 0.921 val 0.9315
+    step 240/400 loss 0.943 val 0.9350
+    step 320/400 loss 0.830 val 0.9645
+    step 400/400 loss 0.762 val 0.9610
+   -> val 0.9645 ekush=0.9617 | 1178 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 23 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7571.13it/s]
+== dinov2_s14+ft ekush k=200 seed=0 lr=3e-05 n=10000 steps=785
+    step 157/785 loss 0.994 val 0.8975
+    step 314/785 loss 0.937 val 0.9415
+    step 471/785 loss 0.848 val 0.9405
+    step 628/785 loss 0.774 val 0.9640
+    step 785/785 loss 0.730 val 0.9720
+   -> val 0.9720 ekush=0.9704 | 1140 img/s, peak 4.2 GB, 0.9 min (model load 1 s, train 46 s, test+save 5 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8831.78it/s]
+== dinov2_s14+ft ekush k=200 seed=1 lr=3e-05 n=10000 steps=785
+    step 157/785 loss 0.938 val 0.9100
+    step 314/785 loss 0.927 val 0.9325
+    step 471/785 loss 0.785 val 0.9450
+    step 628/785 loss 0.746 val 0.9665
+    step 785/785 loss 0.777 val 0.9690
+   -> val 0.9690 ekush=0.9703 | 520 img/s, peak 4.2 GB, 1.9 min (model load 1 s, train 97 s, test+save 17 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7498.78it/s]
+== dinov2_s14+ft ekush k=200 seed=2 lr=3e-05 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.115 val 0.8775
+    step 314/785 loss 1.004 val 0.9265
+    step 471/785 loss 0.829 val 0.9560
+    step 628/785 loss 0.793 val 0.9650
+    step 785/785 loss 0.747 val 0.9710
+   -> val 0.9710 ekush=0.9717 | 1263 img/s, peak 4.2 GB, 0.8 min (model load 4 s, train 42 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7796.75it/s]
+== dinov2_s14+ft ekush k=500 seed=0 lr=3e-05 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 0.912 val 0.9420
+    step 782/1955 loss 0.953 val 0.9460
+    step 1173/1955 loss 0.795 val 0.9560
+    step 1564/1955 loss 0.727 val 0.9760
+    step 1955/1955 loss 0.817 val 0.9775
+   -> val 0.9775 ekush=0.9754 | 1212 img/s, peak 4.2 GB, 1.8 min (model load 1 s, train 105 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 2653.96it/s]
+== dinov2_s14+ft ekush k=500 seed=1 lr=3e-05 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 0.945 val 0.9315
+    step 782/1955 loss 0.992 val 0.9460
+    step 1173/1955 loss 0.754 val 0.9655
+    step 1564/1955 loss 0.774 val 0.9745
+    step 1955/1955 loss 0.707 val 0.9760
+   -> val 0.9760 ekush=0.9761 | 1245 img/s, peak 4.2 GB, 1.8 min (model load 4 s, train 101 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6659.85it/s]
+== dinov2_s14+ft ekush k=500 seed=2 lr=3e-05 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 0.930 val 0.9180
+    step 782/1955 loss 0.877 val 0.9255
+    step 1173/1955 loss 0.893 val 0.9705
+    step 1564/1955 loss 0.738 val 0.9765
+    step 1955/1955 loss 0.707 val 0.9760
+   -> val 0.9765 ekush=0.9739 | 907 img/s, peak 4.2 GB, 2.4 min (model load 1 s, train 139 s, test+save 6 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:42,  5.23it/s]Loading weights:   6%|▋         | 14/223 [00:00<00:03, 52.46it/s]Loading weights:  13%|█▎        | 30/223 [00:00<00:02, 87.84it/s]Loading weights:  18%|█▊        | 41/223 [00:00<00:01, 91.38it/s]Loading weights:  29%|██▊       | 64/223 [00:00<00:01, 124.13it/s]Loading weights:  44%|████▍     | 99/223 [00:00<00:00, 179.56it/s]Loading weights:  57%|█████▋    | 126/223 [00:00<00:00, 203.59it/s]Loading weights:  66%|██████▋   | 148/223 [00:01<00:00, 178.93it/s]Loading weights:  80%|████████  | 179/223 [00:01<00:00, 211.91it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 179.74it/s]
+== dinov2_s14+ft ekush k=full seed=0 lr=3e-05 n=107476 steps=2500
+    step 500/2500 loss 0.933 val 0.9515
+    step 1000/2500 loss 0.806 val 0.9560
+    step 1500/2500 loss 0.781 val 0.9610
+    step 2000/2500 loss 0.845 val 0.9780
+    step 2500/2500 loss 0.804 val 0.9775
+Traceback (most recent call last):
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/scripts/run_finetune.py", line 174, in <module>
+    main()
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/scripts/run_finetune.py", line 147, in main
+    p = predict(model, X[eds][torch.from_numpy(te).to(dev)]).cpu().numpy()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py", line 106, in predict
+    out.append(model(to01(X[i:i + bs])).argmax(1))
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py", line 79, in forward
+    f = self.backbone.features(self.backbone.prepare_float(x01))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/backbones.py", line 118, in features
+    out = self.net(pixel_values=x)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/.venv/lib/python3.12/site-packages/transformers/models/dinov2/modeling_dinov2.py", line 414, in forward
