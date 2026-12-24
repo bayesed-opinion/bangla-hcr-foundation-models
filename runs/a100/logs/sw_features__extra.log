@@ -1,1 +1,111 @@
 GPU memory capped at 4 GB of 85 GB
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  amp check resnet50_in1k/gap: min cos 1.00000
+  resnet50_in1k banglalekha inv0: 25600/98950  1546 img/s  eta 1 min
+  resnet50_in1k banglalekha inv0: 51200/98950  1585 img/s  eta 1 min
+  resnet50_in1k banglalekha inv0: 76800/98950  1556 img/s  eta 0 min
+done resnet50_in1k banglalekha inv0: 98950 imgs in 1.4 min (1168 img/s) -> features_sw/full_inv0/resnet50_in1k/banglalekha.npz
+  resnet50_in1k ekush inv0: 25600/154824  2357 img/s  eta 1 min
+  resnet50_in1k ekush inv0: 51200/154824  2757 img/s  eta 1 min
+  resnet50_in1k ekush inv0: 76800/154824  2663 img/s  eta 0 min
+  resnet50_in1k ekush inv0: 102400/154824  2281 img/s  eta 0 min
+  resnet50_in1k ekush inv0: 128000/154824  2144 img/s  eta 0 min
+  resnet50_in1k ekush inv0: 153600/154824  1958 img/s  eta 0 min
+done resnet50_in1k ekush inv0: 154824 imgs in 1.7 min (1498 img/s) -> features_sw/full_inv0/resnet50_in1k/ekush.npz
+  resnet50_in1k aibangla inv0: 25600/80403  1492 img/s  eta 1 min
+  resnet50_in1k aibangla inv0: 51200/80403  1596 img/s  eta 0 min
+  resnet50_in1k aibangla inv0: 76800/80403  1640 img/s  eta 0 min
+done resnet50_in1k aibangla inv0: 80403 imgs in 1.2 min (1142 img/s) -> features_sw/full_inv0/resnet50_in1k/aibangla.npz
+  amp check vitb16_in21k/cls: min cos 1.00000
+  amp check vitb16_in21k/mean: min cos 0.99999
+  vitb16_in21k banglalekha inv0: 25600/98950  1250 img/s  eta 1 min
+  vitb16_in21k banglalekha inv0: 51200/98950  1236 img/s  eta 1 min
+  vitb16_in21k banglalekha inv0: 76800/98950  1220 img/s  eta 0 min
+done vitb16_in21k banglalekha inv0: 98950 imgs in 1.4 min (1141 img/s) -> features_sw/full_inv0/vitb16_in21k/banglalekha.npz
+  vitb16_in21k ekush inv0: 25600/154824  1842 img/s  eta 1 min
+  vitb16_in21k ekush inv0: 51200/154824  1754 img/s  eta 1 min
+  vitb16_in21k ekush inv0: 76800/154824  1623 img/s  eta 1 min
+  vitb16_in21k ekush inv0: 102400/154824  1503 img/s  eta 1 min
+  vitb16_in21k ekush inv0: 128000/154824  1438 img/s  eta 0 min
+  vitb16_in21k ekush inv0: 153600/154824  1420 img/s  eta 0 min
+done vitb16_in21k ekush inv0: 154824 imgs in 1.9 min (1363 img/s) -> features_sw/full_inv0/vitb16_in21k/ekush.npz
+  vitb16_in21k aibangla inv0: 25600/80403  1217 img/s  eta 1 min
+  vitb16_in21k aibangla inv0: 51200/80403  1220 img/s  eta 0 min
+  vitb16_in21k aibangla inv0: 76800/80403  1274 img/s  eta 0 min
+done vitb16_in21k aibangla inv0: 80403 imgs in 1.1 min (1225 img/s) -> features_sw/full_inv0/vitb16_in21k/aibangla.npz
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  25%|██▌       | 56/223 [00:00<00:00, 467.90it/s]Loading weights:  46%|████▌     | 103/223 [00:00<00:00, 274.73it/s]Loading weights:  61%|██████    | 135/223 [00:00<00:00, 243.18it/s]Loading weights:  73%|███████▎  | 162/223 [00:00<00:00, 249.29it/s]Loading weights:  85%|████████▌ | 190/223 [00:00<00:00, 256.70it/s]Loading weights:  98%|█████████▊| 219/223 [00:00<00:00, 257.10it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 269.99it/s]
+  amp check dinov2_s14/cls: min cos 1.00000
+  amp check dinov2_s14/mean: min cos 1.00000
+  dinov2_s14 banglalekha inv0: 25600/98950  1939 img/s  eta 1 min
+  dinov2_s14 banglalekha inv0: 51200/98950  1959 img/s  eta 0 min
+  dinov2_s14 banglalekha inv0: 76800/98950  1933 img/s  eta 0 min
+done dinov2_s14 banglalekha inv0: 98950 imgs in 0.9 min (1747 img/s) -> features_sw/full_inv0/dinov2_s14/banglalekha.npz
+  dinov2_s14 ekush inv0: 25600/154824  1757 img/s  eta 1 min
+  dinov2_s14 ekush inv0: 51200/154824  1809 img/s  eta 1 min
+  dinov2_s14 ekush inv0: 76800/154824  1741 img/s  eta 1 min
+  dinov2_s14 ekush inv0: 102400/154824  1761 img/s  eta 0 min
+  dinov2_s14 ekush inv0: 128000/154824  1755 img/s  eta 0 min
+  dinov2_s14 ekush inv0: 153600/154824  1735 img/s  eta 0 min
+done dinov2_s14 ekush inv0: 154824 imgs in 1.6 min (1647 img/s) -> features_sw/full_inv0/dinov2_s14/ekush.npz
+  dinov2_s14 aibangla inv0: 25600/80403  2001 img/s  eta 0 min
+  dinov2_s14 aibangla inv0: 51200/80403  1834 img/s  eta 0 min
+  dinov2_s14 aibangla inv0: 76800/80403  1842 img/s  eta 0 min
+done dinov2_s14 aibangla inv0: 80403 imgs in 0.7 min (1817 img/s) -> features_sw/full_inv0/dinov2_s14/aibangla.npz
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/223 [00:00<00:04, 48.50it/s]Loading weights:  13%|█▎        | 29/223 [00:00<00:01, 132.14it/s]Loading weights:  20%|██        | 45/223 [00:00<00:01, 142.01it/s]Loading weights:  26%|██▋       | 59/223 [00:00<00:01, 128.89it/s]Loading weights:  38%|███▊      | 84/223 [00:00<00:00, 155.37it/s]Loading weights:  47%|████▋     | 104/223 [00:00<00:00, 165.78it/s]Loading weights:  62%|██████▏   | 139/223 [00:00<00:00, 204.83it/s]Loading weights:  74%|███████▎  | 164/223 [00:00<00:00, 212.47it/s]Loading weights:  92%|█████████▏| 205/223 [00:01<00:00, 255.99it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 206.35it/s]
+  amp check dinov2_b14/cls: min cos 0.99999
+  amp check dinov2_b14/mean: min cos 0.99999
+  dinov2_b14 banglalekha inv0: 25600/98950  803 img/s  eta 2 min
+  dinov2_b14 banglalekha inv0: 51200/98950  784 img/s  eta 1 min
+  dinov2_b14 banglalekha inv0: 76800/98950  770 img/s  eta 0 min
+done dinov2_b14 banglalekha inv0: 98950 imgs in 2.2 min (746 img/s) -> features_sw/full_inv0/dinov2_b14/banglalekha.npz
+  dinov2_b14 ekush inv0: 25600/154824  833 img/s  eta 3 min
+  dinov2_b14 ekush inv0: 51200/154824  1137 img/s  eta 2 min
+  dinov2_b14 ekush inv0: 76800/154824  1087 img/s  eta 1 min
+  dinov2_b14 ekush inv0: 102400/154824  932 img/s  eta 1 min
+  dinov2_b14 ekush inv0: 128000/154824  869 img/s  eta 1 min
+  dinov2_b14 ekush inv0: 153600/154824  827 img/s  eta 0 min
+done dinov2_b14 ekush inv0: 154824 imgs in 3.2 min (815 img/s) -> features_sw/full_inv0/dinov2_b14/ekush.npz
+  dinov2_b14 aibangla inv0: 25600/80403  642 img/s  eta 1 min
+  dinov2_b14 aibangla inv0: 51200/80403  663 img/s  eta 1 min
+  dinov2_b14 aibangla inv0: 76800/80403  662 img/s  eta 0 min
+done dinov2_b14 aibangla inv0: 80403 imgs in 2.0 min (654 img/s) -> features_sw/full_inv0/dinov2_b14/aibangla.npz
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 31844.13it/s]
+[transformers] [1mCLIPVisionModel LOAD REPORT[0m from: openai/clip-vit-base-patch16
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+visual_projection.weight                                     | UNEXPECTED |  | 
+text_projection.weight                                       | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  amp check clip_b16/cls: min cos 1.00000
+  amp check clip_b16/mean: min cos 1.00000
+  clip_b16 banglalekha inv0: 25600/98950  884 img/s  eta 1 min
+  clip_b16 banglalekha inv0: 51200/98950  807 img/s  eta 1 min
+  clip_b16 banglalekha inv0: 76800/98950  768 img/s  eta 0 min
+done clip_b16 banglalekha inv0: 98950 imgs in 2.2 min (767 img/s) -> features_sw/full_inv0/clip_b16/banglalekha.npz
+  clip_b16 ekush inv0: 25600/154824  829 img/s  eta 3 min
+  clip_b16 ekush inv0: 51200/154824  921 img/s  eta 2 min
+  clip_b16 ekush inv0: 76800/154824  1024 img/s  eta 1 min
+  clip_b16 ekush inv0: 102400/154824  1085 img/s  eta 1 min

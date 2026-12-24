@@ -1,1 +1,10 @@
 GPU memory capped at 3 GB of 85 GB
+banglalekha k=full seed=0: val 0.9301  test banglalekha=0.9473 ekush=0.9534 aibangla=0.8078  16230 steps  186s
+banglalekha k=full seed=1: val 0.9338  test banglalekha=0.9460 ekush=0.9532 aibangla=0.8052  16230 steps  137s
+banglalekha k=full seed=2: val 0.9319  test banglalekha=0.9482 ekush=0.9546 aibangla=0.8049  16230 steps  117s
+ekush k=full seed=0: val 0.9697  test banglalekha=0.9319 ekush=0.9683 aibangla=0.7991  25200 steps  207s
+ekush k=full seed=1: val 0.9701  test banglalekha=0.9348 ekush=0.9688 aibangla=0.8041  25200 steps  186s
+ekush k=full seed=2: val 0.9700  test banglalekha=0.9324 ekush=0.9686 aibangla=0.7975  25200 steps  210s
+aibangla k=full seed=0: val 0.9045  test banglalekha=0.9201 ekush=0.9323 aibangla=0.9040  13110 steps  153s
+aibangla k=full seed=1: val 0.9041  test banglalekha=0.9226 ekush=0.9334 aibangla=0.9038  13110 steps  128s
+aibangla k=full seed=2: val 0.9080  test banglalekha=0.9210 ekush=0.9305 aibangla=0.9086  13110 steps  133s

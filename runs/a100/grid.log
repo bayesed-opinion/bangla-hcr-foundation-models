@@ -71,3 +71,4 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [ 0.84 h] done: dinov2_s14+ft ekush  (24/39 grid tasks done)
 [ 0.84 h] start sw_cnn extra cap 3 GB (project in use 4.0/10 GB, GPU free 66 GB)
 [ 0.84 h] start sw_features extra cap 4 GB (project in use 9.0/10 GB, GPU free 66 GB)
+[ 1.28 h] done: sw_cnn extra  (24/39 grid tasks done)

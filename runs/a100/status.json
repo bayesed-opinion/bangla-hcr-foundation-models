@@ -1,11 +1,10 @@
 {
- "hours": 0.86,
- "done": 24,
+ "hours": 1.29,
+ "done": 25,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 9.0,
+ "in_use_gb": 5.0,
  "running": [
-  "sw_cnn extra",
   "sw_features extra"
  ],
  "failed": [],
