@@ -1,11 +1,11 @@
 {
- "hours": 2.81,
- "done": 28,
+ "hours": 3.71,
+ "done": 29,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 6.1,
+ "in_use_gb": 6.2,
  "running": [
-  "resnet50_in1k+ft ekush"
+  "dinov2_b14+ft aibangla"
  ],
  "failed": [],
  "stop": false
