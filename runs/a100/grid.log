@@ -88,3 +88,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [ 9.58 h] start clip_b16+ft aibangla cap 5.1 GB (grad. checkpointing) (project in use 6.1/10 GB, GPU free 77 GB)
 [10.92 h] done: clip_b16+ft aibangla  (30/39 grid tasks done)
 [10.92 h] start clip_b16+lora aibangla cap 8.1 GB (project in use 9.1/10 GB, GPU free 77 GB)
+[11.73 h] done: clip_b16+lora aibangla  (31/39 grid tasks done)
+[11.73 h] start siglip_b16+lora aibangla cap 7.0 GB (project in use 8.0/10 GB, GPU free 77 GB)
