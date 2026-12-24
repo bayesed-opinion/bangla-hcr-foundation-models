@@ -80,3 +80,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [ 2.80 h] start resnet50_in1k+ft ekush cap 5.1 GB (project in use 6.1/10 GB, GPU free 15 GB)
 [ 3.70 h] done: resnet50_in1k+ft ekush  (26/39 grid tasks done)
 [ 3.70 h] start dinov2_b14+ft aibangla cap 5.2 GB (grad. checkpointing) (project in use 6.2/10 GB, GPU free 30 GB)
+[ 5.94 h] done: dinov2_b14+ft aibangla  (27/39 grid tasks done)
+[ 5.94 h] start dinov2_b14+lora aibangla cap 8.5 GB (project in use 9.5/10 GB, GPU free 38 GB)
