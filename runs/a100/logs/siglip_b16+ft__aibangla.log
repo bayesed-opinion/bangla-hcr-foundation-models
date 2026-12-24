@@ -1,0 +1,1158 @@
+GPU memory capped at 8.9 GB of 85 GB
+startup: data on GPU after 6 s
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   3%|▎         | 7/208 [00:00<00:02, 68.68it/s]Loading weights:  17%|█▋        | 35/208 [00:00<00:01, 101.09it/s]Loading weights:  26%|██▌       | 54/208 [00:00<00:01, 117.20it/s]Loading weights:  36%|███▌      | 75/208 [00:00<00:00, 134.75it/s]Loading weights:  44%|████▍     | 92/208 [00:00<00:00, 139.51it/s]Loading weights:  58%|█████▊    | 120/208 [00:00<00:00, 178.26it/s]Loading weights:  70%|███████   | 146/208 [00:00<00:00, 200.52it/s]Loading weights:  82%|████████▏ | 170/208 [00:01<00:00, 206.40it/s]Loading weights:  92%|█████████▏| 192/208 [00:01<00:00, 161.47it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 166.11it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=1 seed=0 lr=0.0001 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.706 val 0.2855
+    step 160/400 loss 0.703 val 0.3145
+    step 240/400 loss 0.702 val 0.3175
+    step 320/400 loss 0.702 val 0.3205
+    step 400/400 loss 0.702 val 0.3185
+   -> val 0.3205 aibangla=0.3117 | 676 img/s, peak 5.8 GB, 2.7 min (model load 80 s, train 73 s, test+save 6 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   5%|▌         | 11/208 [00:00<00:01, 108.59it/s]Loading weights:  16%|█▌        | 33/208 [00:00<00:01, 173.76it/s]Loading weights:  31%|███▏      | 65/208 [00:00<00:00, 235.05it/s]Loading weights:  50%|████▉     | 103/208 [00:00<00:00, 259.50it/s]Loading weights:  68%|██████▊   | 141/208 [00:00<00:00, 284.24it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 318.92it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=1 seed=1 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.706 val 0.3025
+    step 160/400 loss 0.702 val 0.2990
+    step 240/400 loss 0.702 val 0.3055
+    step 320/400 loss 0.702 val 0.3060
+    step 400/400 loss 0.702 val 0.3060
+   -> val 0.3060 aibangla=0.3153 | 560 img/s, peak 5.8 GB, 1.1 min (model load 7 s, train 51 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   8%|▊         | 16/208 [00:00<00:01, 151.15it/s]Loading weights:  15%|█▌        | 32/208 [00:00<00:01, 113.13it/s]Loading weights:  36%|███▌      | 75/208 [00:00<00:00, 226.38it/s]Loading weights:  56%|█████▋    | 117/208 [00:00<00:00, 271.02it/s]Loading weights:  82%|████████▏ | 170/208 [00:00<00:00, 340.82it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 293.25it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=1 seed=2 lr=0.0001 n=50 steps=400
+    step 80/400 loss 0.711 val 0.2550
+    step 160/400 loss 0.703 val 0.2795
+    step 240/400 loss 0.702 val 0.2780
+    step 320/400 loss 0.702 val 0.2760
+    step 400/400 loss 0.702 val 0.2760
+   -> val 0.2795 aibangla=0.2869 | 592 img/s, peak 5.8 GB, 1.1 min (model load 9 s, train 46 s, test+save 10 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   5%|▌         | 11/208 [00:00<00:02, 95.70it/s]Loading weights:  10%|█         | 21/208 [00:00<00:03, 56.14it/s]Loading weights:  16%|█▋        | 34/208 [00:00<00:02, 70.27it/s]Loading weights:  29%|██▉       | 61/208 [00:00<00:01, 125.62it/s]Loading weights:  37%|███▋      | 76/208 [00:00<00:01, 107.40it/s]Loading weights:  44%|████▍     | 92/208 [00:00<00:01, 93.62it/s] Loading weights:  56%|█████▋    | 117/208 [00:01<00:00, 124.47it/s]Loading weights:  63%|██████▎   | 132/208 [00:01<00:00, 112.65it/s]Loading weights:  74%|███████▎  | 153/208 [00:01<00:00, 133.55it/s]Loading weights:  81%|████████▏ | 169/208 [00:01<00:00, 117.47it/s]Loading weights:  88%|████████▊ | 183/208 [00:01<00:00, 120.52it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 121.98it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=2 seed=0 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.851 val 0.3605
+    step 160/400 loss 0.706 val 0.4135
+    step 240/400 loss 0.703 val 0.4590
+    step 320/400 loss 0.702 val 0.4630
+    step 400/400 loss 0.702 val 0.4630
+   -> val 0.4630 aibangla=0.4776 | 781 img/s, peak 6.9 GB, 1.5 min (model load 11 s, train 72 s, test+save 7 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   1%|▏         | 3/208 [00:00<00:10, 18.78it/s]Loading weights:  11%|█         | 22/208 [00:00<00:02, 89.30it/s]Loading weights:  15%|█▌        | 32/208 [00:00<00:01, 88.83it/s]Loading weights:  20%|██        | 42/208 [00:00<00:02, 71.67it/s]Loading weights:  25%|██▌       | 53/208 [00:00<00:01, 79.15it/s]Loading weights:  39%|███▉      | 81/208 [00:00<00:00, 128.08it/s]Loading weights:  59%|█████▊    | 122/208 [00:01<00:00, 157.33it/s]Loading weights:  67%|██████▋   | 140/208 [00:01<00:00, 131.12it/s]Loading weights:  77%|███████▋  | 160/208 [00:01<00:00, 128.54it/s]Loading weights:  92%|█████████▏| 192/208 [00:01<00:00, 160.47it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 136.30it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=2 seed=1 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.767 val 0.3655
+    step 160/400 loss 0.714 val 0.3915
+    step 240/400 loss 0.703 val 0.4320
+    step 320/400 loss 0.702 val 0.4345
+    step 400/400 loss 0.702 val 0.4345
+   -> val 0.4345 aibangla=0.4577 | 184 img/s, peak 6.9 GB, 3.1 min (model load 11 s, train 171 s, test+save 6 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/208 [00:00<00:02, 70.49it/s]Loading weights:  20%|██        | 42/208 [00:00<00:01, 164.08it/s]Loading weights:  30%|██▉       | 62/208 [00:00<00:00, 167.29it/s]Loading weights:  38%|███▊      | 80/208 [00:00<00:00, 157.70it/s]Loading weights:  52%|█████▏    | 108/208 [00:00<00:00, 187.73it/s]Loading weights:  62%|██████▏   | 128/208 [00:00<00:00, 184.24it/s]Loading weights:  75%|███████▍  | 155/208 [00:00<00:00, 206.95it/s]Loading weights:  85%|████████▌ | 177/208 [00:01<00:00, 179.97it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 189.22it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=2 seed=2 lr=0.0001 n=100 steps=400
+    step 80/400 loss 0.748 val 0.3630
+    step 160/400 loss 0.706 val 0.4450
+    step 240/400 loss 0.703 val 0.4495
+    step 320/400 loss 0.702 val 0.4530
+    step 400/400 loss 0.702 val 0.4530
+   -> val 0.4530 aibangla=0.4501 | 776 img/s, peak 6.9 GB, 0.8 min (model load 10 s, train 35 s, test+save 4 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:  75%|███████▌  | 156/208 [00:00<00:00, 1552.63it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 1935.71it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=5 seed=0 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.820 val 0.5870
+    step 160/400 loss 0.731 val 0.6190
+    step 240/400 loss 0.704 val 0.6755
+    step 320/400 loss 0.703 val 0.6815
+    step 400/400 loss 0.703 val 0.6820
+   -> val 0.6820 aibangla=0.6763 | 279 img/s, peak 6.9 GB, 2.2 min (model load 10 s, train 112 s, test+save 10 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   5%|▍         | 10/208 [00:00<00:03, 58.32it/s]Loading weights:  13%|█▎        | 28/208 [00:00<00:02, 76.26it/s]Loading weights:  17%|█▋        | 36/208 [00:00<00:02, 66.31it/s]Loading weights:  33%|███▎      | 68/208 [00:00<00:01, 132.80it/s]Loading weights:  40%|████      | 84/208 [00:00<00:01, 115.20it/s]Loading weights:  55%|█████▌    | 115/208 [00:00<00:00, 160.10it/s]Loading weights:  67%|██████▋   | 140/208 [00:01<00:00, 158.71it/s]Loading weights:  76%|███████▌  | 158/208 [00:01<00:00, 158.09it/s]Loading weights:  86%|████████▌ | 179/208 [00:01<00:00, 163.35it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 148.16it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=5 seed=1 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.782 val 0.6135
+    step 160/400 loss 0.738 val 0.6530
+    step 240/400 loss 0.704 val 0.6880
+    step 320/400 loss 0.703 val 0.6850
+    step 400/400 loss 0.703 val 0.6860
+   -> val 0.6880 aibangla=0.6973 | 140 img/s, peak 6.9 GB, 4.0 min (model load 20 s, train 214 s, test+save 6 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   4%|▍         | 9/208 [00:00<00:02, 72.84it/s]Loading weights:  13%|█▎        | 28/208 [00:00<00:01, 107.42it/s]Loading weights:  21%|██        | 44/208 [00:00<00:01, 121.66it/s]Loading weights:  30%|██▉       | 62/208 [00:00<00:01, 140.47it/s]Loading weights:  37%|███▋      | 77/208 [00:00<00:00, 136.31it/s]Loading weights:  50%|█████     | 104/208 [00:00<00:00, 166.88it/s]Loading weights:  59%|█████▊    | 122/208 [00:00<00:00, 170.02it/s]Loading weights:  73%|███████▎  | 151/208 [00:00<00:00, 190.92it/s]Loading weights:  82%|████████▏ | 170/208 [00:01<00:00, 165.27it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 181.69it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=5 seed=2 lr=0.0001 n=250 steps=400
+    step 80/400 loss 0.813 val 0.5925
+    step 160/400 loss 0.761 val 0.6065
+    step 240/400 loss 0.705 val 0.6460
+    step 320/400 loss 0.703 val 0.6670
+    step 400/400 loss 0.703 val 0.6655
+   -> val 0.6670 aibangla=0.6663 | 438 img/s, peak 6.9 GB, 1.4 min (model load 8 s, train 60 s, test+save 18 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   0%|          | 1/208 [00:01<06:09,  1.79s/it]Loading weights:   1%|          | 2/208 [00:02<03:06,  1.10it/s]Loading weights:  16%|█▌        | 33/208 [00:02<00:06, 27.30it/s]Loading weights:  23%|██▎       | 48/208 [00:02<00:03, 40.07it/s]Loading weights:  30%|██▉       | 62/208 [00:02<00:02, 50.88it/s]Loading weights:  42%|████▏     | 88/208 [00:02<00:01, 82.42it/s]Loading weights:  65%|██████▌   | 136/208 [00:02<00:00, 149.00it/s]Loading weights:  77%|███████▋  | 161/208 [00:02<00:00, 168.01it/s]Loading weights:  89%|████████▉ | 186/208 [00:02<00:00, 178.14it/s]Loading weights: 100%|██████████| 208/208 [00:02<00:00, 71.45it/s] 
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=10 seed=0 lr=0.0001 n=500 steps=400
+    step 80/400 loss 0.876 val 0.6385
+    step 160/400 loss 0.760 val 0.7175
+    step 240/400 loss 0.772 val 0.7665
+    step 320/400 loss 0.706 val 0.7960
+    step 400/400 loss 0.705 val 0.7980
+   -> val 0.7980 aibangla=0.7948 | 702 img/s, peak 6.9 GB, 1.4 min (model load 21 s, train 57 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 5958.06it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=10 seed=1 lr=0.0001 n=500 steps=400
+    step 80/400 loss 0.986 val 0.5970
+    step 160/400 loss 0.773 val 0.6740
+    step 240/400 loss 0.717 val 0.7215
+    step 320/400 loss 0.704 val 0.7490
+    step 400/400 loss 0.704 val 0.7530
+   -> val 0.7530 aibangla=0.7538 | 126 img/s, peak 6.9 GB, 3.5 min (model load 7 s, train 197 s, test+save 6 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   9%|▊         | 18/208 [00:00<00:01, 105.71it/s]Loading weights:  15%|█▍        | 31/208 [00:00<00:01, 116.12it/s]Loading weights:  27%|██▋       | 57/208 [00:00<00:01, 145.67it/s]Loading weights:  36%|███▌      | 74/208 [00:00<00:00, 143.23it/s]Loading weights:  51%|█████▏    | 107/208 [00:00<00:00, 179.54it/s]Loading weights:  63%|██████▎   | 132/208 [00:00<00:00, 196.18it/s]Loading weights:  77%|███████▋  | 160/208 [00:00<00:00, 194.48it/s]Loading weights:  87%|████████▋ | 180/208 [00:01<00:00, 81.06it/s] Loading weights:  94%|█████████▍| 195/208 [00:01<00:00, 82.96it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 117.36it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=10 seed=2 lr=0.0001 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.963 val 0.6670
+    step 160/400 loss 0.771 val 0.7135
+    step 240/400 loss 0.725 val 0.7580
+    step 320/400 loss 0.706 val 0.7825
+    step 400/400 loss 0.704 val 0.7910
+   -> val 0.7910 aibangla=0.7785 | 439 img/s, peak 6.9 GB, 3.6 min (model load 28 s, train 179 s, test+save 6 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   7%|▋         | 15/208 [00:00<00:01, 131.42it/s]Loading weights:  14%|█▍        | 29/208 [00:00<00:01, 95.83it/s] Loading weights:  22%|██▏       | 46/208 [00:00<00:01, 114.53it/s]Loading weights:  28%|██▊       | 58/208 [00:00<00:01, 102.23it/s]Loading weights:  36%|███▌      | 75/208 [00:00<00:01, 112.70it/s]Loading weights:  49%|████▊     | 101/208 [00:00<00:00, 126.21it/s]Loading weights:  63%|██████▎   | 131/208 [00:00<00:00, 162.54it/s]Loading weights:  73%|███████▎  | 151/208 [00:01<00:00, 155.56it/s]Loading weights:  81%|████████  | 168/208 [00:01<00:00, 126.83it/s]Loading weights:  89%|████████▉ | 186/208 [00:01<00:00, 136.96it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 144.12it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=20 seed=0 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 1.180 val 0.7345
+    step 160/400 loss 0.789 val 0.7810
+    step 240/400 loss 0.727 val 0.8060
+    step 320/400 loss 0.712 val 0.8440
+    step 400/400 loss 0.706 val 0.8445
+   -> val 0.8445 aibangla=0.8426 | 392 img/s, peak 6.9 GB, 1.5 min (model load 12 s, train 75 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   7%|▋         | 14/208 [00:00<00:01, 108.52it/s]Loading weights:  14%|█▍        | 30/208 [00:00<00:01, 114.90it/s]Loading weights:  27%|██▋       | 57/208 [00:00<00:00, 166.82it/s]Loading weights:  36%|███▌      | 75/208 [00:00<00:00, 171.15it/s]Loading weights:  50%|█████     | 104/208 [00:00<00:00, 205.68it/s]Loading weights:  69%|██████▉   | 143/208 [00:00<00:00, 259.69it/s]Loading weights:  82%|████████▏ | 170/208 [00:00<00:00, 253.74it/s]Loading weights:  94%|█████████▍| 196/208 [00:00<00:00, 233.51it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 221.11it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=20 seed=1 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 1.179 val 0.7125
+    step 160/400 loss 0.802 val 0.7475
+    step 240/400 loss 0.763 val 0.7950
+    step 320/400 loss 0.710 val 0.8395
+    step 400/400 loss 0.707 val 0.8395
+   -> val 0.8395 aibangla=0.8287 | 145 img/s, peak 6.9 GB, 3.3 min (model load 10 s, train 178 s, test+save 9 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   7%|▋         | 15/208 [00:00<00:01, 131.42it/s]Loading weights:  14%|█▍        | 29/208 [00:00<00:01, 127.18it/s]Loading weights:  22%|██▏       | 46/208 [00:00<00:01, 136.11it/s]Loading weights:  29%|██▉       | 60/208 [00:00<00:01, 131.90it/s]Loading weights:  36%|███▌      | 75/208 [00:00<00:01, 111.19it/s]Loading weights:  47%|████▋     | 98/208 [00:00<00:00, 143.70it/s]Loading weights:  55%|█████▌    | 115/208 [00:00<00:00, 148.69it/s]Loading weights:  63%|██████▎   | 132/208 [00:00<00:00, 151.33it/s]Loading weights:  71%|███████   | 148/208 [00:01<00:00, 149.78it/s]Loading weights:  81%|████████▏ | 169/208 [00:01<00:00, 159.85it/s]Loading weights:  89%|████████▉ | 186/208 [00:01<00:00, 142.26it/s]Loading weights:  97%|█████████▋| 201/208 [00:02<00:00, 47.34it/s] Loading weights: 100%|██████████| 208/208 [00:02<00:00, 90.97it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=20 seed=2 lr=0.0001 n=1000 steps=400
+    step 80/400 loss 1.160 val 0.7340
+    step 160/400 loss 0.803 val 0.7780
+    step 240/400 loss 0.757 val 0.7970
+    step 320/400 loss 0.709 val 0.8260
+    step 400/400 loss 0.707 val 0.8335
+   -> val 0.8335 aibangla=0.8411 | 273 img/s, peak 6.9 GB, 2.0 min (model load 14 s, train 98 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   6%|▋         | 13/208 [00:00<00:01, 106.08it/s]Loading weights:  14%|█▍        | 29/208 [00:00<00:01, 126.24it/s]Loading weights:  21%|██        | 44/208 [00:00<00:01, 116.87it/s]Loading weights:  32%|███▏      | 67/208 [00:00<00:01, 127.43it/s]Loading weights:  50%|████▉     | 103/208 [00:00<00:00, 173.61it/s]Loading weights:  68%|██████▊   | 141/208 [00:00<00:00, 223.92it/s]Loading weights:  79%|███████▉  | 165/208 [00:00<00:00, 221.79it/s]Loading weights:  90%|█████████ | 188/208 [00:01<00:00, 196.04it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 191.18it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=50 seed=0 lr=0.0001 n=2500 steps=400
+    step 80/400 loss 1.271 val 0.7790
+    step 160/400 loss 0.996 val 0.8150
+    step 240/400 loss 0.884 val 0.8635
+    step 320/400 loss 0.741 val 0.8690
+    step 400/400 loss 0.716 val 0.8755
+   -> val 0.8755 aibangla=0.8807 | 275 img/s, peak 6.9 GB, 1.9 min (model load 13 s, train 96 s, test+save 6 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   8%|▊         | 16/208 [00:00<00:01, 159.69it/s]Loading weights:  15%|█▌        | 32/208 [00:00<00:01, 124.27it/s]Loading weights:  22%|██▏       | 45/208 [00:00<00:01, 86.24it/s] Loading weights:  26%|██▋       | 55/208 [00:00<00:02, 62.97it/s]Loading weights:  32%|███▏      | 67/208 [00:00<00:01, 73.47it/s]Loading weights:  41%|████▏     | 86/208 [00:00<00:01, 91.71it/s]Loading weights:  50%|████▉     | 103/208 [00:01<00:01, 78.70it/s]Loading weights:  67%|██████▋   | 139/208 [00:01<00:00, 114.34it/s]Loading weights:  76%|███████▌  | 158/208 [00:01<00:00, 122.43it/s]Loading weights:  83%|████████▎ | 172/208 [00:01<00:00, 110.08it/s]Loading weights:  88%|████████▊ | 184/208 [00:01<00:00, 103.16it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 108.87it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=50 seed=1 lr=0.0001 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.275 val 0.7525
+    step 160/400 loss 1.044 val 0.8295
+    step 240/400 loss 0.798 val 0.8600
+    step 320/400 loss 0.735 val 0.8760
+    step 400/400 loss 0.717 val 0.8870
+   -> val 0.8870 aibangla=0.8789 | 288 img/s, peak 6.9 GB, 2.0 min (model load 20 s, train 97 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   7%|▋         | 15/208 [00:00<00:01, 132.35it/s]Loading weights:  14%|█▍        | 29/208 [00:00<00:02, 81.12it/s] Loading weights:  50%|████▉     | 103/208 [00:00<00:00, 292.41it/s]Loading weights:  95%|█████████▍| 197/208 [00:00<00:00, 495.13it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 377.00it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=50 seed=2 lr=0.0001 n=2500 steps=400
+    step 80/400 loss 1.393 val 0.7670
+    step 160/400 loss 0.998 val 0.8085
+    step 240/400 loss 0.779 val 0.8585
+    step 320/400 loss 0.726 val 0.8815
+    step 400/400 loss 0.720 val 0.8895
+   -> val 0.8895 aibangla=0.8843 | 242 img/s, peak 6.9 GB, 3.0 min (model load 18 s, train 150 s, test+save 14 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   8%|▊         | 16/208 [00:00<00:01, 157.97it/s]Loading weights:  17%|█▋        | 36/208 [00:00<00:01, 169.92it/s]Loading weights:  26%|██▌       | 54/208 [00:00<00:00, 169.07it/s]Loading weights:  34%|███▍      | 71/208 [00:00<00:00, 148.75it/s]Loading weights:  42%|████▏     | 87/208 [00:00<00:00, 152.20it/s]Loading weights:  57%|█████▋    | 119/208 [00:00<00:00, 187.45it/s]Loading weights:  66%|██████▋   | 138/208 [00:00<00:00, 165.84it/s]Loading weights:  80%|████████  | 167/208 [00:00<00:00, 183.60it/s]Loading weights:  89%|████████▉ | 186/208 [00:01<00:00, 156.13it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 175.99it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=100 seed=0 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.335 val 0.7540
+    step 160/400 loss 1.129 val 0.8505
+    step 240/400 loss 0.955 val 0.8865
+    step 320/400 loss 0.840 val 0.9045
+    step 400/400 loss 0.774 val 0.9030
+   -> val 0.9045 aibangla=0.8945 | 102 img/s, peak 6.9 GB, 5.3 min (model load 7 s, train 296 s, test+save 12 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/208 [00:00<00:01, 106.07it/s]Loading weights:  14%|█▍        | 29/208 [00:00<00:01, 134.53it/s]Loading weights:  21%|██        | 43/208 [00:00<00:01, 116.11it/s]Loading weights:  31%|███▏      | 65/208 [00:00<00:00, 144.43it/s]Loading weights:  38%|███▊      | 80/208 [00:00<00:01, 122.08it/s]Loading weights:  50%|████▉     | 103/208 [00:00<00:00, 148.05it/s]Loading weights:  60%|█████▉    | 124/208 [00:00<00:00, 164.47it/s]Loading weights:  74%|███████▍  | 154/208 [00:01<00:00, 169.11it/s]Loading weights:  83%|████████▎ | 172/208 [00:01<00:00, 164.83it/s]Loading weights:  93%|█████████▎| 194/208 [00:01<00:00, 177.63it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 167.32it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=100 seed=1 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.554 val 0.7820
+    step 160/400 loss 1.106 val 0.8375
+    step 240/400 loss 0.950 val 0.8690
+    step 320/400 loss 0.898 val 0.9000
+    step 400/400 loss 0.762 val 0.9085
+   -> val 0.9085 aibangla=0.9000 | 112 img/s, peak 6.9 GB, 4.4 min (model load 14 s, train 236 s, test+save 14 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:  10%|█         | 21/208 [00:00<00:01, 144.52it/s]Loading weights:  18%|█▊        | 37/208 [00:00<00:01, 141.30it/s]Loading weights:  26%|██▋       | 55/208 [00:00<00:01, 140.80it/s]Loading weights:  36%|███▌      | 74/208 [00:00<00:00, 139.72it/s]Loading weights:  62%|██████▏   | 128/208 [00:00<00:00, 255.96it/s]Loading weights:  77%|███████▋  | 160/208 [00:00<00:00, 268.31it/s]Loading weights:  91%|█████████ | 189/208 [00:00<00:00, 230.15it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 227.15it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=100 seed=2 lr=0.0001 n=5000 steps=400
+    step 80/400 loss 1.302 val 0.7595
+    step 160/400 loss 1.108 val 0.8395
+    step 240/400 loss 0.844 val 0.8785
+    step 320/400 loss 0.809 val 0.8950
+    step 400/400 loss 0.770 val 0.9080
+   -> val 0.9080 aibangla=0.9027 | 327 img/s, peak 6.9 GB, 1.9 min (model load 12 s, train 100 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   4%|▍         | 9/208 [00:00<00:02, 87.88it/s]Loading weights:  16%|█▋        | 34/208 [00:00<00:00, 177.12it/s]Loading weights:  31%|███▏      | 65/208 [00:00<00:00, 213.42it/s]Loading weights:  41%|████▏     | 86/208 [00:00<00:00, 179.77it/s]Loading weights:  56%|█████▌    | 116/208 [00:00<00:00, 213.17it/s]Loading weights:  74%|███████▎  | 153/208 [00:00<00:00, 246.98it/s]Loading weights:  86%|████████▌ | 179/208 [00:00<00:00, 233.66it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 229.99it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=200 seed=0 lr=0.0001 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.230 val 0.7820
+    step 314/785 loss 0.981 val 0.8750
+    step 471/785 loss 0.853 val 0.9050
+    step 628/785 loss 0.893 val 0.9280
+    step 785/785 loss 0.767 val 0.9300
+   -> val 0.9300 aibangla=0.9173 | 515 img/s, peak 6.9 GB, 1.8 min (model load 7 s, train 97 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   9%|▊         | 18/208 [00:00<00:01, 107.20it/s]Loading weights:  19%|█▉        | 40/208 [00:00<00:01, 150.70it/s]Loading weights:  36%|███▌      | 74/208 [00:00<00:00, 215.13it/s]Loading weights:  47%|████▋     | 97/208 [00:00<00:00, 191.45it/s]Loading weights:  57%|█████▋    | 118/208 [00:00<00:00, 179.30it/s]Loading weights:  75%|███████▌  | 157/208 [00:00<00:00, 237.79it/s]Loading weights:  89%|████████▉ | 185/208 [00:00<00:00, 219.49it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 219.62it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=200 seed=1 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 1.326 val 0.7995
+    step 314/785 loss 0.925 val 0.8760
+    step 471/785 loss 0.821 val 0.8875
+    step 628/785 loss 0.775 val 0.9260
+    step 785/785 loss 0.741 val 0.9295
+   -> val 0.9295 aibangla=0.9202 | 656 img/s, peak 6.9 GB, 1.5 min (model load 9 s, train 79 s, test+save 5 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   0%|          | 1/208 [00:00<00:26,  7.77it/s]Loading weights:  10%|█         | 21/208 [00:00<00:02, 85.76it/s]Loading weights:  17%|█▋        | 36/208 [00:00<00:01, 103.19it/s]Loading weights:  31%|███▏      | 65/208 [00:00<00:00, 164.38it/s]Loading weights:  43%|████▎     | 89/208 [00:00<00:00, 184.54it/s]Loading weights:  52%|█████▏    | 109/208 [00:00<00:00, 171.69it/s]Loading weights:  70%|███████   | 146/208 [00:00<00:00, 227.99it/s]Loading weights:  82%|████████▏ | 171/208 [00:00<00:00, 213.14it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 202.08it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=200 seed=2 lr=0.0001 n=10000 steps=785
+    step 157/785 loss 1.180 val 0.8340
+    step 314/785 loss 1.222 val 0.8700
+    step 471/785 loss 0.963 val 0.8890
+    step 628/785 loss 0.745 val 0.9220
+    step 785/785 loss 0.735 val 0.9310
+   -> val 0.9310 aibangla=0.9220 | 449 img/s, peak 6.9 GB, 2.2 min (model load 10 s, train 111 s, test+save 13 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   0%|          | 1/208 [00:00<00:25,  8.17it/s]Loading weights:  15%|█▌        | 32/208 [00:00<00:01, 136.74it/s]Loading weights:  27%|██▋       | 56/208 [00:00<00:00, 175.74it/s]Loading weights:  41%|████      | 85/208 [00:00<00:00, 210.46it/s]Loading weights:  51%|█████▏    | 107/208 [00:00<00:00, 207.13it/s]Loading weights:  70%|██████▉   | 145/208 [00:00<00:00, 259.08it/s]Loading weights:  83%|████████▎ | 172/208 [00:00<00:00, 254.57it/s]Loading weights:  95%|█████████▌| 198/208 [00:00<00:00, 223.09it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 218.79it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=500 seed=0 lr=0.0001 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 1.240 val 0.8570
+    step 782/1955 loss 1.166 val 0.8915
+    step 1173/1955 loss 0.974 val 0.9110
+    step 1564/1955 loss 0.783 val 0.9290
+    step 1955/1955 loss 0.790 val 0.9395
+   -> val 0.9395 aibangla=0.9398 | 535 img/s, peak 6.9 GB, 4.4 min (model load 14 s, train 244 s, test+save 7 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/208 [00:00<00:01, 117.01it/s]Loading weights:  13%|█▎        | 28/208 [00:00<00:01, 116.27it/s]Loading weights:  23%|██▎       | 47/208 [00:00<00:01, 126.90it/s]Loading weights:  30%|██▉       | 62/208 [00:00<00:01, 120.88it/s]Loading weights:  41%|████▏     | 86/208 [00:00<00:00, 142.75it/s]Loading weights:  59%|█████▉    | 123/208 [00:00<00:00, 203.17it/s]Loading weights:  70%|██████▉   | 145/208 [00:00<00:00, 176.19it/s]Loading weights:  80%|████████  | 167/208 [00:01<00:00, 154.21it/s]Loading weights:  91%|█████████▏| 190/208 [00:01<00:00, 170.64it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 172.86it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=500 seed=1 lr=0.0001 n=25000 steps=1955
+    step 391/1955 loss 1.115 val 0.8385
+    step 782/1955 loss 1.221 val 0.8960
+    step 1173/1955 loss 1.092 val 0.9215
+    step 1564/1955 loss 0.879 val 0.9500
+    step 1955/1955 loss 0.763 val 0.9505
+   -> val 0.9505 aibangla=0.9398 | 166 img/s, peak 6.9 GB, 13.0 min (model load 9 s, train 749 s, test+save 22 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   7%|▋         | 14/208 [00:02<00:30,  6.36it/s]Loading weights:  11%|█         | 22/208 [00:02<00:17, 10.75it/s]Loading weights:  19%|█▉        | 40/208 [00:02<00:07, 23.62it/s]Loading weights:  31%|███▏      | 65/208 [00:02<00:03, 46.08it/s]Loading weights:  44%|████▍     | 91/208 [00:02<00:01, 70.90it/s]Loading weights:  57%|█████▋    | 119/208 [00:03<00:01, 57.81it/s]Loading weights:  63%|██████▎   | 132/208 [00:03<00:01, 63.23it/s]Loading weights:  75%|███████▌  | 157/208 [00:03<00:00, 82.77it/s]Loading weights: 100%|██████████| 208/208 [00:03<00:00, 57.69it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=500 seed=2 lr=0.0001 n=25000 steps=1955
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 391/1955 loss 1.110 val 0.8410
+    step 782/1955 loss 0.928 val 0.8940
+    step 1173/1955 loss 0.767 val 0.9085
+    step 1564/1955 loss 1.050 val 0.9395
+    step 1955/1955 loss 0.759 val 0.9425
+   -> val 0.9425 aibangla=0.9406 | 136 img/s, peak 6.9 GB, 15.9 min (model load 17 s, train 920 s, test+save 15 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   0%|          | 1/208 [00:00<00:25,  8.15it/s]Loading weights:  17%|█▋        | 35/208 [00:00<00:01, 119.50it/s]Loading weights:  28%|██▊       | 58/208 [00:00<00:01, 140.41it/s]Loading weights:  36%|███▌      | 74/208 [00:00<00:00, 145.60it/s]Loading weights:  44%|████▍     | 91/208 [00:00<00:00, 151.41it/s]Loading weights:  53%|█████▎    | 111/208 [00:00<00:00, 153.71it/s]Loading weights:  65%|██████▍   | 135/208 [00:00<00:00, 174.64it/s]Loading weights:  74%|███████▎  | 153/208 [00:01<00:00, 174.51it/s]Loading weights:  84%|████████▎ | 174/208 [00:01<00:00, 184.60it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 173.94it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=full seed=0 lr=0.0001 n=55885 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.236 val 0.8455
+    step 1000/2500 loss 1.104 val 0.9090
+    step 1500/2500 loss 0.915 val 0.9245
+    step 2000/2500 loss 0.925 val 0.9495
+    step 2500/2500 loss 0.792 val 0.9535
+   -> val 0.9535 banglalekha=0.9496 ekush=0.9614 aibangla=0.9453 | 167 img/s, peak 6.9 GB, 17.9 min (model load 17 s, train 970 s, test+save 84 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   2%|▏         | 5/208 [00:00<00:05, 35.25it/s]Loading weights:  15%|█▍        | 31/208 [00:00<00:01, 122.79it/s]Loading weights:  22%|██▏       | 45/208 [00:00<00:01, 120.14it/s]Loading weights:  32%|███▏      | 67/208 [00:00<00:00, 144.59it/s]Loading weights:  51%|█████     | 106/208 [00:00<00:00, 206.14it/s]Loading weights:  67%|██████▋   | 140/208 [00:00<00:00, 245.15it/s]Loading weights:  82%|████████▏ | 171/208 [00:00<00:00, 243.77it/s]Loading weights: 100%|██████████| 208/208 [00:00<00:00, 226.09it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=full seed=1 lr=0.0001 n=55885 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.319 val 0.8275
+    step 1000/2500 loss 1.026 val 0.8970
+    step 1500/2500 loss 0.855 val 0.9255
+    step 2000/2500 loss 0.757 val 0.9445
+    step 2500/2500 loss 0.744 val 0.9540
+   -> val 0.9540 banglalekha=0.9466 ekush=0.9593 aibangla=0.9455 | 137 img/s, peak 6.9 GB, 21.2 min (model load 19 s, train 1214 s, test+save 38 s)
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   7%|▋         | 14/208 [00:00<00:02, 84.64it/s]Loading weights:  18%|█▊        | 38/208 [00:00<00:01, 137.59it/s]Loading weights:  31%|███       | 64/208 [00:00<00:00, 175.74it/s]Loading weights:  44%|████▍     | 91/208 [00:01<00:02, 54.27it/s] Loading weights:  57%|█████▋    | 119/208 [00:01<00:01, 77.26it/s]Loading weights:  77%|███████▋  | 161/208 [00:01<00:00, 118.58it/s]Loading weights:  88%|████████▊ | 183/208 [00:01<00:00, 129.62it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 120.37it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+== siglip_b16+ft aibangla k=full seed=2 lr=0.0001 n=55885 steps=2500
+    step 500/2500 loss 1.117 val 0.8690
+    step 1000/2500 loss 1.065 val 0.9035
+    step 1500/2500 loss 1.034 val 0.9195
+    step 2000/2500 loss 0.823 val 0.9380
+    step 2500/2500 loss 0.836 val 0.9490
+   -> val 0.9490 banglalekha=0.9466 ekush=0.9608 aibangla=0.9462 | 102 img/s, peak 6.9 GB, 27.6 min (model load 19 s, train 1597 s, test+save 41 s)
