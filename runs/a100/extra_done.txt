@@ -2,3 +2,5 @@ v5_features
 v5_cnn
 v5_probes
 sw_cnn
+sw_features
+sw_probes

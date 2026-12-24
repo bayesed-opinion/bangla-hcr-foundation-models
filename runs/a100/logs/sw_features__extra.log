@@ -109,3 +109,106 @@ done clip_b16 banglalekha inv0: 98950 imgs in 2.2 min (767 img/s) -> features_sw
   clip_b16 ekush inv0: 51200/154824  921 img/s  eta 2 min
   clip_b16 ekush inv0: 76800/154824  1024 img/s  eta 1 min
   clip_b16 ekush inv0: 102400/154824  1085 img/s  eta 1 min
+  clip_b16 ekush inv0: 128000/154824  948 img/s  eta 0 min
+  clip_b16 ekush inv0: 153600/154824  898 img/s  eta 0 min
+done clip_b16 ekush inv0: 154824 imgs in 2.9 min (892 img/s) -> features_sw/full_inv0/clip_b16/ekush.npz
+  clip_b16 aibangla inv0: 25600/80403  1131 img/s  eta 1 min
+  clip_b16 aibangla inv0: 51200/80403  1469 img/s  eta 0 min
+  clip_b16 aibangla inv0: 76800/80403  1180 img/s  eta 0 min
+done clip_b16 aibangla inv0: 80403 imgs in 1.2 min (1137 img/s) -> features_sw/full_inv0/clip_b16/aibangla.npz
+Loading weights:   0%|          | 0/208 [00:00<?, ?it/s]Loading weights:   0%|          | 1/208 [00:00<00:29,  7.08it/s]Loading weights:   7%|▋         | 15/208 [00:00<00:02, 67.06it/s]Loading weights:  19%|█▉        | 39/208 [00:00<00:01, 105.23it/s]Loading weights:  28%|██▊       | 58/208 [00:00<00:01, 118.46it/s]Loading weights:  35%|███▌      | 73/208 [00:00<00:01, 126.10it/s]Loading weights:  44%|████▍     | 91/208 [00:00<00:00, 134.34it/s]Loading weights:  51%|█████▏    | 107/208 [00:00<00:00, 140.42it/s]Loading weights:  65%|██████▍   | 135/208 [00:01<00:00, 159.41it/s]Loading weights:  79%|███████▉  | 165/208 [00:01<00:00, 179.96it/s]Loading weights:  88%|████████▊ | 183/208 [00:01<00:00, 162.36it/s]Loading weights:  96%|█████████▌| 200/208 [00:01<00:00, 162.05it/s]Loading weights: 100%|██████████| 208/208 [00:01<00:00, 146.09it/s]
+[transformers] [1mSiglipVisionModel LOAD REPORT[0m from: google/siglip-base-patch16-224
+Key                                                          | Status     |  | 
+-------------------------------------------------------------+------------+--+-
+text_model.encoder.layers.{0...11}.mlp.fc1.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm1.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.weight | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.bias          | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.bias     | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc2.bias              | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.out_proj.bias   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.mlp.fc1.weight            | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.layer_norm2.weight        | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.q_proj.bias     | UNEXPECTED |  | 
+text_model.embeddings.token_embedding.weight                 | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.k_proj.weight   | UNEXPECTED |  | 
+text_model.encoder.layers.{0...11}.self_attn.v_proj.bias     | UNEXPECTED |  | 
+text_model.head.weight                                       | UNEXPECTED |  | 
+logit_scale                                                  | UNEXPECTED |  | 
+logit_bias                                                   | UNEXPECTED |  | 
+text_model.final_layer_norm.bias                             | UNEXPECTED |  | 
+text_model.final_layer_norm.weight                           | UNEXPECTED |  | 
+text_model.embeddings.position_embedding.weight              | UNEXPECTED |  | 
+text_model.head.bias                                         | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  amp check siglip_b16/cls: min cos 0.99999
+  amp check siglip_b16/mean: min cos 0.99996
+  siglip_b16 banglalekha inv0: 25600/98950  1011 img/s  eta 1 min
+  siglip_b16 banglalekha inv0: 51200/98950  1004 img/s  eta 1 min
+  siglip_b16 banglalekha inv0: 76800/98950  1191 img/s  eta 0 min
+done siglip_b16 banglalekha inv0: 98950 imgs in 1.3 min (1255 img/s) -> features_sw/full_inv0/siglip_b16/banglalekha.npz
+  siglip_b16 ekush inv0: 25600/154824  823 img/s  eta 3 min
+  siglip_b16 ekush inv0: 51200/154824  809 img/s  eta 2 min
+  siglip_b16 ekush inv0: 76800/154824  830 img/s  eta 2 min
+  siglip_b16 ekush inv0: 102400/154824  846 img/s  eta 1 min
+  siglip_b16 ekush inv0: 128000/154824  842 img/s  eta 1 min
+  siglip_b16 ekush inv0: 153600/154824  846 img/s  eta 0 min
+done siglip_b16 ekush inv0: 154824 imgs in 3.1 min (840 img/s) -> features_sw/full_inv0/siglip_b16/ekush.npz
+  siglip_b16 aibangla inv0: 25600/80403  839 img/s  eta 1 min
+  siglip_b16 aibangla inv0: 51200/80403  824 img/s  eta 1 min
+  siglip_b16 aibangla inv0: 76800/80403  825 img/s  eta 0 min
+done siglip_b16 aibangla inv0: 80403 imgs in 1.6 min (820 img/s) -> features_sw/full_inv0/siglip_b16/aibangla.npz
+Loading weights:   0%|          | 0/198 [00:00<?, ?it/s]Loading weights:   3%|▎         | 6/198 [00:00<00:03, 59.10it/s]Loading weights:  14%|█▍        | 28/198 [00:00<00:01, 108.25it/s]Loading weights:  22%|██▏       | 44/198 [00:00<00:01, 122.22it/s]Loading weights:  40%|████      | 80/198 [00:00<00:00, 182.66it/s]Loading weights:  50%|█████     | 99/198 [00:00<00:00, 127.85it/s]Loading weights:  60%|██████    | 119/198 [00:00<00:00, 141.74it/s]Loading weights:  68%|██████▊   | 135/198 [00:00<00:00, 146.00it/s]Loading weights:  76%|███████▋  | 151/198 [00:01<00:00, 126.62it/s]Loading weights: 100%|██████████| 198/198 [00:01<00:00, 171.87it/s]
+[transformers] [1mViTMAEModel LOAD REPORT[0m from: facebook/vit-mae-base
+Key                                                                     | Status     |  | 
+------------------------------------------------------------------------+------------+--+-
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.mlp.fc1.weight          | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.layernorm_after.bias    | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.o_proj.bias   | UNEXPECTED |  | 
+decoder.decoder_embed.bias                                              | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.v_proj.weight | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.q_proj.bias   | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.layernorm_after.weight  | UNEXPECTED |  | 
+decoder.mask_token                                                      | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.mlp.fc1.bias            | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.q_proj.weight | UNEXPECTED |  | 
+decoder.decoder_embed.weight                                            | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.mlp.fc2.bias            | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.v_proj.bias   | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.layernorm_before.weight | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.k_proj.weight | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.k_proj.bias   | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.attention.o_proj.weight | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.mlp.fc2.weight          | UNEXPECTED |  | 
+decoder.decoder_layers.{0, 1, 2, 3, 4, 5, 6, 7}.layernorm_before.bias   | UNEXPECTED |  | 
+decoder.decoder_pos_embed                                               | UNEXPECTED |  | 
+decoder.decoder_norm.weight                                             | UNEXPECTED |  | 
+decoder.decoder_pred.weight                                             | UNEXPECTED |  | 
+decoder.decoder_pred.bias                                               | UNEXPECTED |  | 
+decoder.decoder_norm.bias                                               | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  amp check mae_b16/cls: min cos 1.00000
+  amp check mae_b16/mean: min cos 1.00000
+  mae_b16 banglalekha inv0: 25600/98950  976 img/s  eta 1 min
+  mae_b16 banglalekha inv0: 51200/98950  942 img/s  eta 1 min
+  mae_b16 banglalekha inv0: 76800/98950  999 img/s  eta 0 min
+done mae_b16 banglalekha inv0: 98950 imgs in 1.6 min (1007 img/s) -> features_sw/full_inv0/mae_b16/banglalekha.npz
+  mae_b16 ekush inv0: 25600/154824  980 img/s  eta 2 min
+  mae_b16 ekush inv0: 51200/154824  1063 img/s  eta 2 min
+  mae_b16 ekush inv0: 76800/154824  955 img/s  eta 1 min
+  mae_b16 ekush inv0: 102400/154824  930 img/s  eta 1 min
+  mae_b16 ekush inv0: 128000/154824  946 img/s  eta 0 min
+  mae_b16 ekush inv0: 153600/154824  974 img/s  eta 0 min
+done mae_b16 ekush inv0: 154824 imgs in 2.7 min (966 img/s) -> features_sw/full_inv0/mae_b16/ekush.npz
+  mae_b16 aibangla inv0: 25600/80403  957 img/s  eta 1 min
+  mae_b16 aibangla inv0: 51200/80403  966 img/s  eta 1 min
+  mae_b16 aibangla inv0: 76800/80403  1030 img/s  eta 0 min
+done mae_b16 aibangla inv0: 80403 imgs in 1.3 min (1020 img/s) -> features_sw/full_inv0/mae_b16/aibangla.npz

@@ -1,11 +1,11 @@
 {
- "hours": 1.29,
- "done": 25,
+ "hours": 1.9,
+ "done": 27,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 5.0,
+ "in_use_gb": 6.1,
  "running": [
-  "sw_features extra"
+  "resnet50_in1k+ft banglalekha"
  ],
  "failed": [],
  "stop": false
