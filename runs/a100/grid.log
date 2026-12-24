@@ -98,3 +98,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [13.86 h] start mae_b16+lora aibangla cap 7.0 GB (project in use 8.0/10 GB, GPU free 77 GB)
 [14.67 h] done: mae_b16+lora aibangla  (35/39 grid tasks done)
 [14.67 h] start vitb16_in21k+lora aibangla cap 6.2 GB (project in use 7.2/10 GB, GPU free 77 GB)
+[15.63 h] done: vitb16_in21k+lora aibangla  (36/39 grid tasks done)
+[15.63 h] start dinov2_s14+lora aibangla cap 4.8 GB (project in use 5.8/10 GB, GPU free 77 GB)

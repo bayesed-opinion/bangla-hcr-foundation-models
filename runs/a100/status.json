@@ -1,11 +1,11 @@
 {
- "hours": 14.67,
- "done": 38,
+ "hours": 15.63,
+ "done": 39,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 7.2,
+ "in_use_gb": 5.8,
  "running": [
-  "vitb16_in21k+lora aibangla"
+  "dinov2_s14+lora aibangla"
  ],
  "failed": [],
  "stop": false
