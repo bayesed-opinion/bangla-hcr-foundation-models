@@ -1,12 +1,10 @@
 {
- "hours": 17.35,
- "done": 42,
+ "hours": 18.03,
+ "done": 43,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 9.5,
- "running": [
-  "sw_ft_dinov2b_lora extra"
- ],
+ "in_use_gb": 0,
+ "running": [],
  "failed": [],
  "stop": false
 }

@@ -5,6 +5,7 @@ Stroke-width normalisation, full training data: accuracy change (normalised − 
 | clip_b16 | 90.3 → 88.6 (-1.7; 3/3 pairs significant) | 82.2 → 82.0 (-0.2; 1/6 pairs significant) | 72.0 → 72.1 (+0.0; 0/2 pairs significant) | 84.9 → 85.1 (+0.2; 0/2 pairs significant) |
 | cnn_scratch | 95.8 → 94.0 (-1.7; 3/3 pairs significant) | 90.5 → 89.1 (-1.4; 6/6 pairs significant) | 82.0 → 80.3 (-1.7; 2/2 pairs significant) | 94.1 → 92.7 (-1.4; 2/2 pairs significant) |
 | dinov2_b14 | 89.8 → 87.8 (-1.9; 3/3 pairs significant) | 80.7 → 80.9 (+0.2; 2/6 pairs significant) | 69.8 → 70.0 (+0.2; 0/2 pairs significant) | 83.9 → 84.5 (+0.6; 1/2 pairs significant) |
+| dinov2_b14+lora | 96.0 → 94.0 (-2.0; 3/3 pairs significant) | 92.6 → 90.5 (-2.2; 6/6 pairs significant) | 86.0 → 82.8 (-3.2; 2/2 pairs significant) | 95.8 → 93.9 (-1.9; 2/2 pairs significant) |
 | dinov2_s14 | 88.8 → 87.1 (-1.7; 3/3 pairs significant) | 79.2 → 80.0 (+0.8; 5/6 pairs significant) | 68.8 → 69.0 (+0.2; 1/2 pairs significant) | 81.4 → 83.2 (+1.8; 2/2 pairs significant) |
 | mae_b16 | 91.4 → 89.8 (-1.6; 3/3 pairs significant) | 82.3 → 83.2 (+0.9; 4/6 pairs significant) | 71.3 → 73.2 (+1.9; 2/2 pairs significant) | 85.7 → 86.3 (+0.5; 1/2 pairs significant) |
 | resnet50_in1k | 85.2 → 85.1 (-0.1; 0/3 pairs significant) | 71.9 → 75.9 (+4.0; 6/6 pairs significant) | 59.0 → 64.5 (+5.4; 2/2 pairs significant) | 73.9 → 78.8 (+4.9; 2/2 pairs significant) |
@@ -40,6 +41,15 @@ Per pair (points, 95% CI):
 - dinov2_b14 AI→BL: 83.6 → 84.6, +1.03 [+0.40, +1.64]*
 - dinov2_b14 AI→Ek: 84.3 → 84.4, +0.17 [-0.35, +0.68]
 - dinov2_b14 AI→AI: 84.5 → 80.8, -3.65 [-4.32, -3.04]*
+- dinov2_b14+lora BL→BL: 96.2 → 94.7, -1.50 [-1.76, -1.27]*
+- dinov2_b14+lora BL→Ek: 97.1 → 95.9, -1.20 [-1.41, -1.00]*
+- dinov2_b14+lora BL→AI: 86.4 → 83.2, -3.14 [-3.52, -2.76]*
+- dinov2_b14+lora Ek→BL: 94.8 → 93.3, -1.54 [-1.83, -1.24]*
+- dinov2_b14+lora Ek→Ek: 97.7 → 96.7, -1.05 [-1.23, -0.88]*
+- dinov2_b14+lora Ek→AI: 85.7 → 82.5, -3.24 [-3.60, -2.86]*
+- dinov2_b14+lora AI→BL: 95.1 → 93.0, -2.09 [-2.40, -1.80]*
+- dinov2_b14+lora AI→Ek: 96.6 → 94.8, -1.73 [-1.94, -1.53]*
+- dinov2_b14+lora AI→AI: 94.1 → 90.7, -3.35 [-3.70, -3.03]*
 - dinov2_s14 BL→BL: 90.0 → 89.1, -0.91 [-1.39, -0.40]*
 - dinov2_s14 BL→Ek: 88.4 → 89.7, +1.27 [+0.85, +1.71]*
 - dinov2_s14 BL→AI: 69.3 → 70.2, +0.90 [+0.17, +1.63]*

@@ -107,3 +107,5 @@ finished: 0 done, 1 failed: [('dinov2_b14+ft', 'banglalekha')]
 [16.75 h] queued extra job sw_ft_dinov2b_lora (cap 8.5 GB)
 [17.27 h] done: resnet50_in1k+ft aibangla  (39/39 grid tasks done)
 [17.27 h] start sw_ft_dinov2b_lora extra cap 8.5 GB (project in use 9.5/10 GB, GPU free 77 GB)
+[18.03 h] done: sw_ft_dinov2b_lora extra  (39/39 grid tasks done)
+finished: 43 done, 0 failed: []

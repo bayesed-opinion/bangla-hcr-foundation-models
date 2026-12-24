@@ -4,3 +4,4 @@ v5_probes
 sw_cnn
 sw_features
 sw_probes
+sw_ft_dinov2b_lora

@@ -39,7 +39,8 @@ Figures: `runs/v5/figures/` (paper figure: `label_efficiency_main.pdf`).
 Redrawing all characters with one pen width (`src/stroke.py`): in-domain accuracy drops 1.6–1.9 points for
 every system except ResNet-50; cross-dataset accuracy rises for frozen ResNet-50 (+4.0) and slightly for
 image-only frozen transformers (~+1), not for CLIP/SigLIP, and falls for the CNN (−1.4).
-[[fine-tuned DINOv2-B LoRA: see stroke_ablation.md once the run is merged]]
+Fine-tuned DINOv2-B LoRA: −2.0 in-domain, −2.2 across datasets, −3.2 scans → AIBangla (all 9 pairs significant).
+Rule: normalisation helps only frozen, thickness-sensitive features; it hurts every model trained on the task.
 → Stroke width is not the main cause of the scans ↔ photographs gap.
 
 ## Caveats to state in the paper
