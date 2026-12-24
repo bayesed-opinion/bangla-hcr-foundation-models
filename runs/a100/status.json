@@ -1,11 +1,11 @@
 {
- "hours": 13.04,
- "done": 36,
+ "hours": 13.87,
+ "done": 37,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 9.1,
+ "in_use_gb": 8.0,
  "running": [
-  "vitb16_in21k+ft aibangla"
+  "mae_b16+lora aibangla"
  ],
  "failed": [],
  "stop": false
