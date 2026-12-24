@@ -1,0 +1,278 @@
+GPU memory capped at 5.8 GB of 85 GB
+startup: data on GPU after 4 s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 5639.03it/s]
+== dinov2_s14+ft aibangla k=1 seed=0 lr=3e-05 n=50 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.718 val 0.2260
+    step 160/400 loss 0.703 val 0.2560
+    step 240/400 loss 0.702 val 0.2665
+    step 320/400 loss 0.702 val 0.2675
+    step 400/400 loss 0.702 val 0.2685
+   -> val 0.2685 aibangla=0.2511 | 1325 img/s, peak 3.4 GB, 1.7 min (model load 60 s, train 39 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7463.23it/s]
+== dinov2_s14+ft aibangla k=1 seed=1 lr=3e-05 n=50 steps=400
+    step 80/400 loss 0.716 val 0.2385
+    step 160/400 loss 0.704 val 0.2680
+    step 240/400 loss 0.702 val 0.2735
+    step 320/400 loss 0.702 val 0.2755
+    step 400/400 loss 0.702 val 0.2735
+   -> val 0.2755 aibangla=0.2704 | 1412 img/s, peak 3.4 GB, 0.4 min (model load 1 s, train 18 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7578.25it/s]
+== dinov2_s14+ft aibangla k=1 seed=2 lr=3e-05 n=50 steps=400
+    step 80/400 loss 0.719 val 0.2250
+    step 160/400 loss 0.705 val 0.2385
+    step 240/400 loss 0.703 val 0.2570
+    step 320/400 loss 0.702 val 0.2535
+    step 400/400 loss 0.702 val 0.2535
+   -> val 0.2570 aibangla=0.2713 | 1418 img/s, peak 3.4 GB, 0.4 min (model load 1 s, train 19 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8280.63it/s]
+== dinov2_s14+ft aibangla k=2 seed=0 lr=3e-05 n=100 steps=400
+    step 80/400 loss 0.744 val 0.3360
+    step 160/400 loss 0.722 val 0.3685
+    step 240/400 loss 0.705 val 0.3995
+    step 320/400 loss 0.703 val 0.4085
+    step 400/400 loss 0.703 val 0.4060
+   -> val 0.4085 aibangla=0.4167 | 1274 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 21 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7821.53it/s]
+== dinov2_s14+ft aibangla k=2 seed=1 lr=3e-05 n=100 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.742 val 0.3100
+    step 160/400 loss 0.728 val 0.3475
+    step 240/400 loss 0.707 val 0.3805
+    step 320/400 loss 0.703 val 0.3995
+    step 400/400 loss 0.703 val 0.4025
+   -> val 0.4025 aibangla=0.4030 | 1346 img/s, peak 4.2 GB, 0.4 min (model load 2 s, train 19 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7520.30it/s]
+== dinov2_s14+ft aibangla k=2 seed=2 lr=3e-05 n=100 steps=400
+    step 80/400 loss 0.758 val 0.3020
+    step 160/400 loss 0.715 val 0.3460
+    step 240/400 loss 0.707 val 0.3930
+    step 320/400 loss 0.703 val 0.4050
+    step 400/400 loss 0.703 val 0.4015
+   -> val 0.4050 aibangla=0.4039 | 1377 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 19 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6294.02it/s]
+== dinov2_s14+ft aibangla k=5 seed=0 lr=3e-05 n=250 steps=400
+    step 80/400 loss 0.818 val 0.4865
+    step 160/400 loss 0.741 val 0.5595
+    step 240/400 loss 0.715 val 0.6160
+    step 320/400 loss 0.705 val 0.6360
+    step 400/400 loss 0.705 val 0.6415
+   -> val 0.6415 aibangla=0.6366 | 1177 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6556.26it/s]
+== dinov2_s14+ft aibangla k=5 seed=1 lr=3e-05 n=250 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 0.809 val 0.5315
+    step 160/400 loss 0.741 val 0.5795
+    step 240/400 loss 0.715 val 0.6165
+    step 320/400 loss 0.706 val 0.6365
+    step 400/400 loss 0.704 val 0.6455
+   -> val 0.6455 aibangla=0.6537 | 1163 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 5775.46it/s]
+== dinov2_s14+ft aibangla k=5 seed=2 lr=3e-05 n=250 steps=400
+    step 80/400 loss 0.860 val 0.4465
+    step 160/400 loss 0.753 val 0.5150
+    step 240/400 loss 0.714 val 0.5600
+    step 320/400 loss 0.705 val 0.5960
+    step 400/400 loss 0.704 val 0.6025
+   -> val 0.6025 aibangla=0.6107 | 1191 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 21 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6637.17it/s]
+== dinov2_s14+ft aibangla k=10 seed=0 lr=3e-05 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.043 val 0.6480
+    step 160/400 loss 0.775 val 0.6820
+    step 240/400 loss 0.732 val 0.7290
+    step 320/400 loss 0.713 val 0.7500
+    step 400/400 loss 0.710 val 0.7580
+   -> val 0.7580 aibangla=0.7669 | 1042 img/s, peak 4.2 GB, 0.5 min (model load 2 s, train 25 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:00, 290.60it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 1503.92it/s]
+== dinov2_s14+ft aibangla k=10 seed=1 lr=3e-05 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.040 val 0.6110
+    step 160/400 loss 0.781 val 0.6645
+    step 240/400 loss 0.729 val 0.6840
+    step 320/400 loss 0.712 val 0.7275
+    step 400/400 loss 0.708 val 0.7305
+   -> val 0.7305 aibangla=0.7423 | 156 img/s, peak 4.2 GB, 2.7 min (model load 2 s, train 157 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   4%|▎         | 8/223 [00:00<00:03, 55.32it/s]Loading weights:  11%|█         | 25/223 [00:00<00:01, 106.20it/s]Loading weights:  19%|█▉        | 42/223 [00:00<00:01, 124.61it/s]Loading weights:  34%|███▍      | 76/223 [00:00<00:00, 191.97it/s]Loading weights:  51%|█████     | 114/223 [00:00<00:00, 231.61it/s]Loading weights:  62%|██████▏   | 138/223 [00:00<00:00, 233.73it/s]Loading weights:  73%|███████▎  | 162/223 [00:00<00:00, 219.00it/s]Loading weights:  84%|████████▍ | 188/223 [00:00<00:00, 224.58it/s]Loading weights:  96%|█████████▌| 214/223 [00:01<00:00, 232.22it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 212.04it/s]
+== dinov2_s14+ft aibangla k=10 seed=2 lr=3e-05 n=500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.134 val 0.5900
+    step 160/400 loss 0.802 val 0.6935
+    step 240/400 loss 0.731 val 0.7400
+    step 320/400 loss 0.716 val 0.7590
+    step 400/400 loss 0.710 val 0.7745
+   -> val 0.7745 aibangla=0.7531 | 1190 img/s, peak 4.2 GB, 0.6 min (model load 9 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7880.44it/s]
+== dinov2_s14+ft aibangla k=20 seed=0 lr=3e-05 n=1000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.322 val 0.6640
+    step 160/400 loss 0.894 val 0.7425
+    step 240/400 loss 0.761 val 0.8045
+    step 320/400 loss 0.733 val 0.8160
+    step 400/400 loss 0.725 val 0.8320
+   -> val 0.8320 aibangla=0.8288 | 1188 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 26 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7762.97it/s]
+== dinov2_s14+ft aibangla k=20 seed=1 lr=3e-05 n=1000 steps=400
+    step 80/400 loss 1.384 val 0.6915
+    step 160/400 loss 0.858 val 0.7725
+    step 240/400 loss 0.771 val 0.8065
+    step 320/400 loss 0.742 val 0.8190
+    step 400/400 loss 0.724 val 0.8275
+   -> val 0.8275 aibangla=0.8219 | 1211 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 21 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7784.10it/s]
+== dinov2_s14+ft aibangla k=20 seed=2 lr=3e-05 n=1000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.696 val 0.5305
+    step 160/400 loss 0.963 val 0.7650
+    step 240/400 loss 0.767 val 0.7875
+    step 320/400 loss 0.741 val 0.8180
+    step 400/400 loss 0.725 val 0.8245
+   -> val 0.8245 aibangla=0.8219 | 1220 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 21 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 5414.42it/s]
+== dinov2_s14+ft aibangla k=50 seed=0 lr=3e-05 n=2500 steps=400
+    step 80/400 loss 1.636 val 0.6955
+    step 160/400 loss 1.034 val 0.8115
+    step 240/400 loss 0.860 val 0.8565
+    step 320/400 loss 0.788 val 0.8720
+    step 400/400 loss 0.772 val 0.8725
+   -> val 0.8725 aibangla=0.8654 | 1172 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7495.77it/s]
+== dinov2_s14+ft aibangla k=50 seed=1 lr=3e-05 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.570 val 0.7060
+    step 160/400 loss 1.130 val 0.8210
+    step 240/400 loss 0.865 val 0.8580
+    step 320/400 loss 0.809 val 0.8800
+    step 400/400 loss 0.784 val 0.8815
+   -> val 0.8815 aibangla=0.8752 | 1171 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8148.75it/s]
+== dinov2_s14+ft aibangla k=50 seed=2 lr=3e-05 n=2500 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.735 val 0.6855
+    step 160/400 loss 1.167 val 0.8070
+    step 240/400 loss 0.968 val 0.8305
+    step 320/400 loss 0.793 val 0.8780
+    step 400/400 loss 0.774 val 0.8785
+   -> val 0.8785 aibangla=0.8681 | 924 img/s, peak 4.2 GB, 0.5 min (model load 1 s, train 28 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 3612.97it/s]
+== dinov2_s14+ft aibangla k=100 seed=0 lr=3e-05 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.422 val 0.6790
+    step 160/400 loss 1.262 val 0.8285
+    step 240/400 loss 1.091 val 0.8640
+    step 320/400 loss 0.968 val 0.8945
+    step 400/400 loss 0.833 val 0.9030
+   -> val 0.9030 aibangla=0.8901 | 1145 img/s, peak 4.2 GB, 0.4 min (model load 2 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 3497.79it/s]
+== dinov2_s14+ft aibangla k=100 seed=1 lr=3e-05 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.638 val 0.7285
+    step 160/400 loss 1.375 val 0.7745
+    step 240/400 loss 1.033 val 0.8630
+    step 320/400 loss 0.965 val 0.9020
+    step 400/400 loss 0.867 val 0.8950
+   -> val 0.9020 aibangla=0.8851 | 1139 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 22 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 13352.32it/s]
+== dinov2_s14+ft aibangla k=100 seed=2 lr=3e-05 n=5000 steps=400
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 80/400 loss 1.587 val 0.6260
+    step 160/400 loss 1.136 val 0.8405
+    step 240/400 loss 1.052 val 0.8650
+    step 320/400 loss 0.921 val 0.8950
+    step 400/400 loss 0.880 val 0.9065
+   -> val 0.9065 aibangla=0.8896 | 1146 img/s, peak 4.2 GB, 0.4 min (model load 1 s, train 23 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 5278.83it/s]
+== dinov2_s14+ft aibangla k=200 seed=0 lr=3e-05 n=10000 steps=785
+    step 157/785 loss 1.389 val 0.7825
+    step 314/785 loss 1.053 val 0.8650
+    step 471/785 loss 0.925 val 0.8935
+    step 628/785 loss 0.949 val 0.9200
+    step 785/785 loss 0.831 val 0.9255
+   -> val 0.9255 aibangla=0.9151 | 1111 img/s, peak 4.2 GB, 0.8 min (model load 1 s, train 45 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6584.19it/s]
+== dinov2_s14+ft aibangla k=200 seed=1 lr=3e-05 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.390 val 0.8020
+    step 314/785 loss 1.048 val 0.8785
+    step 471/785 loss 0.883 val 0.8890
+    step 628/785 loss 0.845 val 0.9220
+    step 785/785 loss 0.791 val 0.9255
+   -> val 0.9255 aibangla=0.9160 | 1189 img/s, peak 4.2 GB, 0.8 min (model load 1 s, train 42 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4520.93it/s]
+== dinov2_s14+ft aibangla k=200 seed=2 lr=3e-05 n=10000 steps=785
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 157/785 loss 1.376 val 0.7965
+    step 314/785 loss 1.224 val 0.8325
+    step 471/785 loss 0.922 val 0.9030
+    step 628/785 loss 0.816 val 0.9230
+    step 785/785 loss 0.801 val 0.9315
+   -> val 0.9315 aibangla=0.9162 | 1106 img/s, peak 4.2 GB, 0.9 min (model load 5 s, train 46 s, test+save 2 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 17096.76it/s]
+== dinov2_s14+ft aibangla k=500 seed=0 lr=3e-05 n=25000 steps=1955
+    step 391/1955 loss 1.086 val 0.8565
+    step 782/1955 loss 1.220 val 0.8810
+    step 1173/1955 loss 1.073 val 0.9155
+    step 1564/1955 loss 0.863 val 0.9300
+    step 1955/1955 loss 0.813 val 0.9385
+   -> val 0.9385 aibangla=0.9400 | 1222 img/s, peak 4.2 GB, 1.8 min (model load 1 s, train 103 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6923.04it/s]
+== dinov2_s14+ft aibangla k=500 seed=1 lr=3e-05 n=25000 steps=1955
+    step 391/1955 loss 1.045 val 0.8605
+    step 782/1955 loss 1.181 val 0.9085
+    step 1173/1955 loss 1.142 val 0.9205
+    step 1564/1955 loss 0.870 val 0.9410
+    step 1955/1955 loss 0.744 val 0.9480
+   -> val 0.9480 aibangla=0.9390 | 1135 img/s, peak 4.2 GB, 1.9 min (model load 2 s, train 110 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   3%|▎         | 6/223 [00:00<00:04, 44.24it/s]Loading weights:  12%|█▏        | 26/223 [00:00<00:01, 120.79it/s]Loading weights:  20%|██        | 45/223 [00:00<00:01, 148.82it/s]Loading weights:  27%|██▋       | 61/223 [00:00<00:01, 135.42it/s]Loading weights:  36%|███▌      | 80/223 [00:00<00:01, 135.20it/s]Loading weights:  51%|█████     | 113/223 [00:00<00:00, 182.99it/s]Loading weights:  61%|██████    | 136/223 [00:00<00:00, 173.31it/s]Loading weights:  91%|█████████ | 203/223 [00:01<00:00, 272.41it/s]Loading weights: 100%|██████████| 223/223 [00:01<00:00, 212.07it/s]
+== dinov2_s14+ft aibangla k=500 seed=2 lr=3e-05 n=25000 steps=1955
+    step 391/1955 loss 1.148 val 0.8230
+    step 782/1955 loss 0.961 val 0.9005
+    step 1173/1955 loss 0.835 val 0.9200
+    step 1564/1955 loss 1.035 val 0.9355
+    step 1955/1955 loss 0.900 val 0.9425
+   -> val 0.9425 aibangla=0.9374 | 1178 img/s, peak 4.2 GB, 2.0 min (model load 7 s, train 107 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   4%|▎         | 8/223 [00:00<00:02, 79.59it/s]Loading weights:  13%|█▎        | 29/223 [00:00<00:01, 149.45it/s]Loading weights:  35%|███▍      | 77/223 [00:00<00:00, 279.01it/s]Loading weights:  47%|████▋     | 105/223 [00:00<00:00, 269.52it/s]Loading weights:  76%|███████▌  | 170/223 [00:00<00:00, 398.91it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 390.36it/s]
+== dinov2_s14+ft aibangla k=full seed=0 lr=3e-05 n=55885 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.190 val 0.8840
+    step 1000/2500 loss 1.196 val 0.8895
+    step 1500/2500 loss 0.917 val 0.9225
+    step 2000/2500 loss 0.838 val 0.9375
+    step 2500/2500 loss 0.792 val 0.9480
+   -> val 0.9480 banglalekha=0.9446 ekush=0.9630 aibangla=0.9440 | 1199 img/s, peak 4.2 GB, 2.6 min (model load 6 s, train 136 s, test+save 14 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  10%|█         | 23/223 [00:00<00:01, 164.90it/s]Loading weights:  35%|███▍      | 77/223 [00:00<00:00, 329.26it/s]Loading weights:  54%|█████▍    | 121/223 [00:00<00:00, 360.33it/s]Loading weights:  71%|███████▏  | 159/223 [00:00<00:00, 360.66it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 416.53it/s]
+== dinov2_s14+ft aibangla k=full seed=1 lr=3e-05 n=55885 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.290 val 0.8615
+    step 1000/2500 loss 1.105 val 0.9115
+    step 1500/2500 loss 0.912 val 0.9300
+    step 2000/2500 loss 0.769 val 0.9465
+    step 2500/2500 loss 0.772 val 0.9545
+   -> val 0.9545 banglalekha=0.9446 ekush=0.9615 aibangla=0.9483 | 1261 img/s, peak 4.2 GB, 2.4 min (model load 7 s, train 127 s, test+save 9 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6909.38it/s]
+== dinov2_s14+ft aibangla k=full seed=2 lr=3e-05 n=55885 steps=2500
+/home/users/antareep/workspace/experiments/spectrum-bangla-hcr/src/finetune.py:145: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+    step 500/2500 loss 1.197 val 0.8430
+    step 1000/2500 loss 0.999 val 0.8965
+    step 1500/2500 loss 1.030 val 0.9260
+    step 2000/2500 loss 0.848 val 0.9385
+    step 2500/2500 loss 0.891 val 0.9460
+   -> val 0.9460 banglalekha=0.9455 ekush=0.9622 aibangla=0.9441 | 1259 img/s, peak 4.2 GB, 2.3 min (model load 1 s, train 127 s, test+save 9 s)
