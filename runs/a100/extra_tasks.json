@@ -85,5 +85,26 @@
    "BHCR_FEATURES": "features_sw",
    "BHCR_RUNS": "runs/sw"
   }
+ },
+ {
+  "name": "sw_ft_dinov2b_lora",
+  "cmd": [
+   "scripts/run_finetune.py",
+   "--mode",
+   "main",
+   "--models",
+   "dinov2_b14",
+   "--methods",
+   "lora",
+   "--jobs",
+   "full:0,1,2",
+   "--lr-json",
+   "runs/ft_lrs.json"
+  ],
+  "cap": 8.5,
+  "env": {
+   "BHCR_DATA": "data/processed_sw",
+   "BHCR_RUNS": "runs/sw"
+  }
  }
 ]

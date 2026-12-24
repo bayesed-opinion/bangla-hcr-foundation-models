@@ -1,0 +1,96 @@
+systems: resnet50_in1k, vitb16_in21k, dinov2_s14, dinov2_b14, clip_b16, siglip_b16, mae_b16, clip_b16+ft, clip_b16+lora, cnn_scratch, dinov2_b14+ft, dinov2_b14+lora, dinov2_s14+ft, dinov2_s14+lora, mae_b16+ft, mae_b16+lora, resnet50_in1k+ft, siglip_b16+ft, siglip_b16+lora, vitb16_in21k+ft, vitb16_in21k+lora
+wrote /home/users/antareep/workspace/experiments/spectrum-bangla-hcr/notes/figures/confusion_pairs.png /home/users/antareep/workspace/experiments/spectrum-bangla-hcr/notes/figures/per_class_error.png
+
+Most-confused character pairs (in-domain test, full training data). Rate = mean of the two directed confusion rates (% of the true class's test images); share = % of all the system's errors. Trained systems: seeds pooled.
+
+
+### BanglaLekha
+
+| # | MAE probe (acc 92.5) | SigLIP probe (acc 91.6) | CNN (scratch) (acc 96.1) | ViT-B (IN-21k) full FT (acc 96.4) | DINOv2-B LoRA (acc 96.2) |
+|---|---|---|---|---|---|
+| 1 | ড–ভ (ḍa/bha) 7.9%, share 4.2% | ড–ভ (ḍa/bha) 7.9%, share 3.8% | ড–ভ (ḍa/bha) 5.6%, share 5.8% | ণ–ন (ṇa/na) 5.7%, share 6.4% | ণ–ন (ṇa/na) 5.5%, share 5.9% |
+| 2 | ণ–ন (ṇa/na) 5.4%, share 2.9% | ণ–ন (ṇa/na) 6.4%, share 3.0% | ণ–ন (ṇa/na) 5.6%, share 5.8% | ড–ভ (ḍa/bha) 4.4%, share 4.9% | ড–ভ (ḍa/bha) 4.4%, share 4.6% |
+| 3 | ম–স (ma/sa) 4.9%, share 2.6% | উ–ঊ (u/ū) 5.4%, share 2.6% | খ–থ (kha/tha) 3.6%, share 3.7% | খ–থ (kha/tha) 3.7%, share 4.1% | খ–থ (kha/tha) 3.3%, share 3.5% |
+| 4 | খ–থ (kha/tha) 4.1%, share 2.2% | ম–স (ma/sa) 5.2%, share 2.5% | চ–ঢ (ca/ḍha) 3.3%, share 3.4% | চ–ঢ (ca/ḍha) 3.5%, share 3.9% | চ–ঢ (ca/ḍha) 3.2%, share 3.4% |
+| 5 | চ–ঢ (ca/ḍha) 3.9%, share 2.1% | ই–ঈ (i/ī) 4.5%, share 2.2% | খ–ঘ (kha/gha) 2.9%, share 3.0% | খ–ঘ (kha/gha) 2.9%, share 3.3% | ঘ–য (gha/ya) 2.6%, share 2.8% |
+| 6 | ঙ–ভ (ṅa/bha) 3.5%, share 1.9% | ঙ–ভ (ṅa/bha) 3.5%, share 1.7% | ঘ–য (gha/ya) 2.7%, share 2.8% | ঋ–ধ (r̥/dha) 2.4%, share 2.7% | খ–ঘ (kha/gha) 2.6%, share 2.7% |
+| 7 | ঘ–য (gha/ya) 3.4%, share 1.8% | খ–থ (kha/tha) 3.4%, share 1.6% | ঙ–ভ (ṅa/bha) 2.6%, share 2.7% | ঘ–য (gha/ya) 2.4%, share 2.7% | ম–স (ma/sa) 2.4%, share 2.6% |
+| 8 | ম–শ (ma/śa) 3.4%, share 1.8% | চ–ঢ (ca/ḍha) 3.2%, share 1.5% | ম–স (ma/sa) 2.2%, share 2.3% | ম–স (ma/sa) 2.3%, share 2.6% | ঙ–ভ (ṅa/bha) 2.3%, share 2.5% |
+| 9 | উ–ঊ (u/ū) 3.4%, share 1.8% | থ–য (tha/ya) 3.0%, share 1.4% | উ–ঊ (u/ū) 2.1%, share 2.2% | ঙ–ভ (ṅa/bha) 2.2%, share 2.5% | থ–য (tha/ya) 2.2%, share 2.3% |
+| 10 | খ–ঘ (kha/gha) 3.2%, share 1.7% | ঠ–ধ (ṭha/dha) 2.9%, share 1.4% | ঋ–ধ (r̥/dha) 1.9%, share 2.0% | থ–য (tha/ya) 2.1%, share 2.4% | ঋ–ধ (r̥/dha) 2.1%, share 2.2% |
+
+Share of all errors in the top 10 pairs: MAE probe 23%, SigLIP probe 22%, CNN (scratch) 34%, ViT-B (IN-21k) full FT 36%, DINOv2-B LoRA 33% (of 1,225 possible pairs).
+
+### Ekush
+
+| # | MAE probe (acc 95.1) | SigLIP probe (acc 94.3) | CNN (scratch) (acc 97.7) | ViT-B (IN-21k) full FT (acc 97.9) | DINOv2-B LoRA (acc 97.7) |
+|---|---|---|---|---|---|
+| 1 | উ–ঊ (u/ū) 4.7%, share 3.7% | উ–ঊ (u/ū) 6.9%, share 4.7% | ণ–ন (ṇa/na) 4.1%, share 6.8% | ণ–ন (ṇa/na) 3.8%, share 7.1% | ণ–ন (ṇa/na) 3.6%, share 6.3% |
+| 2 | ড–ভ (ḍa/bha) 4.4%, share 3.6% | ড–ভ (ḍa/bha) 4.7%, share 3.3% | ঘ–য (gha/ya) 2.9%, share 4.8% | ঘ–য (gha/ya) 2.8%, share 5.0% | ঘ–য (gha/ya) 2.9%, share 5.0% |
+| 3 | ণ–ন (ṇa/na) 4.1%, share 3.3% | ণ–ন (ṇa/na) 4.4%, share 3.1% | উ–ঊ (u/ū) 2.7%, share 4.2% | উ–ঊ (u/ū) 2.5%, share 4.5% | য–ষ (ya/ṣa) 2.7%, share 4.5% |
+| 4 | য–ষ (ya/ṣa) 3.5%, share 2.9% | য–ষ (ya/ṣa) 4.3%, share 3.0% | য–ষ (ya/ṣa) 2.6%, share 4.3% | য–ষ (ya/ṣa) 2.3%, share 4.1% | উ–ঊ (u/ū) 2.4%, share 4.0% |
+| 5 | ঘ–য (gha/ya) 3.2%, share 2.5% | ঘ–য (gha/ya) 4.2%, share 2.8% | দ–প (da/pa) 2.1%, share 3.5% | দ–প (da/pa) 2.1%, share 3.8% | দ–প (da/pa) 1.9%, share 3.3% |
+| 6 | খ–থ (kha/tha) 3.1%, share 2.8% | ম–স (ma/sa) 3.1%, share 2.1% | ড–ভ (ḍa/bha) 1.8%, share 3.1% | ড–ভ (ḍa/bha) 1.8%, share 3.3% | ড–ভ (ḍa/bha) 1.9%, share 3.3% |
+| 7 | ম–স (ma/sa) 3.1%, share 2.5% | দ–প (da/pa) 3.1%, share 2.1% | খ–ঘ (kha/gha) 1.7%, share 2.8% | চ–ঢ (ca/ḍha) 1.6%, share 2.9% | অ–আ (a/ā) 1.5%, share 2.6% |
+| 8 | দ–প (da/pa) 2.6%, share 2.1% | খ–থ (kha/tha) 2.7%, share 2.0% | ম–স (ma/sa) 1.4%, share 2.4% | খ–ঘ (kha/gha) 1.5%, share 2.7% | ম–স (ma/sa) 1.5%, share 2.6% |
+| 9 | অ–আ (a/ā) 2.5%, share 2.1% | ই–ঈ (i/ī) 2.5%, share 1.8% | চ–ঢ (ca/ḍha) 1.4%, share 2.3% | ম–স (ma/sa) 1.4%, share 2.7% | ঙ–ভ (ṅa/bha) 1.4%, share 2.5% |
+| 10 | থ–য (tha/ya) 2.4%, share 2.1% | থ–য (tha/ya) 2.4%, share 1.8% | ঙ–ভ (ṅa/bha) 1.3%, share 2.2% | ঙ–ভ (ṅa/bha) 1.2%, share 2.3% | চ–ঢ (ca/ḍha) 1.4%, share 2.4% |
+
+Share of all errors in the top 10 pairs: MAE probe 27%, SigLIP probe 27%, CNN (scratch) 36%, ViT-B (IN-21k) full FT 38%, DINOv2-B LoRA 37% (of 1,225 possible pairs).
+
+### AIBangla
+
+| # | MAE probe (acc 86.6) | SigLIP probe (acc 85.2) | CNN (scratch) (acc 93.6) | ViT-B (IN-21k) full FT (acc 94.7) | DINOv2-B LoRA (acc 94.1) |
+|---|---|---|---|---|---|
+| 1 | ড–ভ (ḍa/bha) 6.6%, share 2.0% | ড–ভ (ḍa/bha) 8.0%, share 2.2% | ণ–ন (ṇa/na) 5.9%, share 3.7% | ণ–ন (ṇa/na) 5.0%, share 3.7% | ণ–ন (ṇa/na) 5.3%, share 3.5% |
+| 2 | খ–থ (kha/tha) 6.0%, share 1.9% | ণ–ন (ṇa/na) 6.6%, share 1.8% | ড–ড় (ḍa/ṛa) 4.1%, share 2.5% | ড–ভ (ḍa/bha) 3.8%, share 3.0% | ঢ–ঢ় (ḍha/ṛha) 4.3%, share 3.0% |
+| 3 | ণ–ন (ṇa/na) 5.8%, share 1.7% | ই–ঈ (i/ī) 6.4%, share 1.7% | য–ষ (ya/ṣa) 4.0%, share 2.5% | খ–থ (kha/tha) 3.8%, share 3.0% | ড–ভ (ḍa/bha) 4.0%, share 2.8% |
+| 4 | ই–ঈ (i/ī) 5.4%, share 1.6% | ম–স (ma/sa) 6.1%, share 1.6% | ড–ভ (ḍa/bha) 3.8%, share 2.4% | ঢ–ঢ় (ḍha/ṛha) 3.8%, share 2.9% | য–ষ (ya/ṣa) 4.0%, share 2.7% |
+| 5 | ম–স (ma/sa) 5.1%, share 1.5% | য–ষ (ya/ṣa) 5.8%, share 1.5% | খ–থ (kha/tha) 3.8%, share 2.5% | ড–ড় (ḍa/ṛa) 3.7%, share 2.8% | ম–স (ma/sa) 4.0%, share 2.6% |
+| 6 | ঢ–ঢ় (ḍha/ṛha) 4.7%, share 1.4% | উ–ঊ (u/ū) 5.2%, share 1.4% | ঢ–ঢ় (ḍha/ṛha) 3.7%, share 2.4% | য–ষ (ya/ṣa) 3.4%, share 2.5% | ড–ড় (ḍa/ṛa) 3.9%, share 2.6% |
+| 7 | ড–ড় (ḍa/ṛa) 4.4%, share 1.3% | ঢ–ঢ় (ḍha/ṛha) 5.2%, share 1.4% | চ–ঢ (ca/ḍha) 3.1%, share 1.9% | ম–স (ma/sa) 2.8%, share 2.1% | খ–থ (kha/tha) 3.9%, share 2.7% |
+| 8 | উ–ঊ (u/ū) 4.0%, share 1.2% | ত–ভ (ta/bha) 5.1%, share 1.4% | ম–স (ma/sa) 3.0%, share 1.8% | খ–ঘ (kha/gha) 2.7%, share 2.1% | খ–ঘ (kha/gha) 3.5%, share 2.5% |
+| 9 | ঘ–য (gha/ya) 3.9%, share 1.2% | খ–থ (kha/tha) 5.0%, share 1.4% | খ–ঘ (kha/gha) 2.7%, share 1.7% | চ–ঢ (ca/ḍha) 2.5%, share 1.8% | চ–ঢ (ca/ḍha) 2.5%, share 1.6% |
+| 10 | ক–ফ (ka/pha) 3.8%, share 1.1% | ড–ড় (ḍa/ṛa) 4.4%, share 1.2% | ব–র (ba/ra) 2.4%, share 1.5% | ঘ–য (gha/ya) 2.3%, share 1.7% | ট–ঠ (ṭa/ṭha) 2.4%, share 1.6% |
+
+Share of all errors in the top 10 pairs: MAE probe 15%, SigLIP probe 16%, CNN (scratch) 23%, ViT-B (IN-21k) full FT 26%, DINOv2-B LoRA 26% (of 1,225 possible pairs).
+
+
+Do different systems, and different datasets, fail in the same places?
+
+Per-class error rates: Spearman correlation between systems (same dataset). Top-10 confused pairs: overlap (|A∩B| of 10).
+
+- **BanglaLekha** (21 systems): per-class error rho median 0.90 (range 0.79–0.98); top-10 overlap median 9 (range 6–10); pairs in every system's top 10: খ–থ, চ–ঢ, ড–ভ, ণ–ন, ম–স
+- **Ekush** (21 systems): per-class error rho median 0.90 (range 0.74–0.98); top-10 overlap median 8 (range 6–10); pairs in every system's top 10: উ–ঊ, ঘ–য, ড–ভ, ণ–ন, ম–স, য–ষ
+- **AIBangla** (21 systems): per-class error rho median 0.85 (range 0.61–0.96); top-10 overlap median 7 (range 4–10); pairs in every system's top 10: খ–থ, ড–ভ, ণ–ন
+
+Same system, different datasets (per-class error rho; top-10 overlap):
+
+- MAE probe: BanglaLekha–Ekush rho 0.77, overlap 6; BanglaLekha–AIBangla rho 0.64, overlap 6; Ekush–AIBangla rho 0.60, overlap 6
+- SigLIP probe: BanglaLekha–Ekush rho 0.82, overlap 7; BanglaLekha–AIBangla rho 0.63, overlap 6; Ekush–AIBangla rho 0.60, overlap 7
+- CNN (scratch): BanglaLekha–Ekush rho 0.77, overlap 8; BanglaLekha–AIBangla rho 0.55, overlap 6; Ekush–AIBangla rho 0.45, overlap 6
+- ViT-B (IN-21k) full FT: BanglaLekha–Ekush rho 0.74, overlap 7; BanglaLekha–AIBangla rho 0.64, overlap 7; Ekush–AIBangla rho 0.55, overlap 7
+- DINOv2-B LoRA: BanglaLekha–Ekush rho 0.72, overlap 6; BanglaLekha–AIBangla rho 0.52, overlap 6; Ekush–AIBangla rho 0.50, overlap 5
+
+Hardest classes (mean accuracy over all systems and datasets): য (ya) 85.1%, খ (kha) 87.2%, ভ (bha) 88.1%, ম (ma) 88.2%, স (sa) 88.4%, ন (na) 89.8%, ঘ (gha) 90.2%, থ (tha) 90.8%
+Easiest: ং (ṁ (anusvara)) 97.3%, ঃ (ḥ (visarga)) 97.6%, ঞ (ña) 97.7%, ঁ (m̐ (candrabindu)) 98.0%, ৎ (t (khanda ta)) 98.2%
+
+
+Per-class accuracy lost under domain shift: (trained on the test set's own dataset) minus (trained on another dataset), averaged over the two other training sets. Largest drops:
+
+- MAE probe, tested on BanglaLekha: mean drop 5.3 pts; worst ছ (cha) −18 → 78%, স (sa) −16 → 68%, য (ya) −14 → 71%, অ (a) −13 → 82%, ড (ḍa) −13 → 79%
+- MAE probe, tested on Ekush: mean drop 6.7 pts; worst ড (ḍa) −22 → 71%, স (sa) −19 → 70%, অ (a) −14 → 80%, ম (ma) −14 → 77%, শ (śa) −13 → 82%
+- MAE probe, tested on AIBangla: mean drop 15.2 pts; worst শ (śa) −37 → 50%, অ (a) −34 → 57%, হ (ha) −28 → 64%, ভ (bha) −26 → 57%, খ (kha) −26 → 46%
+- SigLIP probe, tested on BanglaLekha: mean drop 4.3 pts; worst ম (ma) −12 → 68%, ঊ (ū) −11 → 80%, ঘ (gha) −11 → 72%, উ (u) −9 → 78%, খ (kha) −9 → 75%
+- SigLIP probe, tested on Ekush: mean drop 5.0 pts; worst ঘ (gha) −14 → 75%, ম (ma) −14 → 74%, ড (ḍa) −13 → 80%, স (sa) −12 → 77%, অ (a) −10 → 83%
+- SigLIP probe, tested on AIBangla: mean drop 11.7 pts; worst ই (i) −24 → 60%, ন (na) −24 → 56%, খ (kha) −21 → 51%, অ (a) −20 → 67%, শ (śa) −20 → 64%
+- CNN (scratch), tested on BanglaLekha: mean drop 2.1 pts; worst ষ (ṣa) −6 → 89%, ম (ma) −6 → 84%, স (sa) −6 → 89%, শ (śa) −5 → 92%, ঘ (gha) −5 → 88%
+- CNN (scratch), tested on Ekush: mean drop 2.2 pts; worst ভ (bha) −8 → 86%, শ (śa) −7 → 92%, য (ya) −7 → 83%, ঁ (m̐ (candrabindu)) −6 → 94%, অ (a) −5 → 93%
+- CNN (scratch), tested on AIBangla: mean drop 11.6 pts; worst য (ya) −22 → 65%, ম (ma) −21 → 69%, খ (kha) −21 → 69%, ন (na) −19 → 68%, শ (śa) −17 → 76%
+- ViT-B (IN-21k) full FT, tested on BanglaLekha: mean drop 1.6 pts; worst ম (ma) −5 → 87%, প (pa) −4 → 93%, ঞ (ña) −4 → 96%, ড (ḍa) −3 → 92%, স (sa) −3 → 90%
+- ViT-B (IN-21k) full FT, tested on Ekush: mean drop 1.3 pts; worst ভ (bha) −5 → 90%, ড (ḍa) −5 → 93%, য (ya) −4 → 84%, ঘ (gha) −4 → 91%, শ (śa) −3 → 96%
+- ViT-B (IN-21k) full FT, tested on AIBangla: mean drop 9.2 pts; worst ন (na) −19 → 70%, ম (ma) −19 → 73%, য (ya) −18 → 70%, ড় (ṛa) −17 → 75%, ব (ba) −15 → 77%
+- DINOv2-B LoRA, tested on BanglaLekha: mean drop 1.3 pts; worst ম (ma) −5 → 86%, ঊ (ū) −4 → 94%, ধ (dha) −3 → 89%, ঞ (ña) −3 → 96%, স (sa) −3 → 93%
+- DINOv2-B LoRA, tested on Ekush: mean drop 0.9 pts; worst ঁ (m̐ (candrabindu)) −4 → 95%, ভ (bha) −4 → 90%, শ (śa) −3 → 95%, য (ya) −3 → 85%, ড (ḍa) −2 → 95%
+- DINOv2-B LoRA, tested on AIBangla: mean drop 8.1 pts; worst য (ya) −20 → 70%, ন (na) −17 → 71%, ড় (ṛa) −15 → 76%, ম (ma) −14 → 75%, হ (ha) −13 → 83%
+

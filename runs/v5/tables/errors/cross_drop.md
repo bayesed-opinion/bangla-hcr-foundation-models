@@ -9,3 +9,9 @@ Per-class accuracy lost under domain shift: (trained on the test set's own datas
 - CNN (scratch), tested on BanglaLekha: mean drop 2.1 pts; worst ষ (ṣa) −6 → 89%, ম (ma) −6 → 84%, স (sa) −6 → 89%, শ (śa) −5 → 92%, ঘ (gha) −5 → 88%
 - CNN (scratch), tested on Ekush: mean drop 2.2 pts; worst ভ (bha) −8 → 86%, শ (śa) −7 → 92%, য (ya) −7 → 83%, ঁ (m̐ (candrabindu)) −6 → 94%, অ (a) −5 → 93%
 - CNN (scratch), tested on AIBangla: mean drop 11.6 pts; worst য (ya) −22 → 65%, ম (ma) −21 → 69%, খ (kha) −21 → 69%, ন (na) −19 → 68%, শ (śa) −17 → 76%
+- ViT-B (IN-21k) full FT, tested on BanglaLekha: mean drop 1.6 pts; worst ম (ma) −5 → 87%, প (pa) −4 → 93%, ঞ (ña) −4 → 96%, ড (ḍa) −3 → 92%, স (sa) −3 → 90%
+- ViT-B (IN-21k) full FT, tested on Ekush: mean drop 1.3 pts; worst ভ (bha) −5 → 90%, ড (ḍa) −5 → 93%, য (ya) −4 → 84%, ঘ (gha) −4 → 91%, শ (śa) −3 → 96%
+- ViT-B (IN-21k) full FT, tested on AIBangla: mean drop 9.2 pts; worst ন (na) −19 → 70%, ম (ma) −19 → 73%, য (ya) −18 → 70%, ড় (ṛa) −17 → 75%, ব (ba) −15 → 77%
+- DINOv2-B LoRA, tested on BanglaLekha: mean drop 1.3 pts; worst ম (ma) −5 → 86%, ঊ (ū) −4 → 94%, ধ (dha) −3 → 89%, ঞ (ña) −3 → 96%, স (sa) −3 → 93%
+- DINOv2-B LoRA, tested on Ekush: mean drop 0.9 pts; worst ঁ (m̐ (candrabindu)) −4 → 95%, ভ (bha) −4 → 90%, শ (śa) −3 → 95%, য (ya) −3 → 85%, ড (ḍa) −2 → 95%
+- DINOv2-B LoRA, tested on AIBangla: mean drop 8.1 pts; worst য (ya) −20 → 70%, ন (na) −17 → 71%, ড় (ṛa) −15 → 76%, ম (ma) −14 → 75%, হ (ha) −13 → 83%
