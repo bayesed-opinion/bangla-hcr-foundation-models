@@ -1,0 +1,213 @@
+GPU memory capped at 6.2 GB of 85 GB
+startup: data on GPU after 4 s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+== vitb16_in21k+lora ekush k=1 seed=0 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.711 val 0.3595
+    step 160/400 loss 0.705 val 0.3840
+    step 240/400 loss 0.704 val 0.3880
+    step 320/400 loss 0.703 val 0.3995
+    step 400/400 loss 0.703 val 0.3950
+   -> val 0.3995 ekush=0.3951 | 1149 img/s, peak 3.7 GB, 1.3 min (model load 30 s, train 38 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=1 seed=1 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.711 val 0.3645
+    step 160/400 loss 0.705 val 0.3940
+    step 240/400 loss 0.704 val 0.4035
+    step 320/400 loss 0.703 val 0.4095
+    step 400/400 loss 0.703 val 0.4080
+   -> val 0.4095 ekush=0.4143 | 1148 img/s, peak 3.7 GB, 0.6 min (model load 3 s, train 23 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=1 seed=2 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.711 val 0.3550
+    step 160/400 loss 0.705 val 0.3905
+    step 240/400 loss 0.703 val 0.3915
+    step 320/400 loss 0.703 val 0.3865
+    step 400/400 loss 0.703 val 0.3895
+   -> val 0.3915 ekush=0.3784 | 1149 img/s, peak 3.7 GB, 0.6 min (model load 3 s, train 23 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=2 seed=0 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.737 val 0.4520
+    step 160/400 loss 0.710 val 0.5240
+    step 240/400 loss 0.705 val 0.5460
+    step 320/400 loss 0.705 val 0.5480
+    step 400/400 loss 0.704 val 0.5475
+   -> val 0.5480 ekush=0.5450 | 1122 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 23 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=2 seed=1 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.727 val 0.5400
+    step 160/400 loss 0.709 val 0.5815
+    step 240/400 loss 0.705 val 0.5920
+    step 320/400 loss 0.704 val 0.5985
+    step 400/400 loss 0.704 val 0.5990
+   -> val 0.5990 ekush=0.6057 | 1136 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 23 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=2 seed=2 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.722 val 0.4705
+    step 160/400 loss 0.709 val 0.5295
+    step 240/400 loss 0.705 val 0.5320
+    step 320/400 loss 0.704 val 0.5405
+    step 400/400 loss 0.704 val 0.5440
+   -> val 0.5440 ekush=0.5369 | 1124 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 23 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=5 seed=0 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.763 val 0.7210
+    step 160/400 loss 0.714 val 0.7775
+    step 240/400 loss 0.708 val 0.7995
+    step 320/400 loss 0.707 val 0.8035
+    step 400/400 loss 0.706 val 0.8070
+   -> val 0.8070 ekush=0.8046 | 937 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=5 seed=1 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.772 val 0.6730
+    step 160/400 loss 0.720 val 0.7460
+    step 240/400 loss 0.709 val 0.7750
+    step 320/400 loss 0.707 val 0.7740
+    step 400/400 loss 0.706 val 0.7765
+   -> val 0.7765 ekush=0.7881 | 950 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=5 seed=2 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.770 val 0.6975
+    step 160/400 loss 0.715 val 0.7595
+    step 240/400 loss 0.709 val 0.7765
+    step 320/400 loss 0.707 val 0.7820
+    step 400/400 loss 0.706 val 0.7795
+   -> val 0.7820 ekush=0.7805 | 928 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=10 seed=0 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.849 val 0.8125
+    step 160/400 loss 0.751 val 0.8570
+    step 240/400 loss 0.714 val 0.8845
+    step 320/400 loss 0.711 val 0.8825
+    step 400/400 loss 0.711 val 0.8845
+   -> val 0.8845 ekush=0.8827 | 953 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=10 seed=1 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.850 val 0.7600
+    step 160/400 loss 0.738 val 0.8575
+    step 240/400 loss 0.714 val 0.8805
+    step 320/400 loss 0.710 val 0.8835
+    step 400/400 loss 0.709 val 0.8820
+   -> val 0.8835 ekush=0.8837 | 930 img/s, peak 4.5 GB, 0.7 min (model load 3 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=10 seed=2 lr=0.002 n=500 steps=400
+    step 80/400 loss 0.868 val 0.8105
+    step 160/400 loss 0.752 val 0.8435
+    step 240/400 loss 0.715 val 0.8775
+    step 320/400 loss 0.712 val 0.8875
+    step 400/400 loss 0.709 val 0.8875
+   -> val 0.8875 ekush=0.8832 | 939 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=20 seed=0 lr=0.002 n=1000 steps=400
+    step 80/400 loss 0.937 val 0.8155
+    step 160/400 loss 0.803 val 0.8825
+    step 240/400 loss 0.728 val 0.9225
+    step 320/400 loss 0.716 val 0.9265
+    step 400/400 loss 0.715 val 0.9315
+   -> val 0.9315 ekush=0.9263 | 931 img/s, peak 4.5 GB, 0.7 min (model load 3 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=20 seed=1 lr=0.002 n=1000 steps=400
+    step 80/400 loss 0.934 val 0.8515
+    step 160/400 loss 0.771 val 0.8915
+    step 240/400 loss 0.742 val 0.9285
+    step 320/400 loss 0.715 val 0.9375
+    step 400/400 loss 0.715 val 0.9360
+   -> val 0.9375 ekush=0.9321 | 897 img/s, peak 4.5 GB, 0.7 min (model load 3 s, train 29 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=20 seed=2 lr=0.002 n=1000 steps=400
+    step 80/400 loss 0.939 val 0.8085
+    step 160/400 loss 0.774 val 0.9010
+    step 240/400 loss 0.724 val 0.9235
+    step 320/400 loss 0.717 val 0.9335
+    step 400/400 loss 0.713 val 0.9330
+   -> val 0.9335 ekush=0.9310 | 950 img/s, peak 4.5 GB, 0.7 min (model load 4 s, train 27 s, test+save 9 s)
+== vitb16_in21k+lora ekush k=50 seed=0 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.099 val 0.8730
+    step 160/400 loss 0.892 val 0.9115
+    step 240/400 loss 0.779 val 0.9285
+    step 320/400 loss 0.755 val 0.9505
+    step 400/400 loss 0.730 val 0.9525
+   -> val 0.9525 ekush=0.9523 | 903 img/s, peak 4.5 GB, 0.7 min (model load 4 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=50 seed=1 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.025 val 0.8685
+    step 160/400 loss 0.946 val 0.9070
+    step 240/400 loss 0.762 val 0.9415
+    step 320/400 loss 0.732 val 0.9550
+    step 400/400 loss 0.725 val 0.9535
+   -> val 0.9550 ekush=0.9519 | 877 img/s, peak 4.5 GB, 1.0 min (model load 5 s, train 48 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=50 seed=2 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.055 val 0.8705
+    step 160/400 loss 0.811 val 0.9340
+    step 240/400 loss 0.798 val 0.9415
+    step 320/400 loss 0.728 val 0.9540
+    step 400/400 loss 0.728 val 0.9585
+   -> val 0.9585 ekush=0.9557 | 919 img/s, peak 4.5 GB, 0.7 min (model load 7 s, train 29 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=100 seed=0 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.031 val 0.8795
+    step 160/400 loss 0.858 val 0.9095
+    step 240/400 loss 0.787 val 0.9545
+    step 320/400 loss 0.768 val 0.9595
+    step 400/400 loss 0.755 val 0.9635
+   -> val 0.9635 ekush=0.9610 | 929 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=100 seed=1 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.359 val 0.8345
+    step 160/400 loss 0.943 val 0.9270
+    step 240/400 loss 0.851 val 0.9470
+    step 320/400 loss 0.754 val 0.9580
+    step 400/400 loss 0.754 val 0.9625
+   -> val 0.9625 ekush=0.9620 | 940 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 27 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=100 seed=2 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.189 val 0.8405
+    step 160/400 loss 0.910 val 0.9335
+    step 240/400 loss 0.820 val 0.9490
+    step 320/400 loss 0.794 val 0.9585
+    step 400/400 loss 0.750 val 0.9650
+   -> val 0.9650 ekush=0.9645 | 923 img/s, peak 4.5 GB, 0.6 min (model load 3 s, train 28 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=200 seed=0 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.008 val 0.9055
+    step 314/785 loss 0.966 val 0.9295
+    step 471/785 loss 0.786 val 0.9465
+    step 628/785 loss 0.749 val 0.9675
+    step 785/785 loss 0.740 val 0.9690
+   -> val 0.9690 ekush=0.9704 | 997 img/s, peak 4.5 GB, 1.0 min (model load 3 s, train 50 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=200 seed=1 lr=0.002 n=10000 steps=785
+    step 157/785 loss 0.961 val 0.9230
+    step 314/785 loss 0.931 val 0.9490
+    step 471/785 loss 0.768 val 0.9560
+    step 628/785 loss 0.734 val 0.9640
+    step 785/785 loss 0.763 val 0.9660
+   -> val 0.9660 ekush=0.9692 | 1001 img/s, peak 4.5 GB, 1.0 min (model load 3 s, train 50 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=200 seed=2 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.083 val 0.9015
+    step 314/785 loss 0.935 val 0.9350
+    step 471/785 loss 0.777 val 0.9630
+    step 628/785 loss 0.789 val 0.9650
+    step 785/785 loss 0.724 val 0.9660
+   -> val 0.9660 ekush=0.9692 | 1010 img/s, peak 4.5 GB, 1.0 min (model load 3 s, train 50 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=500 seed=0 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 0.917 val 0.9370
+    step 782/1955 loss 0.955 val 0.9585
+    step 1173/1955 loss 0.784 val 0.9685
+    step 1564/1955 loss 0.751 val 0.9765
+    step 1955/1955 loss 0.796 val 0.9785
+   -> val 0.9785 ekush=0.9758 | 1060 img/s, peak 4.5 GB, 2.2 min (model load 3 s, train 118 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=500 seed=1 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 0.951 val 0.9305
+    step 782/1955 loss 0.917 val 0.9355
+    step 1173/1955 loss 0.764 val 0.9670
+    step 1564/1955 loss 0.746 val 0.9715
+    step 1955/1955 loss 0.712 val 0.9745
+   -> val 0.9745 ekush=0.9746 | 1060 img/s, peak 4.5 GB, 2.2 min (model load 3 s, train 118 s, test+save 9 s)
+== vitb16_in21k+lora ekush k=500 seed=2 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 0.975 val 0.9355
+    step 782/1955 loss 0.957 val 0.9595
+    step 1173/1955 loss 0.925 val 0.9705
+    step 1564/1955 loss 0.821 val 0.9740
+    step 1955/1955 loss 0.716 val 0.9745
+   -> val 0.9745 ekush=0.9751 | 1067 img/s, peak 4.5 GB, 2.3 min (model load 10 s, train 120 s, test+save 8 s)
+== vitb16_in21k+lora ekush k=full seed=0 lr=0.002 n=107476 steps=2500
+    step 500/2500 loss 0.951 val 0.9420
+    step 1000/2500 loss 0.922 val 0.9455
+    step 1500/2500 loss 0.767 val 0.9685
+    step 2000/2500 loss 0.831 val 0.9780
+    step 2500/2500 loss 0.795 val 0.9795
+   -> val 0.9795 banglalekha=0.9478 ekush=0.9774 aibangla=0.8479 | 1070 img/s, peak 4.6 GB, 2.9 min (model load 3 s, train 150 s, test+save 21 s)
+== vitb16_in21k+lora ekush k=full seed=1 lr=0.002 n=107476 steps=2500
+    step 500/2500 loss 0.960 val 0.9410
+    step 1000/2500 loss 0.806 val 0.9525
+    step 1500/2500 loss 0.876 val 0.9605
+    step 2000/2500 loss 0.789 val 0.9760
+    step 2500/2500 loss 0.781 val 0.9780
+   -> val 0.9780 banglalekha=0.9469 ekush=0.9778 aibangla=0.8483 | 1070 img/s, peak 4.6 GB, 2.9 min (model load 5 s, train 151 s, test+save 17 s)
+== vitb16_in21k+lora ekush k=full seed=2 lr=0.002 n=107476 steps=2500
+    step 500/2500 loss 0.854 val 0.9435
+    step 1000/2500 loss 0.853 val 0.9620
+    step 1500/2500 loss 0.866 val 0.9685
+    step 2000/2500 loss 0.880 val 0.9755
+    step 2500/2500 loss 0.811 val 0.9780
+   -> val 0.9780 banglalekha=0.9472 ekush=0.9768 aibangla=0.8537 | 1073 img/s, peak 4.6 GB, 2.8 min (model load 3 s, train 149 s, test+save 17 s)
