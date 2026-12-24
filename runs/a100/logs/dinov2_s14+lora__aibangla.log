@@ -1,0 +1,242 @@
+GPU memory capped at 4.8 GB of 85 GB
+startup: data on GPU after 5 s
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:32,  6.93it/s]Loading weights:   6%|▋         | 14/223 [00:00<00:03, 62.25it/s]Loading weights:  13%|█▎        | 28/223 [00:00<00:02, 89.65it/s]Loading weights:  26%|██▌       | 58/223 [00:00<00:01, 132.12it/s]Loading weights:  52%|█████▏    | 116/223 [00:00<00:00, 258.63it/s]Loading weights:  84%|████████▍ | 188/223 [00:00<00:00, 383.64it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 286.72it/s]
+== dinov2_s14+lora aibangla k=1 seed=0 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.716 val 0.2295
+    step 160/400 loss 0.704 val 0.2550
+    step 240/400 loss 0.704 val 0.2585
+    step 320/400 loss 0.703 val 0.2600
+    step 400/400 loss 0.703 val 0.2600
+   -> val 0.2600 aibangla=0.2554 | 962 img/s, peak 2.7 GB, 2.7 min (model load 93 s, train 66 s, test+save 5 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 49/223 [00:00<00:00, 478.83it/s]Loading weights:  45%|████▍     | 100/223 [00:00<00:00, 476.80it/s]Loading weights:  66%|██████▋   | 148/223 [00:00<00:00, 412.73it/s]Loading weights:  86%|████████▌ | 191/223 [00:00<00:00, 363.20it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 365.07it/s]
+== dinov2_s14+lora aibangla k=1 seed=1 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.713 val 0.2300
+    step 160/400 loss 0.705 val 0.2485
+    step 240/400 loss 0.703 val 0.2550
+    step 320/400 loss 0.703 val 0.2530
+    step 400/400 loss 0.703 val 0.2540
+   -> val 0.2550 aibangla=0.2482 | 1140 img/s, peak 2.7 GB, 0.5 min (model load 5 s, train 23 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   9%|▊         | 19/223 [00:00<00:01, 161.46it/s]Loading weights:  17%|█▋        | 38/223 [00:00<00:01, 125.60it/s]Loading weights:  43%|████▎     | 95/223 [00:00<00:00, 265.38it/s]Loading weights:  63%|██████▎   | 140/223 [00:00<00:00, 308.97it/s]Loading weights:  90%|█████████ | 201/223 [00:00<00:00, 365.38it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 336.58it/s]
+== dinov2_s14+lora aibangla k=1 seed=2 lr=0.002 n=50 steps=400
+    step 80/400 loss 0.714 val 0.2015
+    step 160/400 loss 0.704 val 0.2195
+    step 240/400 loss 0.704 val 0.2170
+    step 320/400 loss 0.703 val 0.2240
+    step 400/400 loss 0.703 val 0.2215
+   -> val 0.2240 aibangla=0.2363 | 1240 img/s, peak 2.7 GB, 0.5 min (model load 3 s, train 23 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4500.56it/s]
+== dinov2_s14+lora aibangla k=2 seed=0 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.919 val 0.2520
+    step 160/400 loss 0.715 val 0.3405
+    step 240/400 loss 0.707 val 0.3565
+    step 320/400 loss 0.705 val 0.3560
+    step 400/400 loss 0.705 val 0.3575
+   -> val 0.3575 aibangla=0.3694 | 961 img/s, peak 3.3 GB, 0.5 min (model load 2 s, train 28 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:  11%|█         | 24/223 [00:00<00:00, 237.46it/s]Loading weights:  32%|███▏      | 72/223 [00:00<00:00, 376.05it/s]Loading weights:  60%|█████▉    | 133/223 [00:00<00:00, 451.22it/s]Loading weights:  80%|███████▉  | 178/223 [00:00<00:00, 401.62it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 447.24it/s]
+== dinov2_s14+lora aibangla k=2 seed=1 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.750 val 0.3185
+    step 160/400 loss 0.714 val 0.3635
+    step 240/400 loss 0.706 val 0.3745
+    step 320/400 loss 0.705 val 0.3725
+    step 400/400 loss 0.704 val 0.3755
+   -> val 0.3755 aibangla=0.3904 | 1067 img/s, peak 3.3 GB, 0.5 min (model load 3 s, train 24 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4845.44it/s]
+== dinov2_s14+lora aibangla k=2 seed=2 lr=0.002 n=100 steps=400
+    step 80/400 loss 0.764 val 0.2930
+    step 160/400 loss 0.716 val 0.3460
+    step 240/400 loss 0.705 val 0.3890
+    step 320/400 loss 0.705 val 0.3890
+    step 400/400 loss 0.704 val 0.3895
+   -> val 0.3895 aibangla=0.3851 | 651 img/s, peak 3.3 GB, 0.7 min (model load 1 s, train 38 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   0%|          | 1/223 [00:00<00:23,  9.29it/s]Loading weights:  16%|█▌        | 35/223 [00:00<00:00, 197.57it/s]Loading weights:  34%|███▍      | 76/223 [00:00<00:00, 278.68it/s]Loading weights:  56%|█████▌    | 125/223 [00:00<00:00, 322.52it/s]Loading weights:  88%|████████▊ | 196/223 [00:00<00:00, 430.19it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 371.38it/s]
+== dinov2_s14+lora aibangla k=5 seed=0 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.799 val 0.4855
+    step 160/400 loss 0.744 val 0.5495
+    step 240/400 loss 0.714 val 0.5920
+    step 320/400 loss 0.710 val 0.5940
+    step 400/400 loss 0.709 val 0.5955
+   -> val 0.5955 aibangla=0.5959 | 1208 img/s, peak 3.3 GB, 0.5 min (model load 4 s, train 23 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8057.98it/s]
+== dinov2_s14+lora aibangla k=5 seed=1 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.832 val 0.4745
+    step 160/400 loss 0.742 val 0.5685
+    step 240/400 loss 0.713 val 0.5965
+    step 320/400 loss 0.710 val 0.6080
+    step 400/400 loss 0.710 val 0.6070
+   -> val 0.6080 aibangla=0.6138 | 1214 img/s, peak 3.3 GB, 0.4 min (model load 2 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7634.35it/s]
+== dinov2_s14+lora aibangla k=5 seed=2 lr=0.002 n=250 steps=400
+    step 80/400 loss 0.819 val 0.4615
+    step 160/400 loss 0.749 val 0.5330
+    step 240/400 loss 0.714 val 0.5695
+    step 320/400 loss 0.710 val 0.5790
+    step 400/400 loss 0.710 val 0.5760
+   -> val 0.5790 aibangla=0.5892 | 1177 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 22 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7647.08it/s]
+== dinov2_s14+lora aibangla k=10 seed=0 lr=0.002 n=500 steps=400
+    step 80/400 loss 1.020 val 0.5860
+    step 160/400 loss 0.827 val 0.6655
+    step 240/400 loss 0.742 val 0.7130
+    step 320/400 loss 0.721 val 0.7425
+    step 400/400 loss 0.722 val 0.7465
+   -> val 0.7465 aibangla=0.7402 | 1197 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8171.53it/s]
+== dinov2_s14+lora aibangla k=10 seed=1 lr=0.002 n=500 steps=400
+    step 80/400 loss 1.112 val 0.5560
+    step 160/400 loss 0.812 val 0.6295
+    step 240/400 loss 0.754 val 0.6915
+    step 320/400 loss 0.724 val 0.6965
+    step 400/400 loss 0.717 val 0.7055
+   -> val 0.7055 aibangla=0.7248 | 1215 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 9052.31it/s]
+== dinov2_s14+lora aibangla k=10 seed=2 lr=0.002 n=500 steps=400
+    step 80/400 loss 1.070 val 0.6260
+    step 160/400 loss 0.862 val 0.6760
+    step 240/400 loss 0.741 val 0.7420
+    step 320/400 loss 0.721 val 0.7640
+    step 400/400 loss 0.722 val 0.7650
+   -> val 0.7650 aibangla=0.7512 | 1179 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 22 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8288.99it/s]
+== dinov2_s14+lora aibangla k=20 seed=0 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.610 val 0.6650
+    step 160/400 loss 1.024 val 0.7375
+    step 240/400 loss 0.777 val 0.7885
+    step 320/400 loss 0.747 val 0.8200
+    step 400/400 loss 0.735 val 0.8255
+   -> val 0.8255 aibangla=0.8146 | 1206 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6965.73it/s]
+== dinov2_s14+lora aibangla k=20 seed=1 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.550 val 0.6385
+    step 160/400 loss 1.023 val 0.7225
+    step 240/400 loss 0.831 val 0.7685
+    step 320/400 loss 0.752 val 0.8020
+    step 400/400 loss 0.739 val 0.8065
+   -> val 0.8065 aibangla=0.8066 | 1198 img/s, peak 3.3 GB, 0.4 min (model load 2 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7296.38it/s]
+== dinov2_s14+lora aibangla k=20 seed=2 lr=0.002 n=1000 steps=400
+    step 80/400 loss 1.387 val 0.6630
+    step 160/400 loss 0.903 val 0.7485
+    step 240/400 loss 0.823 val 0.7900
+    step 320/400 loss 0.748 val 0.8155
+    step 400/400 loss 0.740 val 0.8190
+   -> val 0.8190 aibangla=0.8203 | 1192 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6891.46it/s]
+== dinov2_s14+lora aibangla k=50 seed=0 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.617 val 0.6945
+    step 160/400 loss 1.114 val 0.8035
+    step 240/400 loss 0.953 val 0.8495
+    step 320/400 loss 0.816 val 0.8695
+    step 400/400 loss 0.799 val 0.8665
+   -> val 0.8695 aibangla=0.8637 | 1189 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 22 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7355.13it/s]
+== dinov2_s14+lora aibangla k=50 seed=1 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.769 val 0.6265
+    step 160/400 loss 1.155 val 0.7790
+    step 240/400 loss 0.955 val 0.8300
+    step 320/400 loss 0.801 val 0.8590
+    step 400/400 loss 0.795 val 0.8655
+   -> val 0.8655 aibangla=0.8673 | 1193 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8137.55it/s]
+== dinov2_s14+lora aibangla k=50 seed=2 lr=0.002 n=2500 steps=400
+    step 80/400 loss 1.789 val 0.6460
+    step 160/400 loss 1.216 val 0.7900
+    step 240/400 loss 0.934 val 0.8435
+    step 320/400 loss 0.817 val 0.8710
+    step 400/400 loss 0.788 val 0.8795
+   -> val 0.8795 aibangla=0.8725 | 1200 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 21 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8190.42it/s]
+== dinov2_s14+lora aibangla k=100 seed=0 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.546 val 0.6875
+    step 160/400 loss 1.318 val 0.7750
+    step 240/400 loss 1.088 val 0.8565
+    step 320/400 loss 0.987 val 0.8855
+    step 400/400 loss 0.884 val 0.8940
+   -> val 0.8940 aibangla=0.8850 | 1186 img/s, peak 3.3 GB, 0.4 min (model load 1 s, train 22 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7212.43it/s]
+== dinov2_s14+lora aibangla k=100 seed=1 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.875 val 0.6570
+    step 160/400 loss 1.323 val 0.7785
+    step 240/400 loss 1.199 val 0.8605
+    step 320/400 loss 0.992 val 0.8830
+    step 400/400 loss 0.894 val 0.8955
+   -> val 0.8955 aibangla=0.8819 | 58 img/s, peak 3.3 GB, 7.1 min (model load 1 s, train 423 s, test+save 4 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights:   5%|▍         | 11/223 [00:00<00:02, 92.17it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 1051.73it/s]
+== dinov2_s14+lora aibangla k=100 seed=2 lr=0.002 n=5000 steps=400
+    step 80/400 loss 1.809 val 0.6560
+    step 160/400 loss 1.236 val 0.7835
+    step 240/400 loss 1.005 val 0.8530
+    step 320/400 loss 0.960 val 0.8910
+    step 400/400 loss 0.857 val 0.8950
+   -> val 0.8950 aibangla=0.8794 | 1168 img/s, peak 3.3 GB, 0.5 min (model load 6 s, train 22 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6908.82it/s]
+== dinov2_s14+lora aibangla k=200 seed=0 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.496 val 0.7685
+    step 314/785 loss 1.148 val 0.8590
+    step 471/785 loss 0.996 val 0.8840
+    step 628/785 loss 1.024 val 0.9010
+    step 785/785 loss 0.870 val 0.9160
+   -> val 0.9160 aibangla=0.9123 | 1230 img/s, peak 3.3 GB, 0.8 min (model load 1 s, train 41 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7992.43it/s]
+== dinov2_s14+lora aibangla k=200 seed=1 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.500 val 0.7515
+    step 314/785 loss 1.202 val 0.8375
+    step 471/785 loss 0.996 val 0.8685
+    step 628/785 loss 0.853 val 0.9020
+    step 785/785 loss 0.824 val 0.9210
+   -> val 0.9210 aibangla=0.9088 | 1258 img/s, peak 3.3 GB, 0.8 min (model load 2 s, train 40 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 8132.24it/s]
+== dinov2_s14+lora aibangla k=200 seed=2 lr=0.002 n=10000 steps=785
+    step 157/785 loss 1.360 val 0.7810
+    step 314/785 loss 1.269 val 0.8225
+    step 471/785 loss 0.974 val 0.8810
+    step 628/785 loss 0.844 val 0.9110
+    step 785/785 loss 0.817 val 0.9130
+   -> val 0.9130 aibangla=0.9123 | 1262 img/s, peak 3.3 GB, 0.7 min (model load 1 s, train 40 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7679.98it/s]
+== dinov2_s14+lora aibangla k=500 seed=0 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.265 val 0.8320
+    step 782/1955 loss 1.376 val 0.8595
+    step 1173/1955 loss 0.943 val 0.9015
+    step 1564/1955 loss 0.859 val 0.9285
+    step 1955/1955 loss 0.906 val 0.9335
+   -> val 0.9335 aibangla=0.9306 | 1253 img/s, peak 3.3 GB, 1.7 min (model load 1 s, train 100 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6412.08it/s]
+== dinov2_s14+lora aibangla k=500 seed=1 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.131 val 0.8085
+    step 782/1955 loss 1.514 val 0.8575
+    step 1173/1955 loss 1.218 val 0.9030
+    step 1564/1955 loss 0.935 val 0.9310
+    step 1955/1955 loss 0.807 val 0.9380
+   -> val 0.9380 aibangla=0.9310 | 1289 img/s, peak 3.3 GB, 1.7 min (model load 1 s, train 97 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6502.21it/s]
+== dinov2_s14+lora aibangla k=500 seed=2 lr=0.002 n=25000 steps=1955
+    step 391/1955 loss 1.035 val 0.8470
+    step 782/1955 loss 1.127 val 0.8250
+    step 1173/1955 loss 0.902 val 0.9095
+    step 1564/1955 loss 1.169 val 0.9270
+    step 1955/1955 loss 0.945 val 0.9400
+   -> val 0.9400 aibangla=0.9306 | 1247 img/s, peak 3.3 GB, 1.8 min (model load 2 s, train 101 s, test+save 3 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 7044.26it/s]
+== dinov2_s14+lora aibangla k=full seed=0 lr=0.002 n=55885 steps=2500
+    step 500/2500 loss 1.425 val 0.8205
+    step 1000/2500 loss 1.245 val 0.8795
+    step 1500/2500 loss 1.054 val 0.9175
+    step 2000/2500 loss 1.002 val 0.9350
+    step 2500/2500 loss 0.843 val 0.9395
+   -> val 0.9395 banglalekha=0.9473 ekush=0.9651 aibangla=0.9343 | 1256 img/s, peak 3.4 GB, 2.4 min (model load 1 s, train 128 s, test+save 18 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4609.85it/s]
+== dinov2_s14+lora aibangla k=full seed=1 lr=0.002 n=55885 steps=2500
+    step 500/2500 loss 1.290 val 0.8255
+    step 1000/2500 loss 1.267 val 0.8810
+    step 1500/2500 loss 0.985 val 0.9180
+    step 2000/2500 loss 0.871 val 0.9330
+    step 2500/2500 loss 0.770 val 0.9455
+   -> val 0.9455 banglalekha=0.9502 ekush=0.9640 aibangla=0.9379 | 1345 img/s, peak 3.4 GB, 2.2 min (model load 3 s, train 119 s, test+save 12 s)
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 6722.80it/s]
+== dinov2_s14+lora aibangla k=full seed=2 lr=0.002 n=55885 steps=2500
+    step 500/2500 loss 1.327 val 0.8200
+    step 1000/2500 loss 1.117 val 0.8770
+    step 1500/2500 loss 1.119 val 0.9135
+    step 2000/2500 loss 0.931 val 0.9330
+    step 2500/2500 loss 0.910 val 0.9430
+   -> val 0.9430 banglalekha=0.9458 ekush=0.9633 aibangla=0.9384 | 1343 img/s, peak 3.4 GB, 2.2 min (model load 1 s, train 119 s, test+save 12 s)

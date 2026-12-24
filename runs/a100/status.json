@@ -1,11 +1,11 @@
 {
- "hours": 15.63,
- "done": 39,
+ "hours": 16.23,
+ "done": 40,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 5.8,
+ "in_use_gb": 6.8,
  "running": [
-  "dinov2_s14+lora aibangla"
+  "dinov2_s14+ft aibangla"
  ],
  "failed": [],
  "stop": false
