@@ -1,61 +1,76 @@
 # Do Vision Foundation Models Read Bangla Handwriting?
 
-Label efficiency and cross-dataset generalisation of frozen foundation-model features (DINOv2, CLIP, SigLIP, MAE) vs. supervised CNNs for isolated Bangla handwritten character recognition.
+Frozen features, fine-tuning (full and LoRA) and cross-dataset generalisation of vision foundation models
+(DINOv2, CLIP, SigLIP, MAE) vs ImageNet baselines and a small CNN trained from scratch, for isolated
+Bangla handwritten character recognition on the 50 basic characters shared by BanglaLekha-Isolated,
+Ekush and AIBangla.
 
-Target venue: *Spectrum* (Prasanta Chandra Mahalanobis Mahavidyalaya), the first paper in a planned series.
+## Questions
+- **RQ1** With frozen features and a linear probe, do foundation models transfer to Bangla characters
+  better than ImageNet models, and than a small CNN trained from scratch?
+- **RQ2** Which pretraining objective (self-distillation, masked reconstruction, image–text) transfers best?
+- **RQ3** How do frozen, LoRA-adapted and fully fine-tuned models compare from 1 labelled image per
+  character up to the full training set?
+- **RQ4** How much accuracy is lost when training on one dataset and testing on another, and does
+  stroke-width normalisation reduce the gap?
 
-## Research questions
-See `notes/literature_review.md` §4.
-- **RQ1:** Do modern foundation models get past the weak ImageNet transfer reported by Khatun et al. (2025)?
-- **RQ2:** Does pixel-reconstruction pretraining (MAE) beat DINOv2, CLIP and SigLIP on Bangla characters?
-- **RQ3:** How does accuracy change from 1 labelled image per class up to the full dataset?
-- **RQ4:** How much accuracy is lost when training on one of BanglaLekha, Ekush or AIBangla and testing on another?
+## Data
+| Dataset | Source | Licence |
+|---|---|---|
+| BanglaLekha-Isolated v2 | Mendeley Data, doi:10.17632/hf6sf8zrkc.2 | CC BY 4.0 |
+| Ekush | rabby.dev/ekush (Google Drive) | CC BY-NC-SA 4.0 (annotations) |
+| AIBangla (basic characters) | Mendeley Data, doi:10.17632/hf2tt9kxkn.1 | CC BY 4.0 |
 
-## Datasets
+The datasets are **not** redistributed here. `scripts/download_data.py` fetches them (checksums verified
+where published); `splits/` contains our exact train/val/test assignment for every image (writer-disjoint
+for BanglaLekha and Ekush, stratified random for AIBangla, which has no writer IDs).
 
-| Dataset | Source | Licence | Used for |
-|---|---|---|---|
-| BanglaLekha-Isolated v2 | Mendeley, DOI 10.17632/hf6sf8zrkc.2 | CC BY 4.0 | all RQs |
-| Ekush | rabby.dev/ekush (Google Drive) | CC BY-NC-SA 4.0 (annotations) | all RQs |
-| AIBangla (basic) | Mendeley, DOI 10.17632/hf2tt9kxkn.1 | CC BY 4.0 | all RQs |
-
-The shared label space is the 50 basic characters (11 vowels + 39 consonants).
-
-## Setup
+## Reproducing the results
+Linux, one CUDA GPU (results were produced on a single NVIDIA A100 80 GB and Kaggle T4 GPUs).
 ```bash
-uv venv --system-site-packages .venv          # reuses the system CUDA torch
-uv pip install --python .venv/Scripts/python.exe -r requirements.txt
-# if uv pulls in a CPU torch, remove it so the system CUDA build is used:
-uv pip uninstall --python .venv/Scripts/python.exe torch torchvision
-.venv/Scripts/python.exe scripts/download_data.py      # ~1.3 GB from Mendeley + Ekush from Drive
-.venv/Scripts/python.exe scripts/build_arrays.py       # -> data/processed/*.npz, splits/*.csv.gz
-.venv/Scripts/python.exe scripts/verify_arrays.py
+bash scripts/setup_server.sh                    # .venv with pinned packages; checks the GPU
+. .venv/bin/activate
+python scripts/download_data.py                 # ~1.8 GB
+python scripts/build_arrays.py                  # canonical 28x28 arrays -> data/processed/, splits/
+python scripts/verify_arrays.py                 # consistency checks ("ALL CHECKS PASSED")
+
+# frozen features + linear probes (all budgets, 5 label draws), small CNN baseline
+python scripts/extract_features.py --subset full --amp
+BHCR_RUNS=runs/v5 python scripts/run_probes.py
+BHCR_RUNS=runs/v5 python scripts/run_cnn.py
+
+# fine-tuning grid: 6 ViTs x {full FT, LoRA} + ResNet-50 full FT, 3 datasets, 10 budgets, 3 seeds
+# (learning rates in runs/ft_lrs.json, chosen by scripts/run_finetune.py --mode pilot + choose_ft_lr.py)
+echo 10 > runs/a100/BUDGET_GB                   # GPU memory budget for the scheduler (GB)
+python scripts/a100_grid.py                     # resumable; bash scripts/resume_grid.sh after interruptions
+python scripts/a100_grid.py --merge --out runs/v5
+
+# tables, figures, error analysis
+BHCR_RUNS=runs/v5 python scripts/analyze.py     # -> runs/v5/tables, runs/v5/figures
+BHCR_RUNS=runs/v5 python scripts/error_analysis.py
+
+# stroke-width normalisation ablation
+python scripts/build_stroke_norm.py             # -> data/processed_sw/
+BHCR_DATA=data/processed_sw BHCR_FEATURES=features_sw python scripts/extract_features.py --subset full --amp
+BHCR_DATA=data/processed_sw BHCR_FEATURES=features_sw BHCR_RUNS=runs/sw python scripts/run_probes.py --skip-budgets
+BHCR_DATA=data/processed_sw BHCR_RUNS=runs/sw python scripts/run_cnn.py --skip-budgets
 ```
 
-## Experiments
-```bash
-# local pilot (GTX 1650: fp32 only)
-.venv/Scripts/python.exe scripts/extract_features.py --subset pilot --invert 0 1
-.venv/Scripts/python.exe scripts/pilot_probes.py
-# full runs on Kaggle (T4 x2, fp16), driven from here
-.venv/Scripts/python.exe scripts/kaggle_job.py dataset && .venv/Scripts/kaggle datasets create -p kaggle/staging/dataset
-.venv/Scripts/python.exe scripts/kaggle_job.py build extract && .venv/Scripts/kaggle kernels push -p kaggle/build/extract --accelerator NvidiaTeslaT4
-.venv/Scripts/python.exe scripts/kaggle_job.py build probes  && .venv/Scripts/kaggle kernels push -p kaggle/build/probes  --accelerator NvidiaTeslaT4
-```
-See `notes/experiment_log.md` for decisions and results.
+## Preprocessing note
+All images are brought to 28 × 28 (Ekush's only resolution) by the same pipeline (`src/preprocess.py`).
+An earlier version of the speck filter erased small marks such as the nukta dot of ড় ঢ় য় in AIBangla
+photographs; `scripts/check_dots.py` measures this, and the current filter keeps compact marks next to
+the character. All reported results use the corrected (v5) data; `runs/v4/` keeps the earlier results
+for comparison.
 
 ## Layout
 ```
-scripts/   data download / extraction / preparation
-src/       models, feature extraction, training, evaluation
-notes/     literature review, experiment log, paper drafts
-data/      raw + processed data (git-ignored)
+src/       preprocessing, backbones, linear probe, CNN, fine-tuning (full / LoRA), stroke normalisation
+scripts/   one script per step (download, build, extract, probes, CNN, fine-tuning grid, analysis)
+splits/    per-image split assignment (released)
+runs/      results: v5/ (main), sw/ (stroke-width ablation), a100/ (fine-tuning per task), v4/ (pre-fix)
+notes/     literature review, data notes, experiment log (every decision and number), figures
+paper/     draft
 ```
-
-### Fine-tuning grid on a single shared GPU (A100)
-```
-bash scripts/setup_server.sh             # venv + packages + GPU check
-python scripts/a100_grid.py --smoke      # two tiny runs
-python scripts/a100_grid.py              # full grid, memory-capped (run in tmux)
-python scripts/a100_grid.py --merge      # -> runs/finetune.csv, runs/preds/
-```
+`scripts/kaggle_job.py` is how the frozen-feature runs were first executed on Kaggle; it is not needed
+to reproduce the results.
