@@ -1,11 +1,11 @@
 {
- "hours": 11.73,
- "done": 34,
+ "hours": 12.42,
+ "done": 35,
  "total": 39,
  "budget_gb": 10.0,
- "in_use_gb": 8.0,
+ "in_use_gb": 9.8,
  "running": [
-  "siglip_b16+lora aibangla"
+  "mae_b16+ft aibangla"
  ],
  "failed": [],
  "stop": false
