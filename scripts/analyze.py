@@ -11,7 +11,8 @@ Outputs (RUNS/tables/, RUNS/figures/):
   cross.md/.csv        train x test accuracy and retention (mean cross / mean in-domain)
   budgets.csv          mean/sd/min/max over seeds per (system, train, eval, k)
   label_efficiency_probes.png   probes vs CNN over label budgets
-  label_efficiency_ft.png       per backbone: probe vs LoRA vs full FT, CNN as reference
+  label_efficiency_ft.png       per backbone: probe vs LoRA vs full FT, CNN as reference (supplement)
+  label_efficiency_main.png/.pdf  paper figure: foundation models (mean, band = min-max) vs CNN and ResNet-50 FT
   cross_retention.png           in-domain vs cross-dataset accuracy per system
 Trained systems (CNN, FT, LoRA): tables report mean ± sd over seeds; CIs and paired tests use seed 0.
 """
@@ -209,13 +210,57 @@ def main() -> None:
         axes[r, 0].set_ylim(0, 100)
     for ax in axes[-1]:
         ax.set_xlabel("labels per class", fontsize=7.5, color=MUTED)
-    h, lab = axes[0, 0].get_legend_handles_labels()
+    from matplotlib.lines import Line2D   # legend from the method encoding: panel (0,0) (ResNet) has no LoRA
+    h = [Line2D([], [], color=METHOD[m]["color"], ls=METHOD[m]["ls"], marker=METHOD[m]["marker"], lw=1.6, ms=4.5,
+                mec="white", mew=0.6) for m in ("cnn", "probe", "lora", "ft")]
+    lab = [METHOD[m]["label"] for m in ("cnn", "probe", "lora", "ft")]
     fig.legend(h, lab, loc="lower center", ncol=4, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, -0.01))
     fig.suptitle("In-domain test accuracy vs labels per class: frozen probe, LoRA and full fine-tuning of each "
                  "backbone (mean over label draws; band = min-max; right-most point = all labels)",
                  fontsize=10, color=INK, y=0.995)
     fig.tight_layout(rect=(0, 0.04, 1, 0.97))
     fig.savefig(figs / "label_efficiency_ft.png", dpi=200, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+    # main paper figure: per dataset, mean over the five foundation models (band = min-max over models)
+    # for frozen probe / LoRA / full FT, with the CNN and fine-tuned ImageNet ResNet-50 as references
+    fms = ["dinov2_s14", "dinov2_b14", "clip_b16", "siglip_b16", "mae_b16"]
+    lines = [("small CNN from scratch", ["cnn_scratch"], dict(color="#191919", ls=":", marker="h")),
+             ("ResNet-50 (ImageNet), full fine-tuning", ["resnet50_in1k+ft"], dict(color="#00b894", ls="-", marker="D")),
+             ("foundation models, frozen + linear probe", fms, dict(color="#8c8c8c", ls="--", marker="o")),
+             ("foundation models, LoRA", [f"{m}+lora" for m in fms], dict(color="#257de0", ls="-", marker="s")),
+             ("foundation models, full fine-tuning", [f"{m}+ft" for m in fms], dict(color="#f47230", ls="-", marker="^"))]
+    fig, axes = plt.subplots(1, len(DATASETS), figsize=(11.5, 3.7), sharey=True)
+    for ax, ds in zip(axes, DATASETS):
+        a = agg[(agg.train_ds == ds) & (agg.eval_ds == ds)]
+        ks = sorted(a.k.unique())
+        xf = ks[-1] * 4
+        for label, members, st_ in lines:
+            g = a[a.model.isin(members)].groupby("k")["mean"]
+            if not len(g):
+                continue
+            mean, lo, hi = g.mean(), g.min(), g.max()
+            if len(members) > 1:
+                ax.fill_between(mean.index, 100 * lo, 100 * hi, color=st_["color"], alpha=0.14, lw=0)
+            ax.plot(mean.index, 100 * mean, lw=1.8, ms=4.5, mec="white", mew=0.7, label=label, **st_)
+            fm = [full_mean[(m, ds, ds)] for m in members if (m, ds, ds) in full_mean.index]
+            if fm:
+                ax.plot([xf], [100 * np.mean(fm)], ls="none", ms=5.5, mec="white", mew=0.7,
+                        color=st_["color"], marker=st_["marker"])
+        ax.set_xscale("log")
+        ax.set_xticks([1, 2, 5, 10, 20, 50, 100, 200, 500, xf])
+        ax.set_xticklabels(["1", "2", "5", "10", "20", "50", "100", "200", "500", "all"], fontsize=7.5)
+        ax.minorticks_off()
+        style_axes(ax)
+        ax.set_title(NAMES[ds], fontsize=10.5, color=INK)
+        ax.set_xlabel("labelled images per character", fontsize=8.5, color=MUTED)
+    axes[0].set_ylabel("test accuracy (%)", fontsize=8.5, color=MUTED)
+    axes[0].set_ylim(0, 100)
+    h, lab = axes[0].get_legend_handles_labels()
+    fig.legend(h, lab, loc="lower center", ncol=3, frameon=False, fontsize=8.3, bbox_to_anchor=(0.5, -0.03))
+    fig.tight_layout(rect=(0, 0.12, 1, 1))
+    fig.savefig(figs / "label_efficiency_main.png", dpi=220, bbox_inches="tight", facecolor="white")
+    fig.savefig(figs / "label_efficiency_main.pdf", bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
     # figure: in-domain vs cross-dataset accuracy per system (dumbbell), sorted by in-domain
