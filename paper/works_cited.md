@@ -1,6 +1,6 @@
 # Works Cited (MLA 8th edition)
 
-Status: ✔ = checked against a publisher, arXiv or proceedings page on 24 Dec 2026; ⚠ = check before submitting.
+Status: ✔ = checked against a publisher, arXiv, proceedings or institutional page (24 and 28 Dec 2026). All entries checked.
 In-text form (MLA): (Khatun et al.), (Garrido-Munoz and Calvo-Zaragoza), (Oquab et al.). Two works by the same
 first author: add a short title, e.g. (Chowdhury et al., "BornoViT").
 
@@ -8,13 +8,13 @@ first author: add a short title, e.g. (Chowdhury et al., "BornoViT").
 
 Ahamed, Mehedi, et al. "Performance Analysis of Few-Shot Learning Approaches for Bangla Handwritten Character and Digit Recognition." *2024 6th International Conference on Sustainable Technologies for Industry 5.0 (STI)*, IEEE, 2024. arXiv:2506.00447. ✔
 
-Biswas, Mithun, et al. "BanglaLekha-Isolated: A Multi-Purpose Comprehensive Dataset of Handwritten Bangla Isolated Characters." *Data in Brief*, vol. 12, 2017, pp. 103–07. ⚠ page range
+Biswas, Mithun, et al. "BanglaLekha-Isolated: A Multi-Purpose Comprehensive Dataset of Handwritten Bangla Isolated Characters." *Data in Brief*, vol. 12, 2017, pp. 103–07, doi:10.1016/j.dib.2017.03.035. ✔
 
-Chatterjee, Swagato, et al. "Bengali Handwritten Character Classification Using Transfer Learning on Deep Convolutional Neural Network." arXiv:1902.11133, 2019. ⚠ author list
+Chatterjee, Swagato, et al. "Bengali Handwritten Character Classification Using Transfer Learning on Deep Convolutional Neural Network." arXiv:1902.11133, 2019. ✔ (5 authors)
 
 Chowdhury, Rafi Hassan, et al. "BornoViT: A Novel Efficient Vision Transformer for Bengali Handwritten Basic Characters Classification." *2024 27th International Conference on Computer and Information Technology (ICCIT)*, IEEE, 2024. arXiv:2603.00755. ✔
 
-Chowdhury, Rafi Hassan, et al. "Maximizing Generalization: The Effect of Different Augmentation Techniques on Lightweight Vision Transformer for Bengali Character Classification." arXiv:2603.02591, 2026. ⚠ venue
+Chowdhury, Rafi Hassan, et al. "Maximizing Generalization: The Effect of Different Augmentation Techniques on Lightweight Vision Transformer for Bengali Character Classification." *2024 27th International Conference on Computer and Information Technology (ICCIT)*, IEEE, 2024. arXiv:2603.02591. ✔
 
 Garrido-Munoz, Carlos, and Jorge Calvo-Zaragoza. "Handwritten Text Recognition Lives in the High-Pixel Variance Subspace." *Advances in Neural Information Processing Systems*, 2026. arXiv:2609.35473. ✔ (NeurIPS 2026 poster)
 
@@ -26,13 +26,13 @@ Hu, Edward J., et al. "LoRA: Low-Rank Adaptation of Large Language Models." *Int
 
 Karim, Abdul, et al. "Isolated Bangla Handwritten Character Classification Using Transfer Learning." arXiv:2509.03061, 2025. ✔
 
-Khatun, Sharmin, et al. "Transferability of ImageNet Weights to Bangla Handwritten Character Recognition: An Evaluation." *IEEE International Conference on Quantum Photonics, Artificial Intelligence and Networking (QPAIN)*, 2025. doi:10.1109/QPAIN66474.2025.11171810. ⚠ found in OpenAlex only; confirm on IEEE Xplore (title, authors, pages)
+Khatun, Sharmin, et al. "Transferability of ImageNet Weights to Bangla Handwritten Character Recognition: An Evaluation." *2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)*, IEEE, 2025, doi:10.1109/QPAIN66474.2025.11171810. ✔ (6 authors; ResearchGate record with DOI, IEEE Xplore author page, Pabna University of Science and Technology faculty profile)
 
 Oquab, Maxime, et al. "DINOv2: Learning Robust Visual Features without Supervision." *Transactions on Machine Learning Research*, 2024. ✔
 
 Rabby, A. K. M. Shahariar Azad, et al. "EkushNet: Using Convolutional Neural Network for Bangla Handwritten Recognition." *Procedia Computer Science*, vol. 143, 2018, pp. 603–10. ✔
 
-Rabby, A. K. M. Shahariar Azad, et al. "Ekush: A Multipurpose and Multitype Comprehensive Database for Online Off-Line Bangla Handwritten Characters." *Recent Trends in Image Processing and Pattern Recognition*, Springer, 2019, pp. [[pages]]. Communications in Computer and Information Science 1037. ⚠ pages
+Rabby, A. K. M. Shahariar Azad, et al. "Ekush: A Multipurpose and Multitype Comprehensive Database for Online Off-Line Bangla Handwritten Characters." *Recent Trends in Image Processing and Pattern Recognition*, edited by K. C. Santosh and Ravindra S. Hegadi, Springer, 2019, doi:10.1007/978-981-13-9187-3_14. ✔ (DOI given instead of pages, as MLA allows)
 
 Radford, Alec, et al. "Learning Transferable Visual Models from Natural Language Supervision." *Proceedings of the 38th International Conference on Machine Learning*, PMLR, 2021, pp. 8748–63. ✔
 
