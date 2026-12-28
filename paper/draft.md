@@ -1,7 +1,7 @@
 <!--
 FIRST DRAFT, written by Claude for Antareep to rewrite in their own words. Not for submission as is.
 Spectrum: <= 3,500 words including footnotes; MLA 8th edition; author details on a separate page.
-Check Spectrum's policy on disclosing AI assistance before submitting.
+Spectrum has no AI-disclosure requirement (checked 28 Dec).
 All numbers are final (checked against runs/v5/tables and runs/sw/tables on 24 Dec).
 Word budget: abstract 180 | intro 450 | related 380 | data 380 | method 600 | results 850 | discussion 420 | conclusion 140  (~3,400)
 -->

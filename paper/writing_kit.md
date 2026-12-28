@@ -5,9 +5,7 @@
 - Author details on a **separate page** (the paper itself must not identify you: blind review).
 - Copyright transfer form.
 - Bilingual journal: a Bangla abstract is optional but would suit it.
-- Check whether Spectrum asks authors to disclose AI assistance; if it does (or if unsure), add a short
-  acknowledgement such as: "An AI assistant was used for code development and to help draft parts of the text;
-  all experiments, analyses and final wording were checked by the author."
+- AI assistance: Spectrum has no AI-disclosure requirement and no ban on AI-written text (confirmed by the author, 28 Dec). A voluntary one-line acknowledgement is optional.
 
 ## Files
 - `paper/draft.md`: complete first draft (≈2,750 words + tables). Rewrite it in your own voice.
@@ -50,5 +48,4 @@ Do not name the lab or the university anywhere in the paper.
 - [ ] Figures embedded at readable size (Figure 1 is wide: full page width).
 - [ ] Remove identifying details from the main file (blind review); code link: use an anonymised mirror
       (anonymous.4open.science) for review, the GitHub link after acceptance.
-- [ ] AI-assistance disclosure if required.
 - [ ] Copyright form, author page.
