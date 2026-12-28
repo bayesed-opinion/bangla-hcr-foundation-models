@@ -24,6 +24,8 @@ He, Kaiming, et al. "Masked Autoencoders Are Scalable Vision Learners." *Proceed
 
 Hu, Edward J., et al. "LoRA: Low-Rank Adaptation of Large Language Models." *International Conference on Learning Representations*, 2022. ✔
 
+Islam, S M Jishanul, et al. "BornoDrishti: Leveraging Vision Encoders and Domain-Adaptive Learning for Bangla OCR on Diverse Documents." *Proceedings of the 2026 Conference of the European Chapter of the Association for Computational Linguistics (Volume 5: Industry Track)*, Association for Computational Linguistics, 2026, pp. 278–86, doi:10.18653/v1/2026.eacl-industry.20. ✔
+
 Karim, Abdul, et al. "Isolated Bangla Handwritten Character Classification Using Transfer Learning." arXiv:2509.03061, 2025. ✔
 
 Khatun, Sharmin, et al. "Transferability of ImageNet Weights to Bangla Handwritten Character Recognition: An Evaluation." *2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)*, IEEE, 2025, doi:10.1109/QPAIN66474.2025.11171810. ✔ (6 authors; ResearchGate record with DOI, IEEE Xplore author page, Pabna University of Science and Technology faculty profile)
@@ -35,6 +37,8 @@ Rabby, A. K. M. Shahariar Azad, et al. "EkushNet: Using Convolutional Neural Net
 Rabby, A. K. M. Shahariar Azad, et al. "Ekush: A Multipurpose and Multitype Comprehensive Database for Online Off-Line Bangla Handwritten Characters." *Recent Trends in Image Processing and Pattern Recognition*, edited by K. C. Santosh and Ravindra S. Hegadi, Springer, 2019, doi:10.1007/978-981-13-9187-3_14. ✔ (DOI given instead of pages, as MLA allows)
 
 Radford, Alec, et al. "Learning Transferable Visual Models from Natural Language Supervision." *Proceedings of the 38th International Conference on Machine Learning*, PMLR, 2021, pp. 8748–63. ✔
+
+Raquib, Mirza, et al. "Multi-Head Attention Based Interaction-Aware Architecture for Bangla Handwritten Character Recognition: Introducing a Primary Dataset." arXiv:2604.09717, 2026. ✔
 
 Saha, Chandrika, and Md. Mostafijur Rahman. "BanglaNet: Bangla Handwritten Character Recognition Using Ensembling of Convolutional Neural Network." arXiv:2401.08035, 2024. ✔
 

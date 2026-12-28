@@ -10,7 +10,9 @@
 ## Files
 - **File to submit:** `paper/submission/paper_with_author_page.docx` (author page first, then the paper; the
   editor removes page 1 for blind review). Plus the signed copyright form. A two-file version is in
-  `paper/submission/if_asked_separately/` in case the journal ever asks for it. Rebuild after editing
+  `paper/submission/if_asked_separately/` in case the journal ever asks for it.
+  Optional but recommended (reviewer suggestion): `paper/submission/supplementary_material.docx` (settings,
+  all 21 systems, every train-test pair, stroke ablation; anonymous) as a second attachment. Rebuild after editing
   `paper/draft.md`: `python scripts/build_docx.py`. Open once in Word to check layout and Bangla letters.
 - `paper/draft.md`: complete first draft (≈2,750 words + tables). Rewrite it in your own voice.
 - `paper/results_brief.md`: findings, exact numbers, caveats.

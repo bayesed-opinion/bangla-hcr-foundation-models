@@ -179,7 +179,7 @@ def manuscript(author_page_first: int | None = None) -> Path:
             ln = re.sub(r"\s*[✔⚠].*$", "", ln).rstrip()
             ln = re.sub(r"\s*arXiv:(\d{4}\.\d{4,5})\.\s*$", r" arXiv:\1.", ln)
             entries.append(ln)
-    assert len(entries) == 17, f"expected 17 Works Cited entries, found {len(entries)}"
+    assert len(entries) == 19, f"expected 19 Works Cited entries, found {len(entries)}"
     for e in sorted(entries, key=lambda x: x.lower()):
         p = body_para(doc, e, indent=False)
         p.paragraph_format.left_indent = Inches(0.5)
