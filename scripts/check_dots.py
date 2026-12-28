@@ -66,8 +66,12 @@ def removed_below(binary: np.ndarray, rescue: bool) -> list[dict]:
 
 
 def main() -> None:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--split", type=int, default=2, help="0 train, 1 validation, 2 test")
+    args = ap.parse_args()
     d = np.load(DATA / "aibangla.npz")
-    te = np.flatnonzero(d["split"] == 2)
+    te = np.flatnonzero(d["split"] == args.split)
     zf = zipfile.ZipFile(ROOT / "data" / "raw" / "aibangla" / "basic_characters.zip")
     rng = np.random.default_rng(0)
     res, examples = {}, {}
@@ -86,7 +90,7 @@ def main() -> None:
                     if k in (43, 44, 45) and len(examples.setdefault(k, [])) < 4 and rng.random() < 0.5:
                         examples[k].append((raw, d["images"][i], P.canonicalise(raw, photo_cleanup=True)))
             res[k] = (len(idx), hits, np.median(areas) if areas else np.nan, hits_new)
-    print(f"speck threshold {P.MIN_SPECK_FRAC:.2%} of image area; counted: removed components "
+    print(f"split {args.split}; speck threshold {P.MIN_SPECK_FRAC:.2%} of image area; counted: removed components "
           f">= {MIN_REAL:.2%} lying below the character's middle\n")
     print("| class | test images | lost a mark below, v4 filter | median size (% of image) | lost, v5 filter |\n"
           "|---|---|---|---|---|")
@@ -96,7 +100,7 @@ def main() -> None:
             print(f"| {CHARS[k]} ({ROMAN[k]}) | {n} | {h} ({100 * h / n:.1f}%) | {100 * a:.3f} | {h5} ({100 * h5 / n:.1f}%) |")
     # figure: raw photo vs canonical 28x28, for dotted letters that lost a component
     rows = [(k, ex) for k in (43, 44, 45) for ex in examples.get(k, [])]
-    if rows:
+    if rows and args.split == 2:
         fig, axes = plt.subplots(3, len(rows), figsize=(1.6 * len(rows), 5.0))
         for j, (k, (raw, canon, canon5)) in enumerate(rows):
             axes[0, j].imshow(raw, cmap="gray")

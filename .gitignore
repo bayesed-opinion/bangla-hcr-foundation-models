@@ -28,3 +28,6 @@ kaggle/staging/
 runs/a100/*/ckpt/
 runs/a100_smoke/
 runs/checks/*.npz
+# private files the user drops into the project folder (e.g. external reviews)
+*.pdf
+!runs/**/*.pdf
