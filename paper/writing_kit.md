@@ -8,10 +8,10 @@
 - AI assistance: Spectrum has no AI-disclosure requirement and no ban on AI-written text (confirmed by the author, 28 Dec). A voluntary one-line acknowledgement is optional.
 
 ## Files
-- **Submission files (Word):** `paper/submission/manuscript_anonymous.docx` (blind-review manuscript, MLA layout,
-  Tables 1–2 and Figure 1 embedded, Works Cited; no author name anywhere, hidden properties blank) and
-  `paper/submission/author_details.docx` (separate author page). Rebuild after editing `paper/draft.md`:
-  `python scripts/build_docx.py`. Open both in Word once to check the layout and that Bangla letters display.
+- **File to submit:** `paper/submission/paper_with_author_page.docx` (author page first, then the paper; the
+  editor removes page 1 for blind review). Plus the signed copyright form. A two-file version is in
+  `paper/submission/if_asked_separately/` in case the journal ever asks for it. Rebuild after editing
+  `paper/draft.md`: `python scripts/build_docx.py`. Open once in Word to check layout and Bangla letters.
 - `paper/draft.md`: complete first draft (≈2,750 words + tables). Rewrite it in your own voice.
 - `paper/results_brief.md`: findings, exact numbers, caveats.
 - `paper/works_cited.md`: MLA list; ⚠ entries need checking (especially Khatun et al. on IEEE Xplore).
