@@ -31,3 +31,5 @@ runs/checks/*.npz
 # private files the user drops into the project folder (e.g. external reviews)
 *.pdf
 !runs/**/*.pdf
+# personal Claude Code settings for this project (never committed)
+.claude/settings.local.json
