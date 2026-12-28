@@ -29,7 +29,7 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 ## 2. Related Work
 
-**Bangla handwritten character recognition.** Work on the 50 basic characters has moved from hand-crafted features to deep CNNs (Rabby et al.; Saha and Rahman) and, recently, to vision transformers (Chowdhury et al., "BornoViT"; Chowdhury et al., "Maximizing Generalization"). Results are difficult to compare: papers use different class subsets, random splits that let one writer's samples appear in both training and test data, and single runs without variance. Cross-dataset results are rare; EkushNet (Rabby et al.) reports training on Ekush and testing on CMATERdb, but on a different label set.
+**Bangla handwritten character recognition.** Work on the 50 basic characters has moved from hand-crafted features to deep CNNs (Rabby et al., "EkushNet"; Saha and Rahman) and, recently, to vision transformers (Chowdhury et al., "BornoViT"; Chowdhury et al., "Maximizing Generalization"). Results are difficult to compare: papers use different class subsets, random splits that let one writer's samples appear in both training and test data, and single runs without variance. Cross-dataset results are rare; EkushNet (Rabby et al.) reports training on Ekush and testing on CMATERdb, but on a different label set.
 
 **Transfer and few labels.** Fine-tuning ImageNet models has been common (Chatterjee et al.; Karim et al.), and Khatun et al. systematically compare frozen and fine-tuned ImageNet CNNs, concluding that the transfer is weak. Few-shot work on Bangla uses meta-learning on custom CNNs (Ahamed et al.) rather than pretrained foundation models, and no study reports accuracy as a function of the number of labelled examples per character.
 
@@ -37,7 +37,7 @@ Our contributions are a controlled comparison across three datasets aligned to o
 
 ## 3. Data
 
-**Datasets.** We use three public datasets (Table 1). BanglaLekha-Isolated (Biswas et al.) contains scanned forms from 1,990 writers; Ekush (Rabby et al.) contains scans distributed only at 28 × 28 pixels; AIBangla (Hasan et al.) contains photographs of handwritten forms from more than 2,000 writers, with uneven lighting and printed box borders. All three include the same 50 basic characters (11 vowels and 39 consonants, including ড় ঢ় য় ৎ ং ঃ ঁ); we verified the mapping between their label numbers visually.
+**Datasets.** We use three public datasets (Table 1). BanglaLekha-Isolated (Biswas et al.) contains scanned forms from 1,990 writers; Ekush (Rabby et al., "Ekush") contains scans distributed only at 28 × 28 pixels; AIBangla (Hasan et al.) contains photographs of handwritten forms from more than 2,000 writers, with uneven lighting and printed box borders. All three include the same 50 basic characters (11 vowels and 39 consonants, including ড় ঢ় য় ৎ ং ঃ ঁ); we verified the mapping between their label numbers visually.
 
 **Splits.** For BanglaLekha and Ekush we derive writer (form) identifiers from the file names and split by writer, 70/15/15 % for training, validation and test, so that no writer appears in two splits. AIBangla has no writer information and is split at random within each class, which may make its in-domain accuracy slightly optimistic. Split files are released.
 

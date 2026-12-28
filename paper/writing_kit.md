@@ -8,6 +8,10 @@
 - AI assistance: Spectrum has no AI-disclosure requirement and no ban on AI-written text (confirmed by the author, 28 Dec). A voluntary one-line acknowledgement is optional.
 
 ## Files
+- **Submission files (Word):** `paper/submission/manuscript_anonymous.docx` (blind-review manuscript, MLA layout,
+  Tables 1–2 and Figure 1 embedded, Works Cited; no author name anywhere, hidden properties blank) and
+  `paper/submission/author_details.docx` (separate author page). Rebuild after editing `paper/draft.md`:
+  `python scripts/build_docx.py`. Open both in Word once to check the layout and that Bangla letters display.
 - `paper/draft.md`: complete first draft (≈2,750 words + tables). Rewrite it in your own voice.
 - `paper/results_brief.md`: findings, exact numbers, caveats.
 - `paper/works_cited.md`: MLA list; ⚠ entries need checking (especially Khatun et al. on IEEE Xplore).
@@ -43,9 +47,10 @@ Do not name the lab or the university anywhere in the paper.
 
 ## Checklist before submitting
 - [ ] Rewrite the draft in your own words; keep every number as in `results_brief.md`.
-- [ ] Verify ⚠ references; make in-text citations match the Works Cited exactly.
+- [x] References verified (28 Dec); in-text citations match the Works Cited.
 - [ ] Word count ≤ 3,500 including footnotes.
 - [ ] Figures embedded at readable size (Figure 1 is wide: full page width).
-- [ ] Remove identifying details from the main file (blind review); code link: use an anonymised mirror
-      (anonymous.4open.science) for review, the GitHub link after acceptance.
-- [ ] Copyright form, author page.
+- [x] Manuscript anonymised (blind review): "code will be released on publication"; add the GitHub link
+      only in the final, accepted version.
+- [x] Author page (`paper/submission/author_details.docx`).
+- [ ] Copyright form: get it from the journal office; Claude can fill it in, you sign it.
