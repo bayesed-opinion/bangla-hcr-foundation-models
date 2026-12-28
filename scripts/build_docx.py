@@ -4,6 +4,7 @@
   -> paper/submission/manuscript_anonymous.docx   (blind-review manuscript: no author name anywhere,
                                                     including the file's hidden properties)
      paper/submission/author_details.docx          (separate author page)
+     paper/submission/paper_with_author_page.docx  (single file: author page, then the manuscript)
 
 MLA 8 layout: Times New Roman 12 pt, double-spaced, 1-inch margins, page number top right,
 first-line indents, Works Cited on a new page with hanging indents. Bangla characters use a
@@ -111,7 +112,19 @@ def anonymise(text: str) -> str:
                .replace("Code, splits and all results are released.", "Code, splits and all results will be released on publication.")
 
 
-def manuscript() -> Path:
+def add_author_block(doc, n_words: int) -> None:
+    title = "Do Vision Foundation Models Read Bangla Handwriting? Frozen Features, Fine-Tuning and Generalisation Across Datasets"
+    body_para(doc, "Author Details", indent=False, align=WD_ALIGN_PARAGRAPH.CENTER).runs[0].bold = True
+    for label, value in (("Title of the paper", title), ("Author", AUTHOR["name"]),
+                         ("Affiliation", AUTHOR["affiliation"]), ("Email", AUTHOR["email"]),
+                         ("Corresponding author", AUTHOR["name"]),
+                         ("Word count (abstract to conclusion, excluding tables and Works Cited)", f"{n_words:,}")):
+        p = doc.add_paragraph()
+        p.add_run(f"{label}: ").bold = True
+        p.add_run(value)
+
+
+def manuscript(author_page_first: int | None = None) -> Path:
     src = (PAPER / "draft.md").read_text(encoding="utf-8")
     src = re.sub(r"<!--.*?-->", "", src, flags=re.S)
     src = anonymise(src[:src.index("## Works Cited")])
@@ -121,6 +134,9 @@ def manuscript() -> Path:
     for side in ("left_margin", "right_margin", "top_margin", "bottom_margin"):
         setattr(sec, side, Inches(1))
     page_number_header(sec)
+    if author_page_first is not None:
+        add_author_block(doc, author_page_first)
+        doc.add_page_break()
     lines = src.strip().split("\n")
     i = 0
     while i < len(lines):
@@ -170,12 +186,12 @@ def manuscript() -> Path:
         p.paragraph_format.left_indent = Inches(0.5)
         p.paragraph_format.first_line_indent = Inches(-0.5)
     cp = doc.core_properties
-    cp.author = ""
+    cp.author = "" if author_page_first is None else AUTHOR["name"]
     cp.last_modified_by = ""
     cp.title = "Do Vision Foundation Models Read Bangla Handwriting?"
     cp.comments = ""
     OUT.mkdir(parents=True, exist_ok=True)
-    out = OUT / "manuscript_anonymous.docx"
+    out = OUT / ("manuscript_anonymous.docx" if author_page_first is None else "paper_with_author_page.docx")
     doc.save(out)
     return out
 
@@ -191,15 +207,7 @@ def word_count() -> int:
 def author_page(n_words: int) -> Path:
     doc = Document()
     set_fonts(doc)
-    title = "Do Vision Foundation Models Read Bangla Handwriting? Frozen Features, Fine-Tuning and Generalisation Across Datasets"
-    body_para(doc, "Author Details", indent=False, align=WD_ALIGN_PARAGRAPH.CENTER).runs[0].bold = True
-    for label, value in (("Title of the paper", title), ("Author", AUTHOR["name"]),
-                         ("Affiliation", AUTHOR["affiliation"]), ("Email", AUTHOR["email"]),
-                         ("Corresponding author", AUTHOR["name"]),
-                         ("Word count (abstract to conclusion, excluding tables and Works Cited)", f"{n_words:,}")):
-        p = doc.add_paragraph()
-        p.add_run(f"{label}: ").bold = True
-        p.add_run(value)
+    add_author_block(doc, n_words)
     cp = doc.core_properties
     cp.author = AUTHOR["name"]
     cp.title = "Author details"
@@ -212,4 +220,5 @@ if __name__ == "__main__":
     n = word_count()
     print("wrote", manuscript())
     print("wrote", author_page(n))
+    print("wrote", manuscript(author_page_first=n))
     print("words:", n)
