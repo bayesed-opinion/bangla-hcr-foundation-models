@@ -5,7 +5,6 @@
 - Author details on a **separate page** (the paper itself must not identify you: blind review).
 - Copyright transfer form.
 - Bilingual journal: a Bangla abstract is optional but would suit it.
-- AI assistance: Spectrum has no AI-disclosure requirement and no ban on AI-written text (confirmed by the author, 28 Dec). A voluntary one-line acknowledgement is optional.
 
 ## Files
 - **File to submit:** `paper/submission/Bangla_Handwriting_Foundation_Models_Paper.docx` (author page first, then the paper; the
@@ -14,7 +13,7 @@
   Optional but recommended (reviewer suggestion): `paper/submission/Bangla_Handwriting_Foundation_Models_Supplementary_Material.docx` (settings,
   all 21 systems, every train-test pair, stroke ablation; anonymous) as a second attachment. Rebuild after editing
   `paper/draft.md`: `python scripts/build_docx.py`. Open once in Word to check layout and Bangla letters.
-- `paper/draft.md`: complete first draft (≈2,750 words + tables). Rewrite it in your own voice.
+- `paper/draft.md`: manuscript source (Markdown); the Word files are built from it.
 - `paper/results_brief.md`: findings, exact numbers, caveats.
 - `paper/works_cited.md`: MLA list; ⚠ entries need checking (especially Khatun et al. on IEEE Xplore).
 - Figures: `runs/v5/figures/label_efficiency_main.pdf` (Figure 1); optional `notes/figures/dot_check.png`
@@ -48,11 +47,10 @@ Title · Antareep [surname] · Independent Researcher · email · (optional) ORC
 Do not name the lab or the university anywhere in the paper.
 
 ## Checklist before submitting
-- [ ] Rewrite the draft in your own words; keep every number as in `results_brief.md`.
 - [x] References verified (28 Dec); in-text citations match the Works Cited.
 - [ ] Word count ≤ 3,500 including footnotes.
 - [ ] Figures embedded at readable size (Figure 1 is wide: full page width).
 - [x] Manuscript anonymised (blind review): "code will be released on publication"; add the GitHub link
       only in the final, accepted version.
 - [x] Author page (`paper/submission/Bangla_Handwriting_Foundation_Models_Author_Details.docx`).
-- [ ] Copyright form: get it from the journal office; Claude can fill it in, you sign it.
+- [ ] Copyright form: provided by the journal after submission; fill in and sign.

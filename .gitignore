@@ -1,35 +1,34 @@
-# data: not redistributed (download with scripts/download_data.py; splits/ are included)
 # environments and caches
-# internal handoff notes for the assistant (mention the lab machine): never published
-# large or machine-specific outputs
-# private: chat transcript, credentials
-*.part
-*.pem
-*.pyc
-*token*
-.hf_cache/
-.ipynb_checkpoints/
-.tmp/
 .venv/
-CLAUDE.md
+.hf_cache/
+.tmp/
 __pycache__/
-bhcr_chat/
-checkpoints/
+*.pyc
+.ipynb_checkpoints/
+*.part
+
+# data: not redistributed (download with scripts/download_data.py; splits/ are included)
+data/raw/
 data/processed/
 data/processed_sw/
-data/raw/
 features/
 features_sw/
-id_*
-kaggle.json
-kaggle/build/
-kaggle/output/
-kaggle/staging/
+
+# large or machine-specific outputs
 runs/a100/*/ckpt/
 runs/a100_smoke/
 runs/checks/*.npz
-# private files the user drops into the project folder (e.g. external reviews)
+checkpoints/
+kaggle/build/
+kaggle/staging/
+kaggle/output/
+
+# credentials
+*token*
+kaggle.json
+*.pem
+id_*
+
+# documents other than generated figures
 *.pdf
 !runs/**/*.pdf
-# personal Claude Code settings for this project (never committed)
-.claude/settings.local.json
