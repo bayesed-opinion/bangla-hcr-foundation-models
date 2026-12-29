@@ -1,6 +1,6 @@
 """Supplementary material (anonymous) for the submission: settings and complete result tables.
 
-  python scripts/build_supplement.py   -> paper/submission/supplementary_material.docx
+  python scripts/build_supplement.py   -> paper/submission/Bangla_Handwriting_Foundation_Models_Supplementary_Material.docx
 
 S1 settings (checkpoints, learning rates, LoRA, CNN, schedules, seeds); S2 full-data in-domain results for all
 21 systems (mean ± sd over seeds, 95% CI, macro-F1); S3 all six directed cross-dataset transfers;
@@ -156,7 +156,7 @@ def main() -> None:
     heading(doc, "S5. Training-label efficiency: in-domain test accuracy (%) by labelled training images per character, mean ± sd over repetitions (n)")
     bud = pd.read_csv(ROOT / "runs" / "v5" / "tables" / "budgets.csv")
     bud = bud[bud.train_ds == bud.eval_ds]
-    out_csv = ROOT / "paper" / "submission" / "supplementary_S5_label_budgets.csv"
+    out_csv = ROOT / "paper" / "submission" / "Bangla_Handwriting_Foundation_Models_Supplementary_Table_S5.csv"
     full = bud.rename(columns={"model": "system", "train_ds": "dataset", "mean": "acc_mean", "std": "acc_sd",
                                "count": "n_repetitions"}).drop(columns=["eval_ds"])
     full["system"] = full["system"].map(name)
@@ -178,7 +178,7 @@ def main() -> None:
     cp.author = ""
     cp.last_modified_by = ""
     cp.title = "Supplementary material"
-    out = ROOT / "paper" / "submission" / "supplementary_material.docx"
+    out = ROOT / "paper" / "submission" / "Bangla_Handwriting_Foundation_Models_Supplementary_Material.docx"
     doc.save(out)
     print("wrote", out)
 

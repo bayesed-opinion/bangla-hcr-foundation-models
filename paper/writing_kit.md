@@ -8,10 +8,10 @@
 - AI assistance: Spectrum has no AI-disclosure requirement and no ban on AI-written text (confirmed by the author, 28 Dec). A voluntary one-line acknowledgement is optional.
 
 ## Files
-- **File to submit:** `paper/submission/paper_with_author_page.docx` (author page first, then the paper; the
+- **File to submit:** `paper/submission/Bangla_Handwriting_Foundation_Models_Paper.docx` (author page first, then the paper; the
   editor removes page 1 for blind review). Plus the signed copyright form. A two-file version is in
   `paper/submission/if_asked_separately/` in case the journal ever asks for it.
-  Optional but recommended (reviewer suggestion): `paper/submission/supplementary_material.docx` (settings,
+  Optional but recommended (reviewer suggestion): `paper/submission/Bangla_Handwriting_Foundation_Models_Supplementary_Material.docx` (settings,
   all 21 systems, every train-test pair, stroke ablation; anonymous) as a second attachment. Rebuild after editing
   `paper/draft.md`: `python scripts/build_docx.py`. Open once in Word to check layout and Bangla letters.
 - `paper/draft.md`: complete first draft (≈2,750 words + tables). Rewrite it in your own voice.
@@ -54,5 +54,5 @@ Do not name the lab or the university anywhere in the paper.
 - [ ] Figures embedded at readable size (Figure 1 is wide: full page width).
 - [x] Manuscript anonymised (blind review): "code will be released on publication"; add the GitHub link
       only in the final, accepted version.
-- [x] Author page (`paper/submission/author_details.docx`).
+- [x] Author page (`paper/submission/Bangla_Handwriting_Foundation_Models_Author_Details.docx`).
 - [ ] Copyright form: get it from the journal office; Claude can fill it in, you sign it.

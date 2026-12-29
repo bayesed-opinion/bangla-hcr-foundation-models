@@ -1,7 +1,7 @@
 """Build the submission files from paper/draft.md and paper/works_cited.md.
 
   python scripts/build_docx.py
-  -> paper/submission/paper_with_author_page.docx   THE FILE TO SUBMIT: author page, then the manuscript
+  -> paper/submission/Bangla_Handwriting_Foundation_Models_Paper.docx   THE FILE TO SUBMIT: author page, then the manuscript
      paper/submission/if_asked_separately/manuscript_anonymous.docx + author_details.docx
                                                      (two-file version, only if the journal asks for it)
 
@@ -190,8 +190,8 @@ def manuscript(author_page_first: int | None = None) -> Path:
     cp.title = "Do Vision Foundation Models Read Bangla Handwriting?"
     cp.comments = ""
     OUT.mkdir(parents=True, exist_ok=True)
-    out = (OUT / "if_asked_separately" / "manuscript_anonymous.docx") if author_page_first is None \
-        else OUT / "paper_with_author_page.docx"
+    out = (OUT / "if_asked_separately" / "Bangla_Handwriting_Foundation_Models_Manuscript_Anonymous.docx") if author_page_first is None \
+        else OUT / "Bangla_Handwriting_Foundation_Models_Paper.docx"
     out.parent.mkdir(parents=True, exist_ok=True)
     doc.save(out)
     return out
@@ -212,7 +212,7 @@ def author_page(n_words: int) -> Path:
     cp = doc.core_properties
     cp.author = AUTHOR["name"]
     cp.title = "Author details"
-    out = OUT / "if_asked_separately" / "author_details.docx"
+    out = OUT / "if_asked_separately" / "Bangla_Handwriting_Foundation_Models_Author_Details.docx"
     doc.save(out)
     return out
 
