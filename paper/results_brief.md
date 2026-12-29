@@ -16,7 +16,7 @@ Figures: `runs/v5/figures/` (paper figure: `label_efficiency_main.pdf`).
 
 2. **Fine-tuning closes the gap; the objective then barely matters.** Every fine-tuned model reaches
    95.8–96.4 / 97.6–97.9 / 92.8–94.7 %. Best: ImageNet-21k ViT-B full FT (96.4 / 97.9 / 94.7), +0.4* / +0.1 /
-   +1.1* over the CNN (* = significant). Fine-tuned ResNet-50 equals the CNN. LoRA (<2 % of weights trained)
+   +1.1* over the CNN (* = significant). Fine-tuned ResNet-50 equals the CNN. LoRA (1.1–2.8 % of weights trained)
    is within 0.5 points of full FT on the scans and ~1 point on AIBangla.
 
 3. **Few labels: foundation models matter most.** Mean over datasets at 5 labels per character:

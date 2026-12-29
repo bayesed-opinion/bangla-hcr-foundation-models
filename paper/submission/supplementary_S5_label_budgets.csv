@@ -1,0 +1,568 @@
+system,dataset,k,acc_mean,acc_sd,min,max,n_repetitions
+"CLIP ViT-B/16, frozen probe",aibangla,1,17.11,1.07,15.24,17.98,5
+"CLIP ViT-B/16, frozen probe",aibangla,2,25.47,1.01,24.11,26.9,5
+"CLIP ViT-B/16, frozen probe",aibangla,5,39.2,0.95,38.37,40.54,5
+"CLIP ViT-B/16, frozen probe",aibangla,10,48.69,0.54,47.88,49.35,5
+"CLIP ViT-B/16, frozen probe",aibangla,20,58.65,1.23,57.24,59.85,5
+"CLIP ViT-B/16, frozen probe",aibangla,50,68.09,0.53,67.48,68.75,5
+"CLIP ViT-B/16, frozen probe",aibangla,100,73.87,0.29,73.47,74.19,5
+"CLIP ViT-B/16, frozen probe",aibangla,200,77.91,0.23,77.59,78.2,5
+"CLIP ViT-B/16, frozen probe",aibangla,500,82.15,0.18,81.94,82.36,5
+"CLIP ViT-B/16, frozen probe",banglalekha,1,25.03,2.34,22.35,28.15,5
+"CLIP ViT-B/16, frozen probe",banglalekha,2,35.69,1.02,34.8,37.03,5
+"CLIP ViT-B/16, frozen probe",banglalekha,5,51.44,1.67,49.42,53.67,5
+"CLIP ViT-B/16, frozen probe",banglalekha,10,62.69,0.87,61.62,63.94,5
+"CLIP ViT-B/16, frozen probe",banglalekha,20,71.88,0.35,71.35,72.29,5
+"CLIP ViT-B/16, frozen probe",banglalekha,50,80.07,0.32,79.7,80.44,5
+"CLIP ViT-B/16, frozen probe",banglalekha,100,83.66,0.35,83.31,84.06,5
+"CLIP ViT-B/16, frozen probe",banglalekha,200,86.39,0.29,86.02,86.79,5
+"CLIP ViT-B/16, frozen probe",banglalekha,500,89.1,0.24,88.74,89.34,5
+"CLIP ViT-B/16, frozen probe",ekush,1,31.56,1.32,29.61,33.2,5
+"CLIP ViT-B/16, frozen probe",ekush,2,41.48,1.52,38.96,42.86,5
+"CLIP ViT-B/16, frozen probe",ekush,5,57.9,1.59,55.69,59.82,5
+"CLIP ViT-B/16, frozen probe",ekush,10,69.56,0.68,68.54,70.34,5
+"CLIP ViT-B/16, frozen probe",ekush,20,77.32,0.28,76.86,77.54,5
+"CLIP ViT-B/16, frozen probe",ekush,50,84.63,0.37,84.21,85.05,5
+"CLIP ViT-B/16, frozen probe",ekush,100,87.66,0.16,87.5,87.9,5
+"CLIP ViT-B/16, frozen probe",ekush,200,89.99,0.23,89.66,90.28,5
+"CLIP ViT-B/16, frozen probe",ekush,500,92.32,0.09,92.21,92.42,5
+"CLIP ViT-B/16, full FT",aibangla,1,29.39,0.82,28.54,30.19,3
+"CLIP ViT-B/16, full FT",aibangla,2,45.41,2.45,43.68,48.2,3
+"CLIP ViT-B/16, full FT",aibangla,5,66.22,0.99,65.39,67.32,3
+"CLIP ViT-B/16, full FT",aibangla,10,77.12,0.25,76.85,77.34,3
+"CLIP ViT-B/16, full FT",aibangla,20,83.6,0.49,83.04,83.97,3
+"CLIP ViT-B/16, full FT",aibangla,50,87.61,0.39,87.35,88.05,3
+"CLIP ViT-B/16, full FT",aibangla,100,89.58,0.23,89.34,89.78,3
+"CLIP ViT-B/16, full FT",aibangla,200,91.91,0.07,91.85,91.98,3
+"CLIP ViT-B/16, full FT",aibangla,500,93.96,0.12,93.82,94.04,3
+"CLIP ViT-B/16, full FT",banglalekha,1,41.48,3.33,37.87,44.43,3
+"CLIP ViT-B/16, full FT",banglalekha,2,58.17,2.51,56.55,61.06,3
+"CLIP ViT-B/16, full FT",banglalekha,5,78.97,1.12,77.7,79.77,3
+"CLIP ViT-B/16, full FT",banglalekha,10,87.29,0.13,87.2,87.44,3
+"CLIP ViT-B/16, full FT",banglalekha,20,90.72,0.28,90.48,91.03,3
+"CLIP ViT-B/16, full FT",banglalekha,50,93.1,0.23,92.88,93.33,3
+"CLIP ViT-B/16, full FT",banglalekha,100,94.09,0.03,94.07,94.13,3
+"CLIP ViT-B/16, full FT",banglalekha,200,95.1,0.08,95.01,95.18,3
+"CLIP ViT-B/16, full FT",banglalekha,500,96.03,0.16,95.84,96.14,3
+"CLIP ViT-B/16, full FT",ekush,1,47.9,3.07,45.04,51.15,3
+"CLIP ViT-B/16, full FT",ekush,2,67.09,1.41,66.1,68.7,3
+"CLIP ViT-B/16, full FT",ekush,5,86.39,1.17,85.08,87.29,3
+"CLIP ViT-B/16, full FT",ekush,10,91.38,0.9,90.5,92.29,3
+"CLIP ViT-B/16, full FT",ekush,20,94.48,0.21,94.26,94.68,3
+"CLIP ViT-B/16, full FT",ekush,50,95.91,0.09,95.81,96.0,3
+"CLIP ViT-B/16, full FT",ekush,100,96.35,0.24,96.08,96.54,3
+"CLIP ViT-B/16, full FT",ekush,200,96.97,0.21,96.74,97.12,3
+"CLIP ViT-B/16, full FT",ekush,500,97.66,0.05,97.63,97.73,3
+"CLIP ViT-B/16, LoRA",aibangla,1,27.59,0.91,26.56,28.28,3
+"CLIP ViT-B/16, LoRA",aibangla,2,42.22,2.76,39.04,43.95,3
+"CLIP ViT-B/16, LoRA",aibangla,5,65.14,0.09,65.04,65.2,3
+"CLIP ViT-B/16, LoRA",aibangla,10,76.1,0.6,75.7,76.79,3
+"CLIP ViT-B/16, LoRA",aibangla,20,82.25,0.18,82.11,82.45,3
+"CLIP ViT-B/16, LoRA",aibangla,50,86.53,0.16,86.39,86.71,3
+"CLIP ViT-B/16, LoRA",aibangla,100,88.68,0.05,88.63,88.73,3
+"CLIP ViT-B/16, LoRA",aibangla,200,90.9,0.18,90.75,91.1,3
+"CLIP ViT-B/16, LoRA",aibangla,500,92.6,0.11,92.52,92.72,3
+"CLIP ViT-B/16, LoRA",banglalekha,1,38.2,2.58,35.6,40.77,3
+"CLIP ViT-B/16, LoRA",banglalekha,2,56.54,3.2,53.23,59.62,3
+"CLIP ViT-B/16, LoRA",banglalekha,5,78.17,2.14,75.71,79.64,3
+"CLIP ViT-B/16, LoRA",banglalekha,10,86.27,0.33,85.89,86.48,3
+"CLIP ViT-B/16, LoRA",banglalekha,20,90.05,0.02,90.03,90.06,3
+"CLIP ViT-B/16, LoRA",banglalekha,50,92.94,0.12,92.86,93.08,3
+"CLIP ViT-B/16, LoRA",banglalekha,100,93.75,0.21,93.58,93.98,3
+"CLIP ViT-B/16, LoRA",banglalekha,200,94.8,0.06,94.73,94.85,3
+"CLIP ViT-B/16, LoRA",banglalekha,500,95.61,0.08,95.53,95.68,3
+"CLIP ViT-B/16, LoRA",ekush,1,46.18,2.32,43.53,47.77,3
+"CLIP ViT-B/16, LoRA",ekush,2,62.55,1.28,61.61,64.01,3
+"CLIP ViT-B/16, LoRA",ekush,5,84.65,0.42,84.18,84.95,3
+"CLIP ViT-B/16, LoRA",ekush,10,90.09,0.66,89.57,90.83,3
+"CLIP ViT-B/16, LoRA",ekush,20,94.1,0.08,94.02,94.18,3
+"CLIP ViT-B/16, LoRA",ekush,50,95.45,0.04,95.42,95.49,3
+"CLIP ViT-B/16, LoRA",ekush,100,96.17,0.07,96.1,96.23,3
+"CLIP ViT-B/16, LoRA",ekush,200,96.81,0.04,96.77,96.84,3
+"CLIP ViT-B/16, LoRA",ekush,500,97.37,0.06,97.3,97.43,3
+Small CNN (scratch),aibangla,1,16.5,1.27,14.74,17.75,5
+Small CNN (scratch),aibangla,2,27.86,2.29,24.04,30.21,5
+Small CNN (scratch),aibangla,5,49.96,1.63,47.99,51.91,5
+Small CNN (scratch),aibangla,10,65.4,0.79,64.14,66.21,5
+Small CNN (scratch),aibangla,20,76.38,0.74,75.84,77.65,5
+Small CNN (scratch),aibangla,50,83.96,0.47,83.18,84.41,5
+Small CNN (scratch),aibangla,100,87.05,0.22,86.81,87.34,5
+Small CNN (scratch),aibangla,200,89.56,0.31,89.21,90.0,5
+Small CNN (scratch),aibangla,500,92.02,0.2,91.75,92.26,5
+Small CNN (scratch),banglalekha,1,26.94,2.28,23.97,29.61,5
+Small CNN (scratch),banglalekha,2,43.58,1.78,41.31,46.13,5
+Small CNN (scratch),banglalekha,5,69.19,1.54,67.65,71.71,5
+Small CNN (scratch),banglalekha,10,82.11,0.87,80.89,83.32,5
+Small CNN (scratch),banglalekha,20,88.67,0.29,88.27,88.93,5
+Small CNN (scratch),banglalekha,50,92.21,0.25,91.99,92.61,5
+Small CNN (scratch),banglalekha,100,93.49,0.09,93.38,93.6,5
+Small CNN (scratch),banglalekha,200,94.39,0.12,94.24,94.5,5
+Small CNN (scratch),banglalekha,500,95.38,0.14,95.19,95.53,5
+Small CNN (scratch),ekush,1,31.01,3.09,27.76,35.78,5
+Small CNN (scratch),ekush,2,46.24,2.08,44.52,49.67,5
+Small CNN (scratch),ekush,5,74.03,0.76,72.83,74.92,5
+Small CNN (scratch),ekush,10,85.54,0.63,84.82,86.22,5
+Small CNN (scratch),ekush,20,91.83,0.34,91.25,92.09,5
+Small CNN (scratch),ekush,50,94.6,0.22,94.34,94.9,5
+Small CNN (scratch),ekush,100,95.62,0.07,95.5,95.67,5
+Small CNN (scratch),ekush,200,96.41,0.07,96.32,96.49,5
+Small CNN (scratch),ekush,500,97.08,0.05,97.03,97.15,5
+"DINOv2-B/14, frozen probe",aibangla,1,14.85,1.17,13.23,16.55,5
+"DINOv2-B/14, frozen probe",aibangla,2,22.59,1.07,21.69,23.97,5
+"DINOv2-B/14, frozen probe",aibangla,5,35.22,0.74,34.38,36.2,5
+"DINOv2-B/14, frozen probe",aibangla,10,44.93,0.69,44.41,46.07,5
+"DINOv2-B/14, frozen probe",aibangla,20,54.28,0.48,53.64,54.82,5
+"DINOv2-B/14, frozen probe",aibangla,50,65.48,0.49,64.96,66.24,5
+"DINOv2-B/14, frozen probe",aibangla,100,71.03,0.44,70.57,71.74,5
+"DINOv2-B/14, frozen probe",aibangla,200,76.15,0.32,75.7,76.46,5
+"DINOv2-B/14, frozen probe",aibangla,500,81.26,0.2,81.05,81.56,5
+"DINOv2-B/14, frozen probe",banglalekha,1,21.17,1.64,19.66,23.74,5
+"DINOv2-B/14, frozen probe",banglalekha,2,30.35,1.18,29.44,32.34,5
+"DINOv2-B/14, frozen probe",banglalekha,5,44.95,1.12,43.76,46.81,5
+"DINOv2-B/14, frozen probe",banglalekha,10,57.57,0.89,56.58,58.55,5
+"DINOv2-B/14, frozen probe",banglalekha,20,68.14,0.5,67.58,68.85,5
+"DINOv2-B/14, frozen probe",banglalekha,50,77.31,0.51,76.88,77.93,5
+"DINOv2-B/14, frozen probe",banglalekha,100,81.66,0.23,81.34,81.96,5
+"DINOv2-B/14, frozen probe",banglalekha,200,85.03,0.14,84.84,85.19,5
+"DINOv2-B/14, frozen probe",banglalekha,500,88.16,0.09,88.07,88.3,5
+"DINOv2-B/14, frozen probe",ekush,1,23.81,2.31,19.85,25.82,5
+"DINOv2-B/14, frozen probe",ekush,2,33.45,1.25,31.8,35.17,5
+"DINOv2-B/14, frozen probe",ekush,5,51.37,1.31,49.24,52.8,5
+"DINOv2-B/14, frozen probe",ekush,10,63.96,0.93,62.82,65.39,5
+"DINOv2-B/14, frozen probe",ekush,20,73.97,0.41,73.33,74.39,5
+"DINOv2-B/14, frozen probe",ekush,50,82.5,0.24,82.24,82.8,5
+"DINOv2-B/14, frozen probe",ekush,100,86.2,0.35,85.65,86.54,5
+"DINOv2-B/14, frozen probe",ekush,200,88.86,0.26,88.51,89.18,5
+"DINOv2-B/14, frozen probe",ekush,500,91.5,0.1,91.36,91.63,5
+"DINOv2-B/14, full FT",aibangla,1,29.19,1.21,27.81,30.02,3
+"DINOv2-B/14, full FT",aibangla,2,46.07,2.04,43.82,47.82,3
+"DINOv2-B/14, full FT",aibangla,5,69.3,0.98,68.17,69.95,3
+"DINOv2-B/14, full FT",aibangla,10,79.75,0.95,78.66,80.31,3
+"DINOv2-B/14, full FT",aibangla,20,85.11,0.7,84.3,85.55,3
+"DINOv2-B/14, full FT",aibangla,50,88.68,0.21,88.44,88.85,3
+"DINOv2-B/14, full FT",aibangla,100,90.43,0.1,90.31,90.5,3
+"DINOv2-B/14, full FT",aibangla,200,92.28,0.17,92.09,92.42,3
+"DINOv2-B/14, full FT",aibangla,500,93.95,0.08,93.89,94.04,3
+"DINOv2-B/14, full FT",banglalekha,1,37.61,3.29,34.08,40.57,3
+"DINOv2-B/14, full FT",banglalekha,2,60.1,1.8,58.76,62.14,3
+"DINOv2-B/14, full FT",banglalekha,5,82.2,1.36,80.75,83.46,3
+"DINOv2-B/14, full FT",banglalekha,10,88.91,0.24,88.72,89.19,3
+"DINOv2-B/14, full FT",banglalekha,20,91.91,0.31,91.56,92.13,3
+"DINOv2-B/14, full FT",banglalekha,50,93.92,0.27,93.75,94.23,3
+"DINOv2-B/14, full FT",banglalekha,100,94.46,0.17,94.33,94.65,3
+"DINOv2-B/14, full FT",banglalekha,200,95.3,0.07,95.24,95.37,3
+"DINOv2-B/14, full FT",banglalekha,500,95.89,0.08,95.8,95.94,3
+"DINOv2-B/14, full FT",ekush,1,47.03,3.64,44.41,51.19,3
+"DINOv2-B/14, full FT",ekush,2,65.91,1.23,64.63,67.08,3
+"DINOv2-B/14, full FT",ekush,5,88.06,0.06,88.0,88.12,3
+"DINOv2-B/14, full FT",ekush,10,92.22,0.79,91.51,93.06,3
+"DINOv2-B/14, full FT",ekush,20,94.85,0.38,94.48,95.23,3
+"DINOv2-B/14, full FT",ekush,50,96.06,0.34,95.68,96.33,3
+"DINOv2-B/14, full FT",ekush,100,96.78,0.06,96.71,96.82,3
+"DINOv2-B/14, full FT",ekush,200,97.16,0.12,97.03,97.26,3
+"DINOv2-B/14, full FT",ekush,500,97.59,0.05,97.55,97.64,3
+"DINOv2-B/14, LoRA",aibangla,1,25.77,1.9,23.98,27.76,3
+"DINOv2-B/14, LoRA",aibangla,2,40.14,0.56,39.52,40.58,3
+"DINOv2-B/14, LoRA",aibangla,5,62.8,0.24,62.56,63.04,3
+"DINOv2-B/14, LoRA",aibangla,10,75.45,0.64,74.75,76.02,3
+"DINOv2-B/14, LoRA",aibangla,20,83.48,0.88,82.52,84.24,3
+"DINOv2-B/14, LoRA",aibangla,50,87.69,0.47,87.22,88.16,3
+"DINOv2-B/14, LoRA",aibangla,100,90.08,0.46,89.75,90.6,3
+"DINOv2-B/14, LoRA",aibangla,200,91.85,0.3,91.54,92.14,3
+"DINOv2-B/14, LoRA",aibangla,500,93.59,0.11,93.52,93.71,3
+"DINOv2-B/14, LoRA",banglalekha,1,34.05,4.2,31.62,38.9,3
+"DINOv2-B/14, LoRA",banglalekha,2,51.99,1.46,50.45,53.36,3
+"DINOv2-B/14, LoRA",banglalekha,5,76.35,0.91,75.29,76.92,3
+"DINOv2-B/14, LoRA",banglalekha,10,86.95,0.79,86.4,87.86,3
+"DINOv2-B/14, LoRA",banglalekha,20,90.89,0.27,90.65,91.19,3
+"DINOv2-B/14, LoRA",banglalekha,50,93.47,0.07,93.39,93.53,3
+"DINOv2-B/14, LoRA",banglalekha,100,94.4,0.13,94.27,94.54,3
+"DINOv2-B/14, LoRA",banglalekha,200,95.3,0.18,95.09,95.43,3
+"DINOv2-B/14, LoRA",banglalekha,500,95.99,0.03,95.97,96.02,3
+"DINOv2-B/14, LoRA",ekush,1,38.9,1.91,37.43,41.06,3
+"DINOv2-B/14, LoRA",ekush,2,60.66,0.72,59.83,61.12,3
+"DINOv2-B/14, LoRA",ekush,5,84.18,0.38,83.8,84.56,3
+"DINOv2-B/14, LoRA",ekush,10,90.86,0.81,90.12,91.73,3
+"DINOv2-B/14, LoRA",ekush,20,94.69,0.23,94.43,94.89,3
+"DINOv2-B/14, LoRA",ekush,50,96.24,0.09,96.14,96.32,3
+"DINOv2-B/14, LoRA",ekush,100,96.61,0.15,96.46,96.77,3
+"DINOv2-B/14, LoRA",ekush,200,97.23,0.04,97.2,97.26,3
+"DINOv2-B/14, LoRA",ekush,500,97.65,0.04,97.6,97.68,3
+"DINOv2-S/14, frozen probe",aibangla,1,15.15,0.93,14.1,16.66,5
+"DINOv2-S/14, frozen probe",aibangla,2,22.08,1.63,19.91,24.02,5
+"DINOv2-S/14, frozen probe",aibangla,5,35.19,1.25,33.48,36.54,5
+"DINOv2-S/14, frozen probe",aibangla,10,44.43,0.83,43.23,45.24,5
+"DINOv2-S/14, frozen probe",aibangla,20,54.53,0.36,54.07,55.06,5
+"DINOv2-S/14, frozen probe",aibangla,50,64.21,0.65,63.38,65.11,5
+"DINOv2-S/14, frozen probe",aibangla,100,70.07,0.23,69.9,70.48,5
+"DINOv2-S/14, frozen probe",aibangla,200,74.91,0.18,74.68,75.16,5
+"DINOv2-S/14, frozen probe",aibangla,500,79.59,0.14,79.38,79.75,5
+"DINOv2-S/14, frozen probe",banglalekha,1,21.04,2.5,18.15,24.27,5
+"DINOv2-S/14, frozen probe",banglalekha,2,30.04,1.38,27.64,31.13,5
+"DINOv2-S/14, frozen probe",banglalekha,5,44.56,0.87,43.45,45.6,5
+"DINOv2-S/14, frozen probe",banglalekha,10,57.46,0.38,56.83,57.77,5
+"DINOv2-S/14, frozen probe",banglalekha,20,67.29,0.26,66.97,67.67,5
+"DINOv2-S/14, frozen probe",banglalekha,50,76.19,0.13,76.03,76.4,5
+"DINOv2-S/14, frozen probe",banglalekha,100,80.63,0.09,80.52,80.72,5
+"DINOv2-S/14, frozen probe",banglalekha,200,84.15,0.07,84.09,84.24,5
+"DINOv2-S/14, frozen probe",banglalekha,500,87.4,0.21,87.06,87.61,5
+"DINOv2-S/14, frozen probe",ekush,1,23.85,1.85,20.62,25.12,5
+"DINOv2-S/14, frozen probe",ekush,2,33.35,0.37,32.99,33.91,5
+"DINOv2-S/14, frozen probe",ekush,5,51.31,1.12,49.43,52.45,5
+"DINOv2-S/14, frozen probe",ekush,10,64.04,0.91,63.44,65.65,5
+"DINOv2-S/14, frozen probe",ekush,20,72.93,0.82,71.75,73.75,5
+"DINOv2-S/14, frozen probe",ekush,50,81.4,0.48,80.76,82.04,5
+"DINOv2-S/14, frozen probe",ekush,100,84.85,0.22,84.58,85.06,5
+"DINOv2-S/14, frozen probe",ekush,200,87.8,0.24,87.59,88.09,5
+"DINOv2-S/14, frozen probe",ekush,500,90.68,0.06,90.62,90.75,5
+"DINOv2-S/14, full FT",aibangla,1,26.43,1.14,25.11,27.13,3
+"DINOv2-S/14, full FT",aibangla,2,40.79,0.76,40.3,41.67,3
+"DINOv2-S/14, full FT",aibangla,5,63.37,2.16,61.07,65.37,3
+"DINOv2-S/14, full FT",aibangla,10,75.41,1.23,74.24,76.69,3
+"DINOv2-S/14, full FT",aibangla,20,82.42,0.4,82.19,82.88,3
+"DINOv2-S/14, full FT",aibangla,50,86.96,0.51,86.54,87.52,3
+"DINOv2-S/14, full FT",aibangla,100,88.83,0.27,88.52,89.01,3
+"DINOv2-S/14, full FT",aibangla,200,91.58,0.06,91.51,91.62,3
+"DINOv2-S/14, full FT",aibangla,500,93.88,0.13,93.74,93.99,3
+"DINOv2-S/14, full FT",banglalekha,1,37.16,3.15,34.17,40.46,3
+"DINOv2-S/14, full FT",banglalekha,2,53.44,3.31,49.7,55.99,3
+"DINOv2-S/14, full FT",banglalekha,5,76.48,0.94,75.59,77.45,3
+"DINOv2-S/14, full FT",banglalekha,10,86.43,0.43,86.03,86.87,3
+"DINOv2-S/14, full FT",banglalekha,20,90.26,0.33,89.89,90.55,3
+"DINOv2-S/14, full FT",banglalekha,50,92.92,0.22,92.67,93.1,3
+"DINOv2-S/14, full FT",banglalekha,100,93.85,0.15,93.71,94.01,3
+"DINOv2-S/14, full FT",banglalekha,200,95.04,0.17,94.89,95.22,3
+"DINOv2-S/14, full FT",banglalekha,500,96.07,0.13,95.92,96.17,3
+"DINOv2-S/14, full FT",ekush,1,43.43,2.99,40.04,45.69,3
+"DINOv2-S/14, full FT",ekush,2,63.99,3.6,61.35,68.09,3
+"DINOv2-S/14, full FT",ekush,5,83.98,0.28,83.73,84.28,3
+"DINOv2-S/14, full FT",ekush,10,90.69,0.15,90.52,90.79,3
+"DINOv2-S/14, full FT",ekush,20,94.15,0.07,94.11,94.23,3
+"DINOv2-S/14, full FT",ekush,50,95.75,0.1,95.66,95.86,3
+"DINOv2-S/14, full FT",ekush,100,96.15,0.1,96.04,96.22,3
+"DINOv2-S/14, full FT",ekush,200,97.08,0.08,97.03,97.17,3
+"DINOv2-S/14, full FT",ekush,500,97.51,0.11,97.39,97.61,3
+"DINOv2-S/14, LoRA",aibangla,1,24.66,0.97,23.63,25.54,3
+"DINOv2-S/14, LoRA",aibangla,2,38.17,1.09,36.94,39.04,3
+"DINOv2-S/14, LoRA",aibangla,5,59.96,1.27,58.92,61.38,3
+"DINOv2-S/14, LoRA",aibangla,10,73.87,1.33,72.48,75.12,3
+"DINOv2-S/14, LoRA",aibangla,20,81.38,0.69,80.66,82.03,3
+"DINOv2-S/14, LoRA",aibangla,50,86.78,0.44,86.37,87.25,3
+"DINOv2-S/14, LoRA",aibangla,100,88.21,0.28,87.94,88.5,3
+"DINOv2-S/14, LoRA",aibangla,200,91.12,0.2,90.88,91.23,3
+"DINOv2-S/14, LoRA",aibangla,500,93.07,0.02,93.06,93.1,3
+"DINOv2-S/14, LoRA",banglalekha,1,33.45,0.94,32.37,34.1,3
+"DINOv2-S/14, LoRA",banglalekha,2,51.91,2.5,49.28,54.26,3
+"DINOv2-S/14, LoRA",banglalekha,5,74.21,0.53,73.59,74.53,3
+"DINOv2-S/14, LoRA",banglalekha,10,86.27,0.3,85.92,86.49,3
+"DINOv2-S/14, LoRA",banglalekha,20,90.67,0.3,90.43,91.0,3
+"DINOv2-S/14, LoRA",banglalekha,50,92.94,0.04,92.92,92.99,3
+"DINOv2-S/14, LoRA",banglalekha,100,93.89,0.19,93.7,94.08,3
+"DINOv2-S/14, LoRA",banglalekha,200,95.03,0.21,94.85,95.26,3
+"DINOv2-S/14, LoRA",banglalekha,500,95.8,0.01,95.79,95.81,3
+"DINOv2-S/14, LoRA",ekush,1,37.46,1.03,36.7,38.64,3
+"DINOv2-S/14, LoRA",ekush,2,56.53,1.2,55.15,57.39,3
+"DINOv2-S/14, LoRA",ekush,5,81.8,0.68,81.24,82.55,3
+"DINOv2-S/14, LoRA",ekush,10,89.66,0.34,89.33,90.01,3
+"DINOv2-S/14, LoRA",ekush,20,93.74,0.18,93.56,93.93,3
+"DINOv2-S/14, LoRA",ekush,50,95.55,0.14,95.39,95.65,3
+"DINOv2-S/14, LoRA",ekush,100,96.28,0.12,96.16,96.4,3
+"DINOv2-S/14, LoRA",ekush,200,96.89,0.32,96.54,97.18,3
+"DINOv2-S/14, LoRA",ekush,500,97.47,0.06,97.4,97.51,3
+"MAE ViT-B/16, frozen probe",aibangla,1,16.51,1.3,14.96,18.35,5
+"MAE ViT-B/16, frozen probe",aibangla,2,23.66,1.71,21.32,25.3,5
+"MAE ViT-B/16, frozen probe",aibangla,5,38.97,0.47,38.46,39.6,5
+"MAE ViT-B/16, frozen probe",aibangla,10,48.63,0.53,48.09,49.31,5
+"MAE ViT-B/16, frozen probe",aibangla,20,58.97,0.52,58.37,59.78,5
+"MAE ViT-B/16, frozen probe",aibangla,50,69.18,0.45,68.57,69.78,5
+"MAE ViT-B/16, frozen probe",aibangla,100,74.98,0.19,74.71,75.17,5
+"MAE ViT-B/16, frozen probe",aibangla,200,79.32,0.23,78.99,79.6,5
+"MAE ViT-B/16, frozen probe",aibangla,500,83.99,0.24,83.62,84.23,5
+"MAE ViT-B/16, frozen probe",banglalekha,1,23.52,2.75,19.55,26.46,5
+"MAE ViT-B/16, frozen probe",banglalekha,2,34.55,1.42,32.13,35.6,5
+"MAE ViT-B/16, frozen probe",banglalekha,5,51.27,0.79,50.31,52.21,5
+"MAE ViT-B/16, frozen probe",banglalekha,10,63.81,0.3,63.32,64.03,5
+"MAE ViT-B/16, frozen probe",banglalekha,20,73.12,0.67,71.95,73.64,5
+"MAE ViT-B/16, frozen probe",banglalekha,50,81.22,0.68,80.65,82.01,5
+"MAE ViT-B/16, frozen probe",banglalekha,100,85.15,0.29,84.71,85.53,5
+"MAE ViT-B/16, frozen probe",banglalekha,200,87.99,0.18,87.83,88.25,5
+"MAE ViT-B/16, frozen probe",banglalekha,500,90.56,0.1,90.47,90.72,5
+"MAE ViT-B/16, frozen probe",ekush,1,28.82,1.33,26.88,30.43,5
+"MAE ViT-B/16, frozen probe",ekush,2,40.27,1.19,38.92,41.9,5
+"MAE ViT-B/16, frozen probe",ekush,5,58.41,0.98,57.47,60.01,5
+"MAE ViT-B/16, frozen probe",ekush,10,69.98,0.65,69.21,70.93,5
+"MAE ViT-B/16, frozen probe",ekush,20,78.29,0.54,77.4,78.81,5
+"MAE ViT-B/16, frozen probe",ekush,50,85.64,0.35,85.26,86.02,5
+"MAE ViT-B/16, frozen probe",ekush,100,88.69,0.19,88.46,88.92,5
+"MAE ViT-B/16, frozen probe",ekush,200,90.89,0.17,90.68,91.11,5
+"MAE ViT-B/16, frozen probe",ekush,500,93.06,0.15,92.84,93.24,5
+"MAE ViT-B/16, full FT",aibangla,1,24.18,2.58,21.3,26.29,3
+"MAE ViT-B/16, full FT",aibangla,2,39.7,2.75,37.35,42.73,3
+"MAE ViT-B/16, full FT",aibangla,5,62.67,1.47,61.0,63.76,3
+"MAE ViT-B/16, full FT",aibangla,10,74.92,0.94,74.24,75.99,3
+"MAE ViT-B/16, full FT",aibangla,20,82.39,0.46,82.04,82.91,3
+"MAE ViT-B/16, full FT",aibangla,50,87.13,0.4,86.71,87.51,3
+"MAE ViT-B/16, full FT",aibangla,100,88.99,0.33,88.61,89.22,3
+"MAE ViT-B/16, full FT",aibangla,200,91.74,0.22,91.53,91.97,3
+"MAE ViT-B/16, full FT",aibangla,500,93.68,0.09,93.59,93.76,3
+"MAE ViT-B/16, full FT",banglalekha,1,35.74,3.68,32.41,39.69,3
+"MAE ViT-B/16, full FT",banglalekha,2,56.68,1.72,54.76,58.09,3
+"MAE ViT-B/16, full FT",banglalekha,5,77.76,1.1,76.55,78.68,3
+"MAE ViT-B/16, full FT",banglalekha,10,87.2,0.43,86.88,87.68,3
+"MAE ViT-B/16, full FT",banglalekha,20,90.96,0.27,90.65,91.14,3
+"MAE ViT-B/16, full FT",banglalekha,50,93.26,0.16,93.08,93.41,3
+"MAE ViT-B/16, full FT",banglalekha,100,94.22,0.17,94.05,94.39,3
+"MAE ViT-B/16, full FT",banglalekha,200,95.11,0.4,94.66,95.44,3
+"MAE ViT-B/16, full FT",banglalekha,500,96.04,0.06,95.97,96.08,3
+"MAE ViT-B/16, full FT",ekush,1,40.58,1.08,39.35,41.36,3
+"MAE ViT-B/16, full FT",ekush,2,63.23,1.75,61.76,65.17,3
+"MAE ViT-B/16, full FT",ekush,5,85.0,0.53,84.54,85.58,3
+"MAE ViT-B/16, full FT",ekush,10,90.56,0.55,90.19,91.19,3
+"MAE ViT-B/16, full FT",ekush,20,94.15,0.12,94.01,94.24,3
+"MAE ViT-B/16, full FT",ekush,50,95.59,0.2,95.36,95.71,3
+"MAE ViT-B/16, full FT",ekush,100,96.11,0.16,95.95,96.28,3
+"MAE ViT-B/16, full FT",ekush,200,96.85,0.04,96.82,96.89,3
+"MAE ViT-B/16, full FT",ekush,500,97.49,0.02,97.47,97.5,3
+"MAE ViT-B/16, LoRA",aibangla,1,21.29,2.16,18.88,23.05,3
+"MAE ViT-B/16, LoRA",aibangla,2,33.74,1.72,32.36,35.67,3
+"MAE ViT-B/16, LoRA",aibangla,5,56.12,1.78,54.12,57.52,3
+"MAE ViT-B/16, LoRA",aibangla,10,69.42,0.78,68.53,69.94,3
+"MAE ViT-B/16, LoRA",aibangla,20,78.76,0.52,78.44,79.37,3
+"MAE ViT-B/16, LoRA",aibangla,50,84.75,0.56,84.35,85.39,3
+"MAE ViT-B/16, LoRA",aibangla,100,86.94,0.38,86.6,87.36,3
+"MAE ViT-B/16, LoRA",aibangla,200,89.7,0.16,89.53,89.84,3
+"MAE ViT-B/16, LoRA",aibangla,500,92.71,0.04,92.66,92.74,3
+"MAE ViT-B/16, LoRA",banglalekha,1,31.65,3.89,27.4,35.03,3
+"MAE ViT-B/16, LoRA",banglalekha,2,51.55,2.48,49.21,54.15,3
+"MAE ViT-B/16, LoRA",banglalekha,5,71.94,0.85,71.09,72.8,3
+"MAE ViT-B/16, LoRA",banglalekha,10,84.05,0.49,83.51,84.48,3
+"MAE ViT-B/16, LoRA",banglalekha,20,88.75,0.21,88.6,88.99,3
+"MAE ViT-B/16, LoRA",banglalekha,50,91.94,0.17,91.8,92.14,3
+"MAE ViT-B/16, LoRA",banglalekha,100,93.17,0.18,93.01,93.37,3
+"MAE ViT-B/16, LoRA",banglalekha,200,94.7,0.26,94.41,94.87,3
+"MAE ViT-B/16, LoRA",banglalekha,500,95.66,0.04,95.63,95.7,3
+"MAE ViT-B/16, LoRA",ekush,1,37.03,0.44,36.6,37.48,3
+"MAE ViT-B/16, LoRA",ekush,2,56.04,1.52,55.1,57.79,3
+"MAE ViT-B/16, LoRA",ekush,5,79.02,0.6,78.46,79.65,3
+"MAE ViT-B/16, LoRA",ekush,10,87.49,0.58,86.83,87.93,3
+"MAE ViT-B/16, LoRA",ekush,20,92.38,0.38,91.94,92.6,3
+"MAE ViT-B/16, LoRA",ekush,50,94.67,0.26,94.37,94.82,3
+"MAE ViT-B/16, LoRA",ekush,100,95.42,0.2,95.28,95.66,3
+"MAE ViT-B/16, LoRA",ekush,200,96.56,0.19,96.36,96.74,3
+"MAE ViT-B/16, LoRA",ekush,500,97.35,0.08,97.26,97.43,3
+"ResNet-50 (IN-1k), frozen probe",aibangla,1,11.41,0.82,10.67,12.59,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,2,16.23,1.51,13.98,18.17,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,5,26.09,0.69,25.32,26.96,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,10,34.06,0.76,33.25,35.15,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,20,43.22,0.39,42.7,43.8,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,50,53.4,0.49,52.89,54.12,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,100,60.95,0.31,60.49,61.27,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,200,66.88,0.15,66.7,67.03,5
+"ResNet-50 (IN-1k), frozen probe",aibangla,500,73.23,0.44,72.69,73.72,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,1,17.67,2.14,15.18,19.85,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,2,25.67,1.46,23.17,26.63,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,5,37.88,1.35,36.12,39.44,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,10,48.84,0.37,48.48,49.46,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,20,58.48,0.69,57.77,59.6,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,50,68.15,0.43,67.54,68.59,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,100,74.52,0.26,74.18,74.91,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,200,78.88,0.17,78.69,79.05,5
+"ResNet-50 (IN-1k), frozen probe",banglalekha,500,83.24,0.15,83.0,83.4,5
+"ResNet-50 (IN-1k), frozen probe",ekush,1,19.83,1.35,18.05,21.36,5
+"ResNet-50 (IN-1k), frozen probe",ekush,2,30.02,1.58,27.24,31.2,5
+"ResNet-50 (IN-1k), frozen probe",ekush,5,44.99,0.73,43.82,45.84,5
+"ResNet-50 (IN-1k), frozen probe",ekush,10,56.09,1.28,54.31,57.25,5
+"ResNet-50 (IN-1k), frozen probe",ekush,20,65.95,0.64,64.94,66.52,5
+"ResNet-50 (IN-1k), frozen probe",ekush,50,75.18,0.21,74.94,75.44,5
+"ResNet-50 (IN-1k), frozen probe",ekush,100,79.93,0.27,79.53,80.21,5
+"ResNet-50 (IN-1k), frozen probe",ekush,200,83.57,0.36,83.11,84.05,5
+"ResNet-50 (IN-1k), frozen probe",ekush,500,87.27,0.17,87.06,87.53,5
+"ResNet-50 (IN-1k), full FT",aibangla,1,21.17,0.65,20.62,21.89,3
+"ResNet-50 (IN-1k), full FT",aibangla,2,36.92,0.65,36.19,37.43,3
+"ResNet-50 (IN-1k), full FT",aibangla,5,61.97,1.39,60.49,63.25,3
+"ResNet-50 (IN-1k), full FT",aibangla,10,74.37,0.74,73.74,75.18,3
+"ResNet-50 (IN-1k), full FT",aibangla,20,81.37,1.08,80.12,82.03,3
+"ResNet-50 (IN-1k), full FT",aibangla,50,86.29,0.11,86.17,86.39,3
+"ResNet-50 (IN-1k), full FT",aibangla,100,87.93,0.26,87.75,88.22,3
+"ResNet-50 (IN-1k), full FT",aibangla,200,90.5,0.1,90.44,90.61,3
+"ResNet-50 (IN-1k), full FT",aibangla,500,92.99,0.26,92.81,93.29,3
+"ResNet-50 (IN-1k), full FT",banglalekha,1,29.64,0.31,29.44,29.99,3
+"ResNet-50 (IN-1k), full FT",banglalekha,2,51.93,2.2,49.44,53.64,3
+"ResNet-50 (IN-1k), full FT",banglalekha,5,76.62,1.56,74.96,78.07,3
+"ResNet-50 (IN-1k), full FT",banglalekha,10,86.68,0.56,86.05,87.13,3
+"ResNet-50 (IN-1k), full FT",banglalekha,20,90.6,0.27,90.29,90.78,3
+"ResNet-50 (IN-1k), full FT",banglalekha,50,92.86,0.17,92.68,93.02,3
+"ResNet-50 (IN-1k), full FT",banglalekha,100,93.79,0.11,93.68,93.89,3
+"ResNet-50 (IN-1k), full FT",banglalekha,200,94.89,0.15,94.74,95.04,3
+"ResNet-50 (IN-1k), full FT",banglalekha,500,95.86,0.05,95.82,95.92,3
+"ResNet-50 (IN-1k), full FT",ekush,1,34.41,0.67,33.69,35.02,3
+"ResNet-50 (IN-1k), full FT",ekush,2,58.48,1.07,57.58,59.66,3
+"ResNet-50 (IN-1k), full FT",ekush,5,83.19,1.07,82.53,84.42,3
+"ResNet-50 (IN-1k), full FT",ekush,10,90.07,1.11,88.8,90.86,3
+"ResNet-50 (IN-1k), full FT",ekush,20,93.94,0.15,93.78,94.07,3
+"ResNet-50 (IN-1k), full FT",ekush,50,95.52,0.13,95.4,95.66,3
+"ResNet-50 (IN-1k), full FT",ekush,100,96.03,0.21,95.8,96.22,3
+"ResNet-50 (IN-1k), full FT",ekush,200,96.87,0.07,96.8,96.93,3
+"ResNet-50 (IN-1k), full FT",ekush,500,97.42,0.04,97.39,97.46,3
+"SigLIP ViT-B/16, frozen probe",aibangla,1,20.54,1.82,18.87,23.33,5
+"SigLIP ViT-B/16, frozen probe",aibangla,2,30.16,1.35,28.79,32.36,5
+"SigLIP ViT-B/16, frozen probe",aibangla,5,43.74,0.59,42.86,44.25,5
+"SigLIP ViT-B/16, frozen probe",aibangla,10,53.28,0.9,52.3,54.72,5
+"SigLIP ViT-B/16, frozen probe",aibangla,20,61.42,1.16,59.82,62.94,5
+"SigLIP ViT-B/16, frozen probe",aibangla,50,69.72,0.48,69.02,70.12,5
+"SigLIP ViT-B/16, frozen probe",aibangla,100,75.07,0.17,74.82,75.2,5
+"SigLIP ViT-B/16, frozen probe",aibangla,200,78.71,0.26,78.33,79.07,5
+"SigLIP ViT-B/16, frozen probe",aibangla,500,82.36,0.15,82.19,82.58,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,1,30.37,1.73,28.25,32.33,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,2,42.04,1.24,41.08,44.12,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,5,56.64,1.24,55.33,58.61,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,10,67.17,0.6,66.35,67.73,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,20,74.89,0.39,74.34,75.28,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,50,81.73,0.29,81.41,82.14,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,100,85.08,0.24,84.86,85.41,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,200,87.22,0.18,86.92,87.4,5
+"SigLIP ViT-B/16, frozen probe",banglalekha,500,89.58,0.07,89.48,89.66,5
+"SigLIP ViT-B/16, frozen probe",ekush,1,34.23,1.99,31.57,36.51,5
+"SigLIP ViT-B/16, frozen probe",ekush,2,46.43,1.8,43.72,48.57,5
+"SigLIP ViT-B/16, frozen probe",ekush,5,63.07,0.81,61.68,63.67,5
+"SigLIP ViT-B/16, frozen probe",ekush,10,72.91,0.46,72.51,73.7,5
+"SigLIP ViT-B/16, frozen probe",ekush,20,80.35,0.45,79.9,80.9,5
+"SigLIP ViT-B/16, frozen probe",ekush,50,86.0,0.16,85.84,86.21,5
+"SigLIP ViT-B/16, frozen probe",ekush,100,88.59,0.06,88.49,88.63,5
+"SigLIP ViT-B/16, frozen probe",ekush,200,90.59,0.12,90.41,90.74,5
+"SigLIP ViT-B/16, frozen probe",ekush,500,92.4,0.12,92.23,92.57,5
+"SigLIP ViT-B/16, full FT",aibangla,1,30.46,1.54,28.69,31.53,3
+"SigLIP ViT-B/16, full FT",aibangla,2,46.18,1.42,45.01,47.76,3
+"SigLIP ViT-B/16, full FT",aibangla,5,67.99,1.58,66.62,69.73,3
+"SigLIP ViT-B/16, full FT",aibangla,10,77.57,2.06,75.38,79.48,3
+"SigLIP ViT-B/16, full FT",aibangla,20,83.74,0.76,82.87,84.26,3
+"SigLIP ViT-B/16, full FT",aibangla,50,88.13,0.27,87.89,88.43,3
+"SigLIP ViT-B/16, full FT",aibangla,100,89.91,0.42,89.45,90.27,3
+"SigLIP ViT-B/16, full FT",aibangla,200,91.98,0.23,91.73,92.2,3
+"SigLIP ViT-B/16, full FT",aibangla,500,94.01,0.05,93.98,94.06,3
+"SigLIP ViT-B/16, full FT",banglalekha,1,44.06,2.6,42.5,47.06,3
+"SigLIP ViT-B/16, full FT",banglalekha,2,61.45,2.61,59.1,64.26,3
+"SigLIP ViT-B/16, full FT",banglalekha,5,80.44,1.96,78.32,82.2,3
+"SigLIP ViT-B/16, full FT",banglalekha,10,88.2,0.97,87.57,89.32,3
+"SigLIP ViT-B/16, full FT",banglalekha,20,90.94,0.31,90.6,91.22,3
+"SigLIP ViT-B/16, full FT",banglalekha,50,93.9,0.12,93.76,93.98,3
+"SigLIP ViT-B/16, full FT",banglalekha,100,94.4,0.14,94.25,94.53,3
+"SigLIP ViT-B/16, full FT",banglalekha,200,95.32,0.06,95.28,95.38,3
+"SigLIP ViT-B/16, full FT",banglalekha,500,96.15,0.09,96.07,96.25,3
+"SigLIP ViT-B/16, full FT",ekush,1,51.74,2.62,49.24,54.46,3
+"SigLIP ViT-B/16, full FT",ekush,2,68.09,1.03,66.91,68.8,3
+"SigLIP ViT-B/16, full FT",ekush,5,85.98,0.76,85.14,86.62,3
+"SigLIP ViT-B/16, full FT",ekush,10,91.39,0.4,91.01,91.8,3
+"SigLIP ViT-B/16, full FT",ekush,20,94.94,0.37,94.56,95.29,3
+"SigLIP ViT-B/16, full FT",ekush,50,95.98,0.08,95.89,96.05,3
+"SigLIP ViT-B/16, full FT",ekush,100,96.64,0.05,96.58,96.68,3
+"SigLIP ViT-B/16, full FT",ekush,200,97.07,0.09,96.98,97.16,3
+"SigLIP ViT-B/16, full FT",ekush,500,97.61,0.02,97.59,97.62,3
+"SigLIP ViT-B/16, LoRA",aibangla,1,29.26,2.81,26.36,31.98,3
+"SigLIP ViT-B/16, LoRA",aibangla,2,43.48,0.88,42.89,44.49,3
+"SigLIP ViT-B/16, LoRA",aibangla,5,65.81,2.03,63.87,67.92,3
+"SigLIP ViT-B/16, LoRA",aibangla,10,76.25,1.75,74.24,77.44,3
+"SigLIP ViT-B/16, LoRA",aibangla,20,82.93,0.59,82.26,83.37,3
+"SigLIP ViT-B/16, LoRA",aibangla,50,87.51,0.3,87.23,87.82,3
+"SigLIP ViT-B/16, LoRA",aibangla,100,88.84,0.56,88.2,89.17,3
+"SigLIP ViT-B/16, LoRA",aibangla,200,91.07,0.44,90.64,91.51,3
+"SigLIP ViT-B/16, LoRA",aibangla,500,93.15,0.08,93.06,93.21,3
+"SigLIP ViT-B/16, LoRA",banglalekha,1,41.32,2.32,39.05,43.69,3
+"SigLIP ViT-B/16, LoRA",banglalekha,2,59.96,2.38,58.25,62.68,3
+"SigLIP ViT-B/16, LoRA",banglalekha,5,79.21,0.6,78.58,79.78,3
+"SigLIP ViT-B/16, LoRA",banglalekha,10,86.99,0.61,86.4,87.63,3
+"SigLIP ViT-B/16, LoRA",banglalekha,20,90.88,0.44,90.42,91.29,3
+"SigLIP ViT-B/16, LoRA",banglalekha,50,93.13,0.28,92.82,93.37,3
+"SigLIP ViT-B/16, LoRA",banglalekha,100,94.08,0.11,93.98,94.2,3
+"SigLIP ViT-B/16, LoRA",banglalekha,200,95.03,0.08,94.94,95.1,3
+"SigLIP ViT-B/16, LoRA",banglalekha,500,95.83,0.07,95.78,95.91,3
+"SigLIP ViT-B/16, LoRA",ekush,1,50.75,2.54,48.6,53.56,3
+"SigLIP ViT-B/16, LoRA",ekush,2,66.61,0.41,66.37,67.08,3
+"SigLIP ViT-B/16, LoRA",ekush,5,85.87,1.35,84.44,87.12,3
+"SigLIP ViT-B/16, LoRA",ekush,10,90.66,0.81,90.0,91.56,3
+"SigLIP ViT-B/16, LoRA",ekush,20,94.07,0.19,93.85,94.19,3
+"SigLIP ViT-B/16, LoRA",ekush,50,95.68,0.2,95.45,95.8,3
+"SigLIP ViT-B/16, LoRA",ekush,100,96.35,0.03,96.33,96.38,3
+"SigLIP ViT-B/16, LoRA",ekush,200,96.89,0.27,96.64,97.18,3
+"SigLIP ViT-B/16, LoRA",ekush,500,97.37,0.05,97.33,97.43,3
+"ViT-B/16 (IN-21k), frozen probe",aibangla,1,14.48,0.55,13.63,15.03,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,2,22.03,1.38,20.64,23.98,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,5,34.79,1.43,33.46,36.93,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,10,44.59,0.66,43.7,45.35,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,20,54.38,0.67,53.51,55.13,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,50,64.3,0.45,63.79,64.75,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,100,70.67,0.19,70.46,70.83,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,200,75.66,0.14,75.49,75.86,5
+"ViT-B/16 (IN-21k), frozen probe",aibangla,500,80.84,0.21,80.59,81.08,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,1,21.2,2.9,18.42,24.96,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,2,30.54,0.77,29.68,31.45,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,5,45.24,0.71,44.28,46.18,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,10,57.33,0.67,56.89,58.52,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,20,67.43,0.6,66.79,68.24,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,50,76.32,0.22,76.03,76.63,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,100,80.95,0.14,80.74,81.08,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,200,84.34,0.26,84.08,84.66,5
+"ViT-B/16 (IN-21k), frozen probe",banglalekha,500,87.71,0.16,87.47,87.91,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,1,24.08,2.0,21.17,26.19,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,2,35.11,1.11,33.42,35.99,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,5,51.57,0.95,50.17,52.75,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,10,63.44,0.98,61.87,64.56,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,20,73.23,0.4,72.86,73.86,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,50,81.63,0.35,81.24,82.1,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,100,85.49,0.21,85.29,85.73,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,200,88.32,0.18,88.17,88.6,5
+"ViT-B/16 (IN-21k), frozen probe",ekush,500,90.91,0.03,90.88,90.95,5
+"ViT-B/16 (IN-21k), full FT",aibangla,1,26.57,0.54,26.23,27.2,3
+"ViT-B/16 (IN-21k), full FT",aibangla,2,39.82,0.8,39.1,40.68,3
+"ViT-B/16 (IN-21k), full FT",aibangla,5,61.15,1.95,59.27,63.16,3
+"ViT-B/16 (IN-21k), full FT",aibangla,10,74.25,0.86,73.58,75.22,3
+"ViT-B/16 (IN-21k), full FT",aibangla,20,82.38,0.69,81.65,83.03,3
+"ViT-B/16 (IN-21k), full FT",aibangla,50,87.0,0.54,86.53,87.58,3
+"ViT-B/16 (IN-21k), full FT",aibangla,100,89.54,0.08,89.45,89.61,3
+"ViT-B/16 (IN-21k), full FT",aibangla,200,91.84,0.38,91.49,92.24,3
+"ViT-B/16 (IN-21k), full FT",aibangla,500,93.87,0.45,93.35,94.17,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,1,35.3,3.54,31.68,38.77,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,2,54.45,2.62,52.93,57.47,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,5,76.57,0.88,75.86,77.55,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,10,86.51,0.28,86.29,86.82,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,20,90.97,0.11,90.84,91.03,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,50,93.37,0.26,93.14,93.65,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,100,94.37,0.19,94.15,94.52,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,200,95.25,0.07,95.18,95.32,3
+"ViT-B/16 (IN-21k), full FT",banglalekha,500,95.98,0.1,95.86,96.06,3
+"ViT-B/16 (IN-21k), full FT",ekush,1,43.06,1.37,41.55,44.22,3
+"ViT-B/16 (IN-21k), full FT",ekush,2,60.72,1.25,59.27,61.5,3
+"ViT-B/16 (IN-21k), full FT",ekush,5,83.69,0.57,83.03,84.05,3
+"ViT-B/16 (IN-21k), full FT",ekush,10,90.49,0.59,89.87,91.04,3
+"ViT-B/16 (IN-21k), full FT",ekush,20,94.21,0.17,94.06,94.39,3
+"ViT-B/16 (IN-21k), full FT",ekush,50,95.87,0.17,95.71,96.05,3
+"ViT-B/16 (IN-21k), full FT",ekush,100,96.51,0.06,96.45,96.55,3
+"ViT-B/16 (IN-21k), full FT",ekush,200,97.08,0.07,97.01,97.14,3
+"ViT-B/16 (IN-21k), full FT",ekush,500,97.61,0.08,97.52,97.67,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,1,24.01,0.49,23.65,24.57,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,2,35.73,1.51,34.22,37.23,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,5,56.08,1.23,54.92,57.36,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,10,70.53,0.38,70.15,70.91,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,20,79.03,0.45,78.58,79.48,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,50,85.23,0.38,84.79,85.49,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,100,88.12,0.3,87.82,88.42,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,200,90.61,0.22,90.38,90.8,3
+"ViT-B/16 (IN-21k), LoRA",aibangla,500,93.23,0.05,93.17,93.27,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,1,32.93,3.1,29.9,36.1,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,2,48.26,1.58,47.15,50.06,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,5,71.55,1.42,69.97,72.73,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,10,83.37,0.52,82.91,83.94,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,20,89.25,0.55,88.62,89.62,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,50,92.64,0.22,92.4,92.82,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,100,93.66,0.11,93.56,93.77,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,200,94.97,0.17,94.79,95.13,3
+"ViT-B/16 (IN-21k), LoRA",banglalekha,500,95.95,0.18,95.83,96.15,3
+"ViT-B/16 (IN-21k), LoRA",ekush,1,39.59,1.8,37.84,41.43,3
+"ViT-B/16 (IN-21k), LoRA",ekush,2,56.25,3.76,53.69,60.57,3
+"ViT-B/16 (IN-21k), LoRA",ekush,5,79.11,1.23,78.05,80.46,3
+"ViT-B/16 (IN-21k), LoRA",ekush,10,88.32,0.05,88.27,88.37,3
+"ViT-B/16 (IN-21k), LoRA",ekush,20,92.98,0.31,92.63,93.21,3
+"ViT-B/16 (IN-21k), LoRA",ekush,50,95.33,0.21,95.19,95.57,3
+"ViT-B/16 (IN-21k), LoRA",ekush,100,96.25,0.18,96.1,96.45,3
+"ViT-B/16 (IN-21k), LoRA",ekush,200,96.96,0.07,96.92,97.04,3
+"ViT-B/16 (IN-21k), LoRA",ekush,500,97.52,0.06,97.46,97.58,3
